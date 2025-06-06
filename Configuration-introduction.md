@@ -15,7 +15,7 @@
 位于 _./minecraft/config/battleroyale/loot_ 下的子文件夹：
 - airdrop：补给箱配置文件
 - airdrop_special：特殊补给箱配置文件
-- entity_spawner：实体刷新器配置文件
+- entity_spawner：实体生成器配置文件
 - loot_spawner：物资刷新器配置文件
 - secret_room：暂未使用
 
