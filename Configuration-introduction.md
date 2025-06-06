@@ -1,0 +1,55 @@
+# 配置文件说明
+
+配置文件目录位于 _.minecraft/config/battleroyale_
+
+模组会尝试读取每个配置目录下所有 .json 文件
+一般配置文件都具有：
+- id：配置唯一id，遇到重复id则覆盖
+- name：给配置起名，可重复
+- color：用途不同的颜色，可使用 _\#RRGGBB_ 或 _\#RRGGBBAA_
+
+### 物资刷新配置
+
+位于 _./minecraft/config/battleroyale/loot_ 下的子文件夹：
+- airdrop：补给箱配置文件
+- airdrop_special：特殊补给箱配置文件
+- entity_spawner：实体刷新器配置文件
+- loot_spawner：物资刷新器配置文件
+- secret_room：暂未使用
+
+以上刷新配置均使用[通用刷新配置](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config)
+
+### 大逃杀游戏配置
+
+位于 _./minecraft/config/battleroyale/game_ 下的子文件夹：
+- gamerule：[游戏规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)
+- spawn：[出生配置](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
+- zone：[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
+
+# English
+
+Configuration directory located in _./minecraft/config/battleroyale_
+
+The mod will attempt to read every .json file in each config directory
+Generally, the configuration will has:
+- id: a unique id, overwrite if duplicate
+- name: name the config, can be repeated
+- color: color for different purposes, use _\#RRGGBB_ or _\#RRBBGGAA_
+
+### Loot
+
+Located in subfolders under _./minecraft/config/battleroyale/loot_
+- airdrop
+- airdrop_special
+- entity_spawner: for battleroyale:entity_spawner
+- loot_spawner: for battleroyale:loot_spawner
+- secret_room: currently has no idea
+
+All of them use the [General loot](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config)
+
+### BattleRoyale
+
+Located in subfolders under _./minecraft/config/battleroyale/game_
+- [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)
+- [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
+- [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
