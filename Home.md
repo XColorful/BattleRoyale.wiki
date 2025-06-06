@@ -54,8 +54,8 @@
 
 ### Config
 
-- [Switch config](https://github.com/XColorful/BattleRoyale/wiki/Config-command)
-- [Reload config](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)
+- [Config command](https://github.com/XColorful/BattleRoyale/wiki/Config-command)
+- [Reload command](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)
 
 ### Game
 
