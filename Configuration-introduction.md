@@ -4,9 +4,11 @@
 
 模组会尝试读取每个配置目录下所有 .json 文件
 一般配置文件都具有：
-- id：配置唯一id，遇到重复id则覆盖
+- id：配置唯一id，遇到重复id则覆盖，不小于0
 - name：给配置起名，可重复
 - color：用途不同的颜色，可使用 _\#RRGGBB_ 或 _\#RRGGBBAA_
+
+一个配置文件内可包含多个配置，用方括号包围，内部每个花括号为一项配置
 
 ### 物资刷新配置
 
@@ -32,9 +34,11 @@ Configuration directory located in _./minecraft/config/battleroyale_
 
 The mod will attempt to read every .json file in each config directory
 Generally, the configuration will has:
-- id: a unique id, overwrite if duplicate
+- id: a unique id, overwrite if duplicate, not less than 0
 - name: name the config, can be repeated
 - color: color for different purposes, use _\#RRGGBB_ or _\#RRBBGGAA_
+
+A config file can contain multiple configs, surrounded by square brackets, each curly brace inside is a single config
 
 ### Loot
 
