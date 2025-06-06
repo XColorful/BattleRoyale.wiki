@@ -149,7 +149,7 @@
 		"dimension": {
 			"dimensionType": "previous",
 			"previousZoneId": 0,
-			"scale": 1.4142135623730951,
+			"scale": 1.414,
 			"randomRange": 0.0
 		}
 	},
@@ -179,24 +179,24 @@
 	"start": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 			"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "128.000000,255.000000,128.000000",
+			"fixed": "128.0,255.0,128.0",
 			"randomRange": 0.0
 		}
 	},
 	"end": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "128.000000,255.000000,128.000000",
+			"fixed": "128.0,255.0,128.0",
 			"randomRange": 0.0
 		}
 	}
@@ -213,24 +213,24 @@
 	"start": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-30.000000,0.000000",
+			"fixed": "0.0,-30.0,0.0",
 			"randomRange": 128.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "30.000000,20.000000,50.000000",
+			"fixed": "30.0,20.0,50.0",
 			"randomRange": 10.0
 		}
 	},
 	"end": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-50.000000,0.000000",
+			"fixed": "0.0,-50.0,0.0",
 			"randomRange": 64.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "30.000000,20.000000,50.000000",
+			"fixed": "30.0,20.0,50.0",
 			"randomRange": 20.0
 		}
 	}
@@ -248,14 +248,14 @@
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 0,
-			"relative": "0.000000,0.000000,0.000000",
+			"relative": "0.0,0.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "relative",
 			"previousZoneId": 0,
 			"scale": 1.0,
-			"relative": "-100.000000,-240.000000,-100.000000",
+			"relative": "-100.0,-240.0,-100.0",
 			"randomRange": 10.0
 		}
 	},
@@ -263,14 +263,14 @@
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 4,
-			"relative": "0.000000,-10.000000,0.000000",
+			"relative": "0.0,-10.0,0.0",
 			"randomRange": 100.0
 		},
 		"dimension": {
 			"dimensionType": "relative",
 			"previousZoneId": 4,
 			"scale": 1.0,
-			"relative": "0.000000,10.000000,0.000000",
+			"relative": "0.0,10.0,0.0",
 			"randomRange": 0.0
 		}
 	}
@@ -288,24 +288,24 @@
 	"start": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "80.000000,2.000000,80.000000",
+			"fixed": "80.0,2.0,80.0",
 			"randomRange": 0.0
 		}
 	},
 	"end": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "15.000000,4.000000,15.000000",
+			"fixed": "15.0,4.0,15.0",
 			"randomRange": 0.0
 		}
 	},
@@ -489,7 +489,7 @@ Provide special victory conditions
 		"dimension": {
 			"dimensionType": "previous",
 			"previousZoneId": 0,
-			"scale": 1.4142135623730951,
+			"scale": 1.414,
 			"randomRange": 0.0
 		}
 	},
@@ -519,31 +519,31 @@ Provide special victory conditions
 	"start": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 			"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "128.000000,255.000000,128.000000",
+			"fixed": "128.0,255.0,128.0",
 			"randomRange": 0.0
 		}
 	},
 	"end": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "128.000000,255.000000,128.000000",
+			"fixed": "128.0,255.0,128.0",
 			"randomRange": 0.0
 		}
 	}
 }
 ```
 
-#### 矩形
+#### Rectangle
 
 - zoneShapeType: "rectangle"
 - dimension: take dimension.x, dimension.z as the half-length in the x and z directions
@@ -553,24 +553,24 @@ Provide special victory conditions
 	"start": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-30.000000,0.000000",
+			"fixed": "0.0,-30.0,0.0",
 			"randomRange": 128.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "30.000000,20.000000,50.000000",
+			"fixed": "30.0,20.0,50.0",
 			"randomRange": 10.0
 		}
 	},
 	"end": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-50.000000,0.000000",
+			"fixed": "0.0,-50.0,0.0",
 			"randomRange": 64.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "30.000000,20.000000,50.000000",
+			"fixed": "30.0,20.0,50.0",
 			"randomRange": 20.0
 		}
 	}
@@ -588,14 +588,14 @@ Provide special victory conditions
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 0,
-			"relative": "0.000000,0.000000,0.000000",
+			"relative": "0.0,0.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "relative",
 			"previousZoneId": 0,
 			"scale": 1.0,
-			"relative": "-100.000000,-240.000000,-100.000000",
+			"relative": "-100.0,-240.0,-100.0",
 			"randomRange": 10.0
 		}
 	},
@@ -603,14 +603,14 @@ Provide special victory conditions
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 4,
-			"relative": "0.000000,-10.000000,0.000000",
+			"relative": "0.0,-10.0,0.0",
 			"randomRange": 100.0
 		},
 		"dimension": {
 			"dimensionType": "relative",
 			"previousZoneId": 4,
 			"scale": 1.0,
-			"relative": "0.000000,10.000000,0.000000",
+			"relative": "0.0,10.0,0.0",
 			"randomRange": 0.0
 		}
 	}
@@ -628,24 +628,24 @@ Provide special victory conditions
 	"start": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "80.000000,2.000000,80.000000",
+			"fixed": "80.0,2.0,80.0",
 			"randomRange": 0.0
 		}
 	},
 	"end": {
 		"center": {
 			"centerType": "fixed",
-			"fixed": "0.000000,-60.000000,0.000000",
+			"fixed": "0.0,-60.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
-			"fixed": "15.000000,4.000000,15.000000",
+			"fixed": "15.0,4.0,15.0",
 			"randomRange": 0.0
 		}
 	},
