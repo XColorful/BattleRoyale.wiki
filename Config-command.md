@@ -1,10 +1,10 @@
 # 切换配置
+/battleroyale config [spawn/gamerule/bot] [id]
 
 更改大逃杀选用的配置id
 - 默认均使用配置0
 - 如不存在相应id的配置则不切换
 
-/battleroyale config [spawn/gamerule/bot] [id]
 
 ## 出生配置
 /battleroyale config spawn [id]
@@ -16,12 +16,12 @@
 /battleroyale config bot [id]
 
 # English
+/battleroyale config [spawn/gamerule/bot] [id]
 
 Change the configuration id used in the BattleRoyale game
 - By default, configuration 0 is used
 - If there is no configuration with the corresponding id, it will not be switched
 
-/battleroyale config [spawn/gamerule/bot] [id]
 
 ## Spawn config
 /battleroyale config spawn [id]
