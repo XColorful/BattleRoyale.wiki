@@ -1,0 +1,125 @@
+# 大逃杀游戏指令
+_/battleroyale game [load/init/start/stop/lobby/toLobby]_
+
+## 开始大逃杀游戏
+_/battleroyale game [load/init/start]_
+
+### 读取配置
+_/battleroyale game load_
+
+- 保存当前世界维度，作为大逃杀世界维度
+- 根据大逃杀选用的配置id，读取配置文件
+- 备份当前世界规则
+- 允许大厅无敌生效
+- 保留或重置队伍信息
+- 将游戏管理器设置为已准备
+
+### 初始化游戏
+_/battleroyale game init_
+
+若游戏管理器未准备，则执行一次 _/battleroyale game load_ ，仍未准备则取消指令
+- 开始同步队伍信息
+- 若允许自动加入队伍，则强制给所有玩家分配队伍并加入游戏
+- 若允许自动加入队伍，新登录的玩家可自动加入游戏
+- 应用配置的世界规则
+- 将所有游戏玩家传送至大厅
+- 预生成出生信息（传送点位、航线）
+- 根据当前是否已准备，将游戏管理器设置为已就绪
+
+### 开始游戏
+_/battleroyale game start_
+
+若游戏管理器未就绪，则执行一次 _/battleroyale game init_ ，仍未就绪则取消指令
+- 清除无队伍的游戏玩家
+- 若无足够队伍开始游戏则取消执行
+- 备份所有游戏玩家当前游戏模式
+- 为游戏玩家应用配置的游戏模式
+- 若无就绪的区域则取消执行
+- 若无出生信息则取消执行
+- 开始记录大逃杀游戏统计数据
+- 为所有游戏玩家补满能量条
+
+## 结束游戏
+_/battleroyale game stop_
+
+- 将所有游戏玩家传送回大厅
+- 取消新登录的玩家自动加入游戏
+- 清除或保留队伍信息
+
+## 大厅
+_/battleroyale [lobby/toLobby]_
+
+### 大厅信息
+_/battleroyale lobby_
+
+- 查看大厅坐标
+- 查看大厅规模
+- 查看大厅是否启用无敌
+
+### 传送至大厅
+_/battleroyale toLobby_
+
+- 游戏中执行该命令将被强制淘汰
+
+# English
+_/battleroyale game [load/init/start/stop/lobby/toLobby]_
+
+## Start BattleRoyale game
+_/battleroyale game [load/init/start]_
+
+### Read configuration
+_/battleroyale game load_
+
+- Save the current world level as the BattleRoyale world level
+- Read the configuration file according to the config id selected for the BattleRoyale
+- Back up the current world gamerules
+- Allow lobby muteki to take effect
+- Keep or reset team information
+- Set the game manager to be prepared
+
+### Initialize the game
+_/battleroyale game init_
+
+If the game manager is not prepared, execute _/battleroyale game load_ once, and cancel the command if it is still not prepared
+- Start synchronizing team information
+- If allow auto join team, force all players to be assigned to a team and join the game
+- If allow auto join team, newly logged in players can automatically join the game
+- Apply the configured world gamerules
+- Teleport all game players to the lobby
+- Pre-generate spawn information (teleport point, plane route, etc.)
+- Set the game manager to ready based on whether it is currently ready
+
+### Start game
+_/battleroyale game start_
+
+If the game manager is not ready, execute _/battleroyale game init_ once, and cancel the command if it is still not ready
+- Clear game players without a team
+- Cancel execution if there are not enough teams to start the game
+- Back up the current game mode for all game players
+- Apply the configured game mode for the game players
+- Cancel execution if there is no pending zone
+- Cancel execution if there is no spawn information
+- Start recording battle royale game statistics
+- Refill the boost for all game players
+
+## End the game
+_/battleroyale game stop_
+
+- Teleport all game players back to the lobby
+- Cancel the automatic joining of newly logged in players
+- Clear or retain team information
+
+## Lobby
+_/battleroyale [lobby/toLobby]_
+
+### Lobby information
+_/battleroyale lobby_
+
+- Check lobby coordinates
+- Check lobby size
+- Check whether invulnerable is enabled in the lobby
+
+### Teleport to lobby
+_/battleroyale toLobby_
+
+- Executing this command in the game will result in forced elimination
