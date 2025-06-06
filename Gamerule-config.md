@@ -76,7 +76,7 @@
 ## Single gamerule config
 
 - gameId: unique gamerule id
-- gameName: name for this configuration, can be repeated
+- gameName: name the config, can be repeated
 - color: no function for now
 - battleroyale: BattleRoyale gamerule config
 - minecraft: Vanilla gamerule config
