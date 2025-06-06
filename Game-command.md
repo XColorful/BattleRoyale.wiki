@@ -1,4 +1,4 @@
-# 大逃杀游戏指令
+# 大逃杀指令
 _/battleroyale game [load/init/start/stop/lobby/toLobby]_
 
 ## 开始大逃杀游戏
