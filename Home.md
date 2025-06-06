@@ -60,7 +60,7 @@
 ### Game
 
 - [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command)
-- [Team command](https://github.com/XColorful/BattleRoyale/wiki/Team-command)
+- [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command)
 
 ### Other
 
