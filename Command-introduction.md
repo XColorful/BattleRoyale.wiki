@@ -26,14 +26,14 @@ Except for Team command, all require permission level 2
 
 ### Config
 
-- [Switch config](https://github.com/XColorful/BattleRoyale/wiki/Config-command): _/battleroyale config_
-- [Reload config](https://github.com/XColorful/BattleRoyale/wiki/Reload-command): _/battleroyale reload_
+- [Switch config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#English): _/battleroyale config_
+- [Reload config](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English): _/battleroyale reload_
 
 ### Game
 
-- [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command): _/battleroyale game_
-- [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command): _/battleroyale team_
+- [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English): _/battleroyale game_
+- [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English): _/battleroyale team_
 
 ### Other
 
-- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command): _/battleroyale loot_
+- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English): _/battleroyale loot_
