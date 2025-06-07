@@ -36,32 +36,32 @@
 
 ## Configuration
 
-[Configuration Introduction](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction)
+[Configuration Introduction](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction#English)
 
 ### Loot
 
-- [General loot](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config)
+- [General loot](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config#English)
 
 ### BattleRoyale
 
-- [Gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)
-- [Spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
-- [Zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
+- [Gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#English)
+- [Spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English)
+- [Zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
 
 ## Command
 
-[Command Introduction](https://github.com/XColorful/BattleRoyale/wiki/Command-introduction)
+[Command Introduction](https://github.com/XColorful/BattleRoyale/wiki/Command-introduction#English)
 
 ### Config
 
-- [Config command](https://github.com/XColorful/BattleRoyale/wiki/Config-command)
-- [Reload command](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)
+- [Config command](https://github.com/XColorful/BattleRoyale/wiki/Config-command#English)
+- [Reload command](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English)
 
 ### Game
 
-- [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command)
-- [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command)
+- [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English)
+- [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English)
 
 ### Other
 
-- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
+- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
