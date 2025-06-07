@@ -49,11 +49,11 @@ Located in subfolders under _./minecraft/config/battleroyale/loot_
 - loot_spawner: for battleroyale:loot_spawner
 - secret_room: currently has no idea
 
-All of them use the [General loot](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config)
+All of them use the [General loot](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config#English)
 
 ### BattleRoyale
 
 Located in subfolders under _./minecraft/config/battleroyale/game_
-- [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)
-- [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
-- [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
+- [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#English)
+- [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English)
+- [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
