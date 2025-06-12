@@ -61,7 +61,7 @@
 - 固定边界安全区：不透明颜色，秒杀伤害
 - 封锁光柱预备：特殊半透明颜色，无伤害
 - 封锁光柱：低透明颜色，高伤害
-- 驱逐光柱：低透明颜色，高伤害，从边界缩小中心向地图内随机位置移动，距离越远速度越快
+- 驱逐光柱：低透明颜色，高伤害，从边界中心向地图内随机位置移动，距离越远速度越快
 
 ### 突袭任务
 玩家前往各区域内抵御持续刷新的怪物，直至消灭最终的幕后黑手。
@@ -125,7 +125,7 @@ The safe zone constantly shrinks, and the number of monsters spawning on the map
 - Shrinking Safe Zone: **Low transparency color**, **high damage**.
 - Blockade Beam Preparation: Special semi-transparent color, no damage.
 - Blockade Beam: Low transparency color, high damage.
-- Expulsion Beam: Low transparency color, high damage, moves from the shrinking boundary towards a random position within the map's center, increasing speed with distance.
+- Expulsion Beam: Low transparency color, high damage, moves from the shrinking boundary center towards a random position within the map, increasing speed with distance.
 
 ---
 
@@ -158,7 +158,7 @@ Players defend a fixed area against continuously spawning monsters until they el
 - Fixed Boundary Safe Zone: Opaque color, instant kill damage.
 - Blockade Beams Preparation: Special semi-transparent color, no damage.
 - Blockade Beams: Low transparency color, high damage.
-- Expulsion Beams: Low transparency color, high damage, moves from the shrinking boundary towards a random position within the map's center, increasing speed with distance.
+- Expulsion Beams: Low transparency color, high damage, moves from the boundary center towards a random position within the map, increasing speed with distance.
 
 ---
 
