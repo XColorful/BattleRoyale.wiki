@@ -424,8 +424,10 @@ Each 4-player team is dispersed into four quadrants of the map. During intense b
 
 #### Pre-Game Setup
 **Game Map**:
-- A game map from 1024x1024 to 8192x8192, with a sufficient number of structures containing loot spawners **Game Configuration**:
-- Loot spawner config includes all non-rare items, using time entry to control high-tier loot spawns during the channel-opening phase, and disabling loot spawns during the final battle.
+- A game map from 1024x1024 to 8192x8192, with a sufficient number of structures containing loot spawners
+
+**Game Configuration**:
+- Loot spawner config includes all non-rare items, using time entry to control high-tier loot generations during the channel-opening phase, and disabling loot generations during the final battle.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
