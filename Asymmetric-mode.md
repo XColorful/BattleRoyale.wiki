@@ -65,68 +65,68 @@
 - 缩圈安全区：**低透明颜色**，**高伤害**
 
 # English
-Different faction characters bring completely different game goals and experiences
+Different faction characters bring completely different game goals and experiences.
 
 ## The Hunt
-Persevere through vast equipment differences
+Persevere through vast equipment differences.
 
 ### The Killing Hour
 99 players hunt down 1 prey player. Hunters can only obtain melee weapons and periodically receive hints about the prey. High-damage light pillars randomly generate on the map during the game, which are expected to weaken hunters due to numerical disparity (very small chance for hunters to win directly). The prey must try every means to survive until the end, and the game administrator issues a full-auto heavy sniper, starting the final killing hour. Who will have the last laugh?
 
 #### Pre-Game Setup
 **Game Map**:
-- Any vanilla terrain or a game map from 512x512 to 2048x2048 or 8192x8192
+- Any vanilla terrain or a game map from 512x512 to 2048x2048 or 8192x8192.
 
 **Game Configuration**:
-- Loot spawner config only includes melee weapons, administrators manually issue high-damage bolt-action snipers or Ultimate Hunter counter-measures later
-> Armor up!
+- Loot spawner config only includes melee weapons, administrators manually issue high-damage bolt-action snipers or Ultimate Hunter counter-measures later.
+> Armor up!.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 10-30 minutes
-- Use adventure mode for prey strength in the map based on "Dig Three Fill One" strategy
-- Team size: 99 players, 2 teams total
+- Game duration: 10-30 minutes.
+- Use adventure mode for prey strength in the map based on "Dig Three Fill One" strategy.
+- Team size: 99 players, 2 teams total.
 
 **Spawn Configuration**:
-> Choose whether prey spawns in the center and hunters spawn in a circle, or both factions spawn at fixed/random locations
-> If in a circle, hunter spawn points should be evenly distributed in 4 directions based on player count (so 4/8/16 are perfectly split)
-> Fixed locations can be both factions starting from map boundaries, hunters in the center and prey in a corner, hunters in a corner and prey in the center
-- In a circle: Prey is Team 1 (ID less than hunter team), map center coordinates + circle spawn points
-- Each faction has one fixed spawn point
-- Purely random spawns within the boundary
+> Choose whether prey spawns in the center and hunters spawn in a circle, or both factions spawn at fixed/random locations.
+> If in a circle, hunter spawn points should be evenly distributed in 4 directions based on player count (so 4/8/16 are perfectly split).
+> Fixed locations can be both factions starting from map boundaries, hunters in the center and prey in a corner, hunters in a corner and prey in the center.
+- In a circle: Prey is Team 1 (ID less than hunter team), map center coordinates + circle spawn points.
+- Each faction has one fixed spawn point.
+- Purely random spawns within the boundary.
 
 **Zone Configuration**:
-- Fixed Boundary Safe Zone: Opaque color, instant kill damage
-- Shrinking Safe Zone: **Low transparency color**, **high damage**
-- Random Blockade Light Pillar: Low transparency color, high damage
+- Fixed Boundary Safe Zone: Opaque color, instant kill damage.
+- Shrinking Safe Zone: **Low transparency color**, **high damage**.
+- Random Blockade Light Pillar: Low transparency color, high damage.
 
 ### Reversal of Fortune
 After surviving The Killing Hour, the prey, for their dream, transforms into the Ultimate Hunter, fighting fiercely like a whirlwind until the resilient survivors face the final twist. In the early game, one player is extremely powerful. In the late game, powerful weapons weaker than the Ultimate Hunter's initial equipment refresh on the map for all survivors to use. Can the Ultimate Hunter still fight fiercely like a whirlwind?
 
 #### Pre-Game Setup
 **Game Map**:
-- Any vanilla terrain or a game map from 512x512 to 2048x2048
+- Any vanilla terrain or a game map from 512x512 to 2048x2048.
 
 **Game Configuration**:
-- Initial Ultimate Hunter's loot spawner includes powerful firearm weapons (for vanilla maps, replace with high-enchantment weapons)
-- Use time entry to control later refreshes of counter-measures that are weaker than the Ultimate Hunter's initial equipment
+- Initial Ultimate Hunter's loot spawner includes powerful firearm weapons (for vanilla maps, replace with high-enchantment weapons).
+- Use time entry to control later refreshes of counter-measures that are weaker than the Ultimate Hunter's initial equipment.
 > Based on loot generation characteristics, the Ultimate Hunter can run across the entire map before loot time to trigger all time entries, preventing them from spawning. Survivors can use human wave tactics to force the hunter to consume time and hinder their progress.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 10-30 minutes
-- Use adventure mode for hunter strength in the map based on "Dig Three Fill One" strategy
-- Team size: 99 players, 2 teams total
+- Game duration: 10-30 minutes.
+- Use adventure mode for hunter strength in the map based on "Dig Three Fill One" strategy.
+- Team size: 99 players, 2 teams total.
 
 **Spawn Configuration**:
-> Choose whether the Ultimate Hunter spawns in the center and survivors spawn in a circle, or both factions spawn at fixed/random locations
-> If in a circle, survivor spawn points should be evenly distributed in 4 directions based on player count (so 4/8/16 are perfectly split)
-> Fixed locations can be both factions starting from map boundaries, survivors in the center and Ultimate Hunter in a corner, survivors in a corner and Ultimate Hunter in the center
+> Choose whether the Ultimate Hunter spawns in the center and survivors spawn in a circle, or both factions spawn at fixed/random locations.
+> If in a circle, survivor spawn points should be evenly distributed in 4 directions based on player count (so 4/8/16 are perfectly split).
+> Fixed locations can be both factions starting from map boundaries, survivors in the center and Ultimate Hunter in a corner, survivors in a corner and Ultimate Hunter in the center.
 
-- In a circle: Ultimate Hunter is Team 1 (ID less than survivor team), map center coordinates + circle spawn points
-- Each faction has one fixed spawn point
-- Purely random spawns within the boundary
+- In a circle: Ultimate Hunter is Team 1 (ID less than survivor team), map center coordinates + circle spawn points.
+- Each faction has one fixed spawn point.
+- Purely random spawns within the boundary.
 
 **Zone Configuration**:
-- Fixed Boundary Safe Zone: Opaque color, instant kill damage
-- Shrinking Safe Zone: **Low transparency color**, **high damage**
+- Fixed Boundary Safe Zone: Opaque color, instant kill damage.
+- Shrinking Safe Zone: **Low transparency color**, **high damage**.
