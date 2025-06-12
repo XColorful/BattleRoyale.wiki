@@ -106,7 +106,7 @@ The safe zone constantly shrinks, and the number of monsters spawning on the map
 - A game map from 1024x1024 to 8192x8192, with a sufficient number of buildings containing loot spawners.
 
 **Game Configuration**:
-- Loot spawner config includes items of different rarities in stages, using time entries to control the loot, hostile creature quantity, and types spawned in each stage.
+- Loot spawner config includes items of different rarities in stages, using time entries to control the generation, hostile creature quantity, and types spawned in each stage.
 > If neutral/friendly creatures need to be spawned, it is recommended that a single entry only spawns hostile or non-hostile creatures.
 
 #### Recommended Specifications
@@ -140,7 +140,7 @@ Players defend a fixed area against continuously spawning monsters until they el
 - A game map no larger than 512x512, with a sufficient number of buildings containing loot spawners.
 
 **Game Configuration**:
-- Loot spawner config can loot items of different quantities and rarities in stages, and can loot consumables like bows and arrows at fixed points.
+- Loot spawner config can generate items of different quantities and rarities in stages, and can generate consumables like bows and arrows at fixed points.
 - Use time entries to control the quantity and types of hostile creatures spawned in each stage.
 > If neutral/friendly creatures need to be spawned, it is recommended that a single entry only spawns hostile or non-hostile creatures.
 
@@ -170,7 +170,7 @@ Players proceed to various areas to defend against continuously spawning monster
 - A game map no larger than 512x512, with a sufficient number of buildings containing loot spawners.
 
 **Game Configuration**:
-- Use time entries to control loot spawner config to loot items of different quantities and rarities in different stages.
+- Use time entries to control loot spawner config to generate items of different quantities and rarities in different stages.
 - Use time entries to control the quantity and types of hostile creatures spawned in each stage.
 
 #### Recommended Specifications
