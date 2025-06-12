@@ -20,6 +20,7 @@
 - 游戏市场10-30分钟
 - 根据“挖三填一”策略在地图中对猎物的强度选用冒险模式
 - 队伍规模为99人，共2队
+- 禁用自然恢复，启用自动饱和度
 
 **出生配置**：
 > 可选择猎物出生在中心而猎手出生点围成一圈，或者两阵营出生在固定/随机地点
@@ -51,6 +52,7 @@
 - 游戏时长10-30分钟
 - 根据“挖三填一”策略在地图中对猎手的强度选用冒险模式
 - 队伍规模为99人，共2队
+- 禁用自然恢复，启用自动饱和度
 
 **出生配置**：
 > 可选择终极猎手出生在中心而求生者出生点围成一圈，或者两阵营出生在固定/随机地点
@@ -86,6 +88,7 @@ Persevere through vast equipment differences.
 - Game duration: 10-30 minutes.
 - Use adventure mode for prey strength in the map based on "Dig Three Fill One" strategy.
 - Team size: 99 players, 2 teams total.
+- Disable natural regeneration, enable auto saturation.
 
 **Spawn Configuration**:
 > Choose whether prey spawns in the center and hunters spawn in a circle, or both factions spawn at fixed/random locations.
@@ -117,6 +120,7 @@ After surviving The Killing Hour, the prey, for their dream, transforms into the
 - Game duration: 10-30 minutes.
 - Use adventure mode for hunter strength in the map based on "Dig Three Fill One" strategy.
 - Team size: 99 players, 2 teams total.
+- Disable natural regeneration, enable auto saturation.
 
 **Spawn Configuration**:
 > Choose whether the Ultimate Hunter spawns in the center and survivors spawn in a circle, or both factions spawn at fixed/random locations.
