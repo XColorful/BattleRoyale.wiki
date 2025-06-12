@@ -52,6 +52,7 @@
 - 游戏时长20-40分钟
 - 启用冒险模式
 - 队伍规模不限，共1队+人机队占位
+- 禁用自然恢复，启用自动饱和度
 
 **出生配置**：
 - 玩家队伍出生在地图固定出生点，可增加一些随机偏移
@@ -78,6 +79,7 @@
 - 游戏时长20-40分钟
 - 启用冒险模式
 - 队伍规模不限，共1队+人机队占位
+- 禁用自然恢复，启用自动饱和度
 
 **出生配置**：
 - 玩家队伍出生在地图固定出生点，可增加一些随机偏移
@@ -112,6 +114,7 @@ The safe zone constantly shrinks, and the number of monsters spawning on the map
 - Game duration: 20-60 minutes.
 - Use adventure mode based on whether ground creatures can counter the "Dig Three Fill One" strategy.
 - Team size is unlimited, with 1 team + AI team filling slots.
+- Disable natural regeneration, enable auto saturation.
 
 **Spawn Configuration**:
 - Random spawn within boundaries or at fixed spawn points.
@@ -146,6 +149,7 @@ Players defend a fixed area against continuously spawning monsters until they el
 - Game duration: 20-40 minutes.
 - Adventure mode enabled.
 - Team size is unlimited, with 1 team + AI team filling slots.
+- Disable natural regeneration, enable auto saturation.
 
 **Spawn Configuration**:
 - Player team spawns at fixed spawn points on the map, with some random offsets.
