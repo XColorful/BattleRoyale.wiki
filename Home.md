@@ -1,5 +1,15 @@
 # 自定义大逃杀wiki
 
+## 游戏类型
+
+[游戏类型说明](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction)
+
+- [竞技模式](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode)
+- [非对称竞技](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode)
+- [PVE模式](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode)
+- [休闲模式](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode)
+- [游戏补充配置](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on)
+
 ## 配置文件
 
 [配置文件说明](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction)
@@ -33,6 +43,16 @@
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
 
 # English
+
+## Game type
+
+[Game type introduction](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction#English)
+
+- [Competitive mode](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#English)
+- [Asymmetric mode](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode#English)
+- [PVE mode](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#English)
+- [Casual mode](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#English)
+- [Game config add-on](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#English)
 
 ## Configuration
 
