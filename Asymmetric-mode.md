@@ -101,7 +101,7 @@ Persevere through vast equipment differences.
 - Random Blockade Beams: Low transparency color, high damage.
 
 ### Reversal of Fortune
-After surviving The Killing Hour, the prey, for their dream, transforms into the Ultimate Hunter, fighting fiercely like a whirlwind until the resilient survivors face the final twist. In the early game, one player is extremely powerful. In the late game, powerful weapons weaker than the Ultimate Hunter's initial equipment refresh on the map for all survivors to use. Can the Ultimate Hunter still fight fiercely like a whirlwind?
+After surviving The Killing Hour, the prey, for their dream, transforms into the Ultimate Hunter, fighting fiercely like a whirlwind until the resilient survivors face the final twist. In the early game, one player is extremely powerful. In the late game, powerful weapons weaker than the Ultimate Hunter's initial equipment loot on the map for all survivors to use. Can the Ultimate Hunter still fight fiercely like a whirlwind?
 
 #### Pre-Game Setup
 **Game Map**:
@@ -109,7 +109,7 @@ After surviving The Killing Hour, the prey, for their dream, transforms into the
 
 **Game Configuration**:
 - Initial Ultimate Hunter's loot spawner includes powerful firearm weapons (for vanilla maps, replace with high-enchantment weapons).
-- Use time entry to control later refreshes of counter-measures that are weaker than the Ultimate Hunter's initial equipment.
+- Use time entry to control later loots of counter-measures that are weaker than the Ultimate Hunter's initial equipment.
 > Based on loot generation characteristics, the Ultimate Hunter can run across the entire map before loot time to trigger all time entries, preventing them from spawning. Survivors can use human wave tactics to force the hunter to consume time and hinder their progress.
 
 #### Recommended Specifications
