@@ -266,7 +266,7 @@
 # English
 
 # Competitive Modes
-Intense and thrilling combat experiences
+Intense and thrilling combat experiences.
 
 ## Battle Royale
 Classic last-man-standing gameplay, surviving in an ever-shrinking safe zone to become the last survivor or team.
@@ -278,23 +278,23 @@ Player teams are spread across the map, gathering resources, eliminating other t
 
 #### Pre-Game Setup
 **Game Map**:
-- A game map from 1024x1024 to 8192x8192, with a sufficient number of structures containing loot spawners
+- A game map from 1024x1024 to 8192x8192, with a sufficient number of structures containing loot spawners.
 
 **Game Configuration**:
-- Loot spawner config includes all non-rare items
+- Loot spawner config includes all non-rare items.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 15-30 minutes
-- Adventure mode enabled
-- Team size: 1-5 players
+- Game duration: 15-30 minutes.
+- Adventure mode enabled.
+- Team size: 1-5 players.
 
 **Spawn Configuration**:
-- Random team spawns within the boundary
+- Random team spawns within the boundary.
 
 **Zone Configuration**:
-- Fixed Boundary Safe Zone: Opaque color, instant kill damage
-- Shrinking Safe Zone: Semi-transparent color
+- Fixed Boundary Safe Zone: Opaque color, instant kill damage.
+- Shrinking Safe Zone: Semi-transparent color.
 
 ---
 
@@ -303,23 +303,23 @@ Players are spread across the map, gathering resources, defeating other players,
 
 #### Pre-Game Setup
 **Game Map**:
-- A game map from 1024x1024 to 8192x8192, with a sufficient number of structures containing loot spawners
+- A game map from 1024x1024 to 8192x8192, with a sufficient number of structures containing loot spawners.
 
 **Game Configuration**:
-- Loot spawner config includes all non-rare items
+- Loot spawner config includes all non-rare items.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 15-30 minutes
-- Adventure mode enabled
-- Team size: 1 player
+- Game duration: 15-30 minutes.
+- Adventure mode enabled.
+- Team size: 1 player.
 
 **Spawn Configuration**:
-- Random spawns within the boundary
+- Random spawns within the boundary.
 
 **Zone Configuration**:
-- Fixed Boundary Safe Zone: Opaque color, instant kill damage
-- Shrinking Safe Zone: Semi-transparent color
+- Fixed Boundary Safe Zone: Opaque color, instant kill damage.
+- Shrinking Safe Zone: Semi-transparent color.
 
 ---
 
@@ -332,20 +332,20 @@ Player teams are spread across the map, gathering resources, defeating other pla
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 15-60 minutes
-- Adventure mode disabled
-- Team size: 2-5 players
-> Vanilla gameplay development is slow, team cooperation prevents delaying game duration
+- Game duration: 15-60 minutes.
+- Adventure mode disabled.
+- Team size: 2-5 players.
+> Vanilla gameplay development is slow, team cooperation prevents delaying game duration.
 
 **Spawn Configuration**:
-- Random team spawns within the boundary
+- Random team spawns within the boundary.
 
 **Zone Configuration**:
-- Fixed Boundary Safe Zone: Opaque color, instant kill damage
-- Shrinking Safe Zone: Semi-transparent color
+- Fixed Boundary Safe Zone: Opaque color, instant kill damage.
+- Shrinking Safe Zone: Semi-transparent color.
 
 ## Territorial Conquest
-Team strategy and resource management in long-range engagements
+Team strategy and resource management in long-range engagements.
 
 ---
 
@@ -354,21 +354,21 @@ Player teams are distributed in designated areas, each with abundant initial res
 
 #### Pre-Game Setup
 **Game Map**:
-- A game map from 1024x1024 to 8192x8192, with concentrated resources, separated by oceans or requiring long travel times
+- A game map from 1024x1024 to 8192x8192, with concentrated resources, separated by oceans or requiring long travel times.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 20-60 minutes
-- If using vanilla map, adventure mode is disabled
-- Team size: 1-5 players
+- Game duration: 20-60 minutes.
+- If using vanilla map, adventure mode is disabled.
+- Team size: 1-5 players.
 
 **Spawn Configuration**:
-- Teams are assigned fixed spawn points
-- Random offset range ensures not exceeding territory boundaries
+- Teams are assigned fixed spawn points.
+- Random offset range ensures not exceeding territory boundaries.
 
 **Zone Configuration**:
-- Fixed Boundary Safe Zone: Opaque color, instant kill damage
-- Shrinking Safe Zone: **Opaque color**, **instant kill damage**
+- Fixed Boundary Safe Zone: Opaque color, instant kill damage.
+- Shrinking Safe Zone: **Opaque color**, **instant kill damage**.
 
 ## Area Compression
 Competitive gameplay centered on compressing the active area, introducing more variables and strategic choices through special zone mechanics.
@@ -384,19 +384,19 @@ Player teams are spread out. The unsafe zone in the middle of the map continuous
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 20-40 minutes
-- If using vanilla map, adventure mode is disabled
-- Team size: 2-5 players
+- Game duration: 20-40 minutes.
+- If using vanilla map, adventure mode is disabled.
+- Team size: 2-5 players.
 
 **Spawn Configuration**:
-- Random team spawns within the boundary
+- Random team spawns within the boundary.
 
 **Zone Configuration**:
 > The game area can be large or small; with high health regeneration, it should be possible to force through the moving corner unsafe zones. Combat between teams across the central transparent area is not possible within separated zones.
 > The movement speed of corner zones and shrinking boundary zones can be adjusted as needed.
-- Initial Boundary Safe Zone: Opaque color, instant kill damage
-- Shrinking Unsafe Zone: Semi-transparent color, instant kill damage
-- Moving Corner Unsafe Zone: Low transparency color, high damage
+- Initial Boundary Safe Zone: Opaque color, instant kill damage.
+- Shrinking Unsafe Zone: Semi-transparent color, instant kill damage.
+- Moving Corner Unsafe Zone: Low transparency color, high damage.
 
 ### Zone Purge
 Players are randomly distributed across the map. The unsafe zone in the middle of the map continuously expands while the boundaries also contract towards the unsafe zone's endpoint. After forming a "回" (return) shaped area, rectangular unsafe zones generate at the four corners, moving inwards to divide the map into four sections. The four rectangles move clockwise simultaneously, squeezing the four areas and triggering conflicts between different teams. Teams can wait at the endpoint to ambush forced-migration teams. After the squeeze is complete, the middle and boundary unsafe zones continue to shrink towards the center in a circle-within-a-circle manner. Once one shrinks to a plum blossom shape, the outer circle boundary randomly shrinks to a plum blossom shape.
@@ -407,12 +407,12 @@ Players are randomly distributed across the map. The unsafe zone in the middle o
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 20-40 minutes
-- If using vanilla map, adventure mode is disabled
-- Team size: 2-5 players
+- Game duration: 20-40 minutes.
+- If using vanilla map, adventure mode is disabled.
+- Team size: 2-5 players.
 
 **Spawn Configuration**:
-- Random team spawns within the boundary
+- Random team spawns within the boundary.
 
 **Zone Configuration**:
 > Assuming the boundary square side length is _3a_ , and the central unsafe zone side length is _a_ , it is recommended that the rectangular corners have a length of _≥1.5a_ and a width of _a_.
@@ -432,13 +432,13 @@ Each 4-player team is dispersed into four quadrants of the map. During intense b
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 20-40 minutes
-- Adventure mode enabled
-- Team size: 4 players
+- Game duration: 20-40 minutes.
+- Adventure mode enabled.
+- Team size: 4 players.
 
 **Spawn Configuration**:
-- 4 fixed locations, random radius
-- Disable joint team spawns
+- 4 fixed locations, random radius.
+- Disable joint team spawns.
 
 **Zone Configuration**:
 > Assuming the boundary square side length is _3a_ , and the four corner square side length is _a_ , then the side length of the four initial spawn points is _a_ .
@@ -459,12 +459,12 @@ Player teams are spread out. The active area is divided into a spiral shape, wit
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 20-60 minutes
-- If using vanilla map, adventure mode is disabled
-- Team size: 2-5 players
+- Game duration: 20-60 minutes.
+- If using vanilla map, adventure mode is disabled.
+- Team size: 2-5 players.
 
 **Spawn Configuration**:
-- Random team spawns within the boundary
+- Random team spawns within the boundary.
 
 **Zone Configuration**:
 - Initial Boundary Safe Zone: Opaque color, instant kill damage, persists until game end after shrinking.
@@ -487,12 +487,12 @@ Two teams of players start from fixed spawn points, aiming to eliminate the enem
 > For maps larger than 1024x1024, consider Grand Battlefield.
 
 **Game Configuration**:
-- Loot spawner config includes initial equipment for all classes
+- Loot spawner config includes initial equipment for all classes.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 3-25 minutes
-- If using vanilla map, adventure mode is disabled
+- Game duration: 3-25 minutes.
+- If using vanilla map, adventure mode is disabled.
 - Team size: 5-10 players, 2 teams in total.
 
 **Spawn Configuration**:
@@ -511,12 +511,12 @@ Two armies clash. Random blockade beams generate within the map to restrict acti
 > For maps larger than 2048x2048, a more complex and longer game mode should be considered.
 
 **Game Configuration**:
-- Loot spawner config includes initial equipment for all classes
+- Loot spawner config includes initial equipment for all classes.
 
 #### Recommended Specifications
 **Game Rules Configuration**:
-- Game duration: 20-60 minutes
-- If using vanilla map, adventure mode is disabled
+- Game duration: 20-60 minutes.
+- If using vanilla map, adventure mode is disabled.
 - Team size: 10-50 players, 2 teams in total.
 
 **Spawn Configuration**:
