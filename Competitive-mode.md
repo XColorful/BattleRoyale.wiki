@@ -264,8 +264,6 @@
 - 封锁光柱：低透明颜色，高伤害
 
 # English
-
-# Competitive Modes
 Intense and thrilling combat experiences.
 
 ## Battle Royale
