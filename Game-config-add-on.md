@@ -1,4 +1,5 @@
 # 游戏补充配置
+结合各游戏玩法使用
 
 ## 特殊功能圈
 独立的圈功能，可选择混入各游戏机制中
@@ -27,6 +28,7 @@
 - 建议使用独立的颜色以供玩家快速区分
 
 # English
+Combine with different game type.
 
 ## Special Functional Zones
 Independent zone functions, optionally integrated into various game mechanics
