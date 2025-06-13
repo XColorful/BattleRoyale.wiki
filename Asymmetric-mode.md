@@ -4,6 +4,8 @@
 ## 猎人游戏
 在悬殊的装备差异下顽强拼搏
 
+---
+
 ### 猎杀时刻
 99玩家围剿1名猎物玩家。猎手仅能获得近战武器，并周期性获得一些关于猎物的提示。游戏期间地图随机生成高伤害封锁光柱，由于人数差距导致期望上会削减猎手状态（极小概率猎手直接胜利）。猎物需要想尽一切办法活到最后，游戏管理员发全自动大狙，开始最后的猎杀时刻，谁能笑到最后？
 
@@ -34,6 +36,8 @@
 - 固定边界安全区：不透明颜色，秒杀伤害
 - 缩圈安全区：**低透明颜色**，**高伤害**
 - 随机封锁光柱：低透明颜色，高伤害
+
+---
 
 ### 倒反天罡
 在猎杀时刻后存活下来的猎物为了心中的梦，化作终极猎手浴血奋战像一整狂风，直到顽强存活的求生者迎来最后的反转。游戏初期一位玩家处于极端强势，游戏后期地图内刷新较弱于终极猎手的强力武器供所有求生者使用，终极猎手是否还能浴血奋战像一阵风？
@@ -72,6 +76,8 @@ Different faction characters bring completely different game goals and experienc
 ## The Hunt
 Persevere through vast equipment differences.
 
+---
+
 ### The Killing Hour
 99 players hunt down 1 prey player. Hunters can only obtain melee weapons and periodically receive hints about the prey. High-damage blockade beams randomly generate on the map during the game, which are expected to weaken hunters due to numerical disparity (very small chance for hunters to win directly). The prey must try every means to survive until the end, and the game administrator issues a full-auto heavy sniper, starting the final killing hour. Who will have the last laugh?
 
@@ -102,6 +108,8 @@ Persevere through vast equipment differences.
 - Fixed Boundary Safe Zone: Opaque color, instant kill damage.
 - Shrinking Safe Zone: **Low transparency color**, **high damage**.
 - Random Blockade Beams: Low transparency color, high damage.
+
+---
 
 ### Reversal of Fortune
 After surviving The Killing Hour, the prey, for their dream, transforms into the Ultimate Hunter, fighting fiercely like a whirlwind until the resilient survivors face the final twist. In the early game, one player is extremely powerful. In the late game, powerful weapons weaker than the Ultimate Hunter's initial equipment generate on the map for all survivors to use. Can the Ultimate Hunter still fight fiercely like a whirlwind?
