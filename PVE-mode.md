@@ -4,6 +4,8 @@
 ## 存活至上
 活下去
 
+---
+
 ### 末日求生
 安全区不断缩小，并且地图上刷新的怪物数量不断增多且难以对付。玩家必须在各个资源富集区间穿梭以获取足够物资抵御怪物。游戏期间将随机生成大面积的封锁光柱及驱逐光柱，干扰玩家的行动策略。成功坚持到最后即可返回安全地带取得胜利。
 
@@ -35,6 +37,8 @@
 ## 持续抵抗
 我本无意杀戮，直到你们源源不断地出现在我家客厅
 
+---
+
 ### 挑战模式
 玩家在固定区域内抵御持续刷新的怪物，直至消灭最终的幕后黑手。游戏期间将随机生成封锁光柱及驱逐光柱，阻碍玩家行动。
 
@@ -62,6 +66,8 @@
 - 封锁光柱预备：特殊半透明颜色，无伤害
 - 封锁光柱：低透明颜色，高伤害
 - 驱逐光柱：低透明颜色，高伤害，从边界中心向地图内随机位置移动，距离越远速度越快
+
+---
 
 ### 突袭任务
 玩家前往各区域内抵御持续刷新的怪物，直至消灭最终的幕后黑手。
@@ -93,10 +99,10 @@
 # English
 Players cooperate to fight against emerging enemies.
 
----
-
 ## Survival Focus
 Just survive.
+
+---
 
 ### Doomsday Survival
 The safe zone constantly shrinks, and the number of monsters spawning on the map continuously increases and becomes harder to deal with. Players must traverse various resource-rich areas to acquire enough supplies to defend against monsters. During the game, large-scale blockade beams and expulsion beams will randomly generate, interfering with players' action strategies. Successfully persisting until the end allows players to return to safety and achieve victory.
@@ -127,10 +133,10 @@ The safe zone constantly shrinks, and the number of monsters spawning on the map
 - Blockade Beam: Low transparency color, high damage.
 - Expulsion Beam: Low transparency color, high damage, moves from the shrinking boundary center towards a random position within the map, increasing speed with distance.
 
----
-
 ## Endless Resistance
 I had no intention of killing... until you kept spawning in my living room.
+
+---
 
 ### Challenge Mode
 Players defend a fixed area against continuously spawning monsters until they eliminate the final mastermind. During the game, blockade beams and expulsion beam will randomly generate, hindering player movement.
