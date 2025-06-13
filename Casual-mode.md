@@ -4,6 +4,8 @@
 ## 冲刺
 冲冲冲
 
+---
+
 ### 最速传说
 场地内仅刷新辅助类物品，不包含高杀伤性的武器。落后的玩家将被身后追赶的大圈吞噬。
 
@@ -34,6 +36,8 @@
 ## 追与逃
 合作抓住他们，或拼尽全力逃脱追捕
 
+---
+
 ### 生死时速
 玩家分为警察与小偷阵营，初始点分别刷新强力近战武器和加速物品。地图内刷新加速物品可供两阵营拾取，并额外刷新道路阻拦物品，拦截追捕或封锁逃亡路线。游戏期间额外刷新封锁光柱和驱逐光柱干扰小偷走位或削减状态。直至游戏结束仍有小偷存活则胜利。
 
@@ -62,6 +66,8 @@
 - 封锁光柱预备：特殊半透明颜色，无伤害
 - 封锁光柱：低透明颜色，高伤害
 - 驱逐光柱：低透明颜色，高伤害，逐渐扩大半径并往随机方向移动
+
+---
 
 ### 无形忙碌
 非物化躲猫猫。躲藏方通过牵制抓捕方或利用掩体周旋等方式，争取时间并拾取物品材料抵御抓捕方。游戏期间额外刷新封锁光柱和驱逐光柱干扰躲藏方走位或削减状态，并周期性生成全图低伤害不安全区以暴露受伤声音位置。限定时间内仍有躲藏方存活即胜利。
@@ -92,6 +98,8 @@
 - 封锁光柱：低透明颜色，高伤害
 - 驱逐光柱：低透明颜色，高伤害，逐渐扩大半径并往随机方向移动
 - 周期全图不安全区：不透明颜色，略小于边界安全区（提供颜色提示并消除z-fighting），极低伤害（触发受击音效但不影响血量）
+
+---
 
 ### 迷城探险
 玩家阵营分为探险者和监守者，依次进入迷宫区域。游戏期间随机刷新你封锁光柱和驱逐光柱干扰行动，并周期性生成全图低伤害不安全区以暴露受伤声音位置。限定时间内探险者需抵达宝藏点取得强力武器并返回入口，到指定时间将有不安全区从宝藏点往入口方向驱逐两方玩家。若探险者未取得强力武器，则最终必将在入口处与监守者展开实力悬殊的搏斗。
@@ -124,6 +132,8 @@ Relaxed and enjoyable game experience, reducing competitive pressure and increas
 ## Dash
 Go, Go, Go!
 
+---
+
 ### The Fastest Legend
 Only auxiliary items spawn in the arena, excluding high-damage weapons. Lagging players will be swallowed by the large circle chasing from behind.
 
@@ -154,6 +164,8 @@ Only auxiliary items spawn in the arena, excluding high-damage weapons. Lagging 
 ## Chase & Escape
 Cooperate to catch them, or give it your all to escape pursuit.
 
+---
+
 ### Race Against Time
 Players are divided into Police and Thief factions. Initial spawn points refresh powerful melee weapons for Police and acceleration items for Thieves. Acceleration items can be picked up by both factions on the map, and additional road-blocking items spawn to intercept pursuit or block escape routes. During the game, additional blockade beams and expulsion beams refresh to interfere with Thief movement or deplete their status. Victory is achieved if any Thief remains alive until the game ends.
 
@@ -183,6 +195,8 @@ Players are divided into Police and Thief factions. Initial spawn points refresh
 - Blockade Beam Preparation: Special semi-transparent color, no damage.
 - Blockade Beams: Low transparency color, high damage.
 - Expulsion Beams: Low transparency color, high damage, gradually expands radius and moves in random directions.
+
+---
 
 ### Invisible Hustle
 Non-materialized hide-and-seek. Hiders gain time and pick up items and materials to defend against Catchers by distracting them or utilizing cover for maneuvering. During the game, additional blockade beams and expulsion beams refresh to interfere with Hider movement or deplete their status. Periodically, low-damage unsafe zones generate across the entire map to reveal injured sound locations. Victory is achieved if any Hider remains alive within the time limit.
@@ -215,6 +229,8 @@ Non-materialized hide-and-seek. Hiders gain time and pick up items and materials
 - Blockade Beams: Low transparency color, high damage.
 - Expulsion Beams: Low transparency color, high damage, gradually expands radius and moves in random directions.
 - Periodic Full Map Unsafe Zone: Opaque color, slightly smaller than boundary safe zone (provides color hint and eliminates z-fighting), very low damage (triggers hit sound effect but does not affect health).
+
+---
 
 ### Maze Expedition
 
