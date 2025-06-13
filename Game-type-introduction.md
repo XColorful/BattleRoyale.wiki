@@ -1,5 +1,8 @@
 # 游戏类型说明
-基于模组提供的高自定义区域配置，可模拟以下玩法，大致分成几类
+基于模组提供的高自定义区域配置，可模拟各种玩法，大致分成几类
+- 对于可复用的区域配置，通常只需修改初始区域词条即可
+- 每阶段区域id以0，1x，2x命名以更好辨别
+- 对于可复用的区域配置，1x及以后均使用 _previous_ 或 _relative_ 类型
 
 ## 竞技模式
 
@@ -80,7 +83,10 @@
 - [驱逐光柱](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#驱逐光柱)：中心向四周发射干扰柱
 
 # English
-Based on the highly customizable zone configurations provided by the mod, the following gameplay modes can be simulated, broadly categorized into several types.
+Based on the highly customizable zone configurations provided by the mod, various gameplay modes can be simulated, broadly categorized into several types.
+- For reusable zone configurations, usually only the initial zone entry needs to be modified.
+- Each phase's zone id is named 0, 1x, 2x for better identification.
+- For reusable zone configurations, 1x and later use _previous_ or _relative_ types.
 
 ## Competitive Mode
 Intense and thrilling combat experiences.
