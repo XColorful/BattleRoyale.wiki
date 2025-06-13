@@ -111,7 +111,14 @@
 **游戏配置**：
 - 游戏时长10-30分钟
 - 启用冒险模式
-- 队伍规模不限，其中监守者方成员数小于探险者方
+- 队伍规模不限，其中监守者成员数小于探险者
+- 禁用自然恢复，启用自动饱和度
+
+#### 建议规范
+**游戏规则配置**：
+- 游戏时长10-20分钟
+- 启用冒险模式
+- 队伍规模不限，其中监守者成员数小于探险者
 - 禁用自然恢复，启用自动饱和度
 
 **出生配置**：
@@ -212,7 +219,6 @@ Non-materialized hide-and-seek. Hiders gain time and pick up items and materials
 > If Catcher weapon damage is sufficient to one-shot a full-health Hider, it influences Hiders' decisions to spend health for parkour evasion and makes the pursuit more intense and thrilling.
 
 #### Recommended Specifications
-
 **Game Rules Configuration**:
 - Game duration: 3-15 minutes.
 - Adventure mode enabled.
@@ -244,6 +250,13 @@ Player factions are divided into Explorers and Overseers, entering the maze area
 - Game duration: 10-30 minutes.
 - Adventure mode enabled.
 - Team size is unlimited, with fewer Overseer members than Explorer members.
+- Disable natural regeneration, enable auto saturation.
+
+#### Recommended Specifications
+**Game Rules Configuration**：
+- Game duration: 10-20 minutes.
+- Adventure mode enabled.
+- Team size is unlimited, with fewer Overseers members than Explorers.
 - Disable natural regeneration, enable auto saturation.
 
 **Spawn Configuration**:
