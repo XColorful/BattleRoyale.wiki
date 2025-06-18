@@ -60,6 +60,10 @@ _/battleroyale lobby_
 _/battleroyale toLobby_
 
 - 游戏中执行该命令将被强制淘汰
+- 传送前清零下落距离
+> 安全传送，文明掉落
+> 
+> 传送不规范，玩家两行泪
 
 # English
 _/battleroyale game [load/init/start/stop/lobby/toLobby]_
@@ -123,3 +127,7 @@ _/battleroyale lobby_
 _/battleroyale toLobby_
 
 - Executing this command in the game will result in forced elimination
+- Reset fall distance before teleporting
+> Safe teleportation, civilized drop
+> 
+> Irregular teleportation, players shed tears
