@@ -31,19 +31,25 @@
 
 ## 区域功能词条
 
+- damage：单次造成的区域伤害量，仅部分区域生效
+- moveDelay：区域移动延迟，移动路径为两点间直线段
+- moveTime：区域移动时长，0表示立即移动至结束位置
+- tickFrequency：区域功能触发频率
+- tickOffset：区域功能触发延迟，设置为-1则随机取[0, tickFrequency)
+
 ### 安全区
 
 形状范围外周期毒伤，默认1秒1次
 - zoneFuncType："safe"
 - damage：单次造成的区域伤害量
-- moveDelay：区域移动延迟，移动路径为两点间直线段
-- moveTime：区域移动时长，0表示立即移动至结束位置
 ```json
 {
 	"zoneFuncType": "safe",
 	"damage": 1.0,
 	"moveDelay": 600,
-	"moveTime": 1200
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1
 }
 ```
 
@@ -56,7 +62,30 @@
 	"zoneFuncType": "unsafe",
 	"damage": 1.0,
 	"moveDelay": 600,
-	"moveTime": 1200
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1
+}
+```
+
+### 烟花区
+
+等价于烟花指令
+- trackPlayer：烟花生成是否持续追踪玩家，设置为false则在玩家触发烟花区域的位置继续生成
+- outside：若设置为true，则将对区域内的玩家生成烟花
+```json
+{
+	"zoneFuncType": "firework",
+	"moveDelay": 600,
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"trackPlayer": true,
+	"amount": 1,
+	"interval": 20,
+	"verticalRange": 5,
+	"horizontalRange": 3,
+	"outside": false
 }
 ```
 
@@ -118,17 +147,21 @@
 
 #### 起止中心
 
-- centerType："fixed"固定点位，"previous"先前区域点位，"relative"取先前区域点位再偏移
+- centerType："fixed"固定点位，"previous"先前区域点位，"relative"取先前区域点位再偏移，"lockPlayer"锁定玩家位置
 - fixed：_（centerType为"fixed"时可用）_ 区域底面中心坐标
-- previousZoneId：_（centerType为"previous"或"relative"时可用）_ start、end词条分别使用区域id获取先前区域的终点/起始坐标
+- previousZoneId：_（centerType为"previous"或"relative"时可用）_ start、end词条分别使用区域id选定先前区域
+- progress：_（centerType为"previous"或"relative"时可用）_ 范围[0,1]，选定区域开始到结束进度中某时刻
 - relative：_(centerType为"relative"时可用)_ 在获取到先前区域坐标后加上该向量
+- playerId：_(centerType为"lockPlayer"时可用)_ 在玩家列表里选定该id的玩家，0则表示随机，没找到则该区域生成失败
+- selectStanding：_(centerType为"lockPlayer"时可用)_ 是否在未被淘汰玩家列表里锁定玩家位置
 - randomRange：确定坐标后，x、z方向速记偏移[-randomRange, randomRange]
 
 #### 起止维度
 
 - dimensionType："fixed"固定维度，"previous"先前区域维度，"relative"先前区域维度再调整
 - fixed：_（dimensionType为"fixed"时可用）_ 区域维度，y方向为中心点起往上的高度
-- previousZoneId：_（dimensionType为"previous"或"relative"时可用）_ start、end词条分别使用区域id获取先前区域的终点/起始维度
+- previousZoneId：_（dimensionType为"previous"或"relative"时可用）_ start、end词条分别使用区域id选定先前区域
+- progress：_（centerType为"previous"或"relative"时可用）_ 范围[0,1]，选定区域开始到结束进度中某时刻
 - relative：_(dimensionType为"relative"时可用)_ 在获取到先前区域维度后加上该向量
 - randomRange：确定维度后，x、z方向随机调整[-randomRange, randomRange]
 - scale：_（dimensionType为"previous"或"relative"时可用）_ 在随机调整维度后，x、z方向缩放scale倍，scale不小于0
@@ -144,11 +177,13 @@
 		"center": {
 			"centerType": "previous",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"scale": 1.414,
 			"randomRange": 0.0
 		}
@@ -157,11 +192,13 @@
 		"center": {
 			"centerType": "previous",
 			"previousZoneId": 1,
+			"progress": 0.0,
 			"randomRange": 64.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
 			"previousZoneId": 1,
+			"progress": 0.0,
 			"scale": 0.5,
 			"randomRange": 0.0
 		}
@@ -248,12 +285,14 @@
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"relative": "0.0,0.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "relative",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"scale": 1.0,
 			"relative": "-100.0,-240.0,-100.0",
 			"randomRange": 10.0
@@ -263,14 +302,13 @@
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 4,
+			"progress": 0.0,
 			"relative": "0.0,-10.0,0.0",
 			"randomRange": 100.0
 		},
 		"dimension": {
-			"dimensionType": "relative",
-			"previousZoneId": 4,
-			"scale": 1.0,
-			"relative": "0.0,10.0,0.0",
+			"dimensionType": "fixed",
+			"fixed": "0.0,0.0,0.0",
 			"randomRange": 0.0
 		}
 	}
@@ -287,8 +325,9 @@
 	"zoneShapeType": "polygon",
 	"start": {
 		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
+			"centerType": "lockPlayer",
+			"playerId": 0,
+			"selectStanding": true,
 			"randomRange": 0.0
 		},
 		"dimension": {
@@ -383,7 +422,9 @@ Periodic zone damage outside the shape range, default is once per second
 	"zoneFuncType": "safe",
 	"damage": 1.0,
 	"moveDelay": 600,
-	"moveTime": 1200
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1
 }
 ```
 
@@ -396,31 +437,54 @@ The only difference from the safe zone is the periodic zone damage within the sh
 	"zoneFuncType": "unsafe",
 	"damage": 1.0,
 	"moveDelay": 600,
-	"moveTime": 1200
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1
 }
 ```
 
-### Entity loot area
+### Firework zone
+
+Equivalent to firework command
+- trackPlayer: Whether the fireworks will continue to track the player. If set to false, the fireworks will continue to be generated at the location where the player triggers the fireworks zone
+- outside: If set to true, fireworks will be generated for players in the zone
+```json
+{
+	"zoneFuncType": "firework",
+	"moveDelay": 600,
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"trackPlayer": true,
+	"amount": 1,
+	"interval": 20,
+	"verticalRange": 5,
+	"horizontalRange": 3,
+	"outside": false
+}
+```
+
+### Entity loot zone
 Not yet implemented
 
 Currently designed to: loot airdrop, bombing area entity, airborne boos, etc.
 
-### Forced loot area
+### Forced loot zone
 Not yet implemented
 
 Forced to process loot generation again in the area
 
-### Extraction area
+### Extraction zone
 Not yet implemented
 
 Provide special victory conditions
 
-### Muteki area
+### Muteki zone
 Not yet implemented
 
 Provide the same invulnerable effect as the lobby
 
-### Capture area
+### Capture zone
 Not yet implemented
 
 Provide special victory conditions
@@ -460,15 +524,19 @@ Provide special victory conditions
 
 - centerType: "fixed" for fixed point, "previous" for previous zone point, "relative" for previous zone point and then offset
 - fixed: _(available when centerType is "fixed")_ The coordinates of the center of the bottom surface of the zone
-- previousZoneId: _(available when centerType is "previous" or "relative")_ The start and end entries use the zoneId to get the end/start coordinates of the previous zone respectively
+- previousZoneId: _(available when centerType is "previous" or "relative")_ The start and end entries use the zoneId to select the previous zone respectively
+- progress: _(available when centerType is "previous" or "relative")_ The range is [0,1], the selected zone starts and ends at a certain moment in the progress
 - relative: _(available when centerType is "relative")_ Add this vector after getting the coordinates of the previous zone
+- playerId: _(available when centerType is "lockPlayer")_ Select the player with this id in the player list, 0 means random, if not found, the zone generation fails
+- selectStanding: _(available when centerType is "lockPlayer")_ Whether to select the player's position in the list of non-eliminated players
 - randomRange: After determining the coordinates, the x and z directions are offset in shorthand [-randomRange, randomRange]
 
 #### Start/End dimension
 
 - dimensionType: "fixed" for fixed dimension, "previous" for previous zone dimension, "relative" for previous zone dimension adjusted
 - fixed: _(available when dimensionType is "fixed")_ Zone dimension, y direction is the height from the center point upwards
-- previousZoneId: _(available when dimensionType is "previous" or "relative")_ The start and end entries use the zoneId to get the end/start dimension of the previous zone respectively
+- previousZoneId: _(available when dimensionType is "previous" or "relative")_ The start and end entries use the zoneId to select the previous zone respectively
+- progress: _(available when centerType is "previous" or "relative")_ The range is [0,1], the selected zone starts and ends at a certain moment in the progress
 - relative: _(available when dimensionType is "relative")_ Add this vector after getting the previous zone dimension
 - randomRange: After determining the dimension, randomly adjust the x and z directions [-randomRange, randomRange]
 - scale: _(available when dimensionType is "previous" or "relative")_ After randomly adjusting the dimension, scale the x and z directions by scale times, scale is not less than 0
@@ -484,11 +552,13 @@ Provide special victory conditions
 		"center": {
 			"centerType": "previous",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"scale": 1.414,
 			"randomRange": 0.0
 		}
@@ -497,11 +567,13 @@ Provide special victory conditions
 		"center": {
 			"centerType": "previous",
 			"previousZoneId": 1,
+			"progress": 0.0,
 			"randomRange": 64.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
 			"previousZoneId": 1,
+			"progress": 0.0,
 			"scale": 0.5,
 			"randomRange": 0.0
 		}
@@ -588,12 +660,14 @@ Provide special victory conditions
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"relative": "0.0,0.0,0.0",
 			"randomRange": 0.0
 		},
 		"dimension": {
 			"dimensionType": "relative",
 			"previousZoneId": 0,
+			"progress": 1.0,
 			"scale": 1.0,
 			"relative": "-100.0,-240.0,-100.0",
 			"randomRange": 10.0
@@ -603,14 +677,13 @@ Provide special victory conditions
 		"center": {
 			"centerType": "relative",
 			"previousZoneId": 4,
+			"progress": 0.0,
 			"relative": "0.0,-10.0,0.0",
 			"randomRange": 100.0
 		},
 		"dimension": {
-			"dimensionType": "relative",
-			"previousZoneId": 4,
-			"scale": 1.0,
-			"relative": "0.0,10.0,0.0",
+			"dimensionType": "fixed",
+			"fixed": "0.0,0.0,0.0",
 			"randomRange": 0.0
 		}
 	}
@@ -627,8 +700,9 @@ Provide special victory conditions
 	"zoneShapeType": "polygon",
 	"start": {
 		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
+			"centerType": "lockPlayer",
+			"playerId": 0,
+			"selectStanding": true,
 			"randomRange": 0.0
 		},
 		"dimension": {
