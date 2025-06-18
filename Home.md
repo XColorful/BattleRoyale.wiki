@@ -55,6 +55,7 @@
 ### 其他指令
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
+- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)
 
 # English
 
@@ -111,3 +112,4 @@
 ### Other
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
+- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)
