@@ -16,6 +16,7 @@
 		- [大逃杀指令](https://github.com/XColorful/BattleRoyale/wiki/Game-command)
 		- [队伍管理](https://github.com/XColorful/BattleRoyale/wiki/Team-command)
 		- [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
+		- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)
 
 - [Home](https://github.com/XColorful/BattleRoyale/wiki#English)
 	- [Game type introduction](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction#English)
@@ -35,3 +36,4 @@
 		- [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English)
 		- [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English)
 		- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
+		- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)
