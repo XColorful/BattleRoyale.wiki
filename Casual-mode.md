@@ -70,7 +70,7 @@
 ---
 
 ### 无形忙碌
-非物化躲猫猫。躲藏方通过牵制抓捕方或利用掩体周旋等方式，争取时间并拾取物品材料抵御抓捕方。游戏期间额外刷新封锁光柱和驱逐光柱干扰躲藏方走位或削减状态，并周期性生成全图低伤害不安全区以暴露受伤声音位置。限定时间内仍有躲藏方存活即胜利。
+非物化躲猫猫。躲藏方通过牵制抓捕方或利用掩体周旋等方式，争取时间并拾取物品材料抵御抓捕方。游戏期间额外刷新封锁光柱和驱逐光柱干扰躲藏方走位或削减状态，并周期性生成烟花区以提示行踪。限定时间内仍有躲藏方存活即胜利。
 
 #### 游戏前准备
 **游戏地图**：
@@ -97,12 +97,12 @@
 - 封锁光柱预备：特殊半透明颜色，无伤害
 - 封锁光柱：低透明颜色，高伤害
 - 驱逐光柱：低透明颜色，高伤害，逐渐扩大半径并往随机方向移动
-- 周期全图不安全区：不透明颜色，略小于边界安全区（提供颜色提示并消除z-fighting），极低伤害（触发受击音效但不影响血量）
+- 周期烟花区：不透明颜色，略小于边界安全区（提供颜色提示并消除z-fighting）
 
 ---
 
 ### 迷城探险
-玩家阵营分为探险者和监守者，依次进入迷宫区域。游戏期间随机刷新你封锁光柱和驱逐光柱干扰行动，并周期性生成全图低伤害不安全区以暴露受伤声音位置。限定时间内探险者需抵达宝藏点取得强力武器并返回入口，到指定时间将有不安全区从宝藏点往入口方向驱逐两方玩家。若探险者未取得强力武器，则最终必将在入口处与监守者展开实力悬殊的搏斗。
+玩家阵营分为探险者和监守者，依次进入迷宫区域。游戏期间随机刷新你封锁光柱和驱逐光柱干扰行动，并周期性生成烟花区以提示行踪。限定时间内探险者需抵达宝藏点取得强力武器并返回入口，到指定时间将有不安全区从宝藏点往入口方向驱逐两方玩家。若探险者未取得强力武器，则最终必将在入口处与监守者展开实力悬殊的搏斗。
 
 #### 游戏前准备
 **游戏地图**：
@@ -131,7 +131,7 @@
 - 封锁光柱预备：特殊半透明颜色，无伤害
 - 封锁光柱：低透明颜色，高伤害
 - 驱逐光柱：低透明颜色，高伤害，逐渐扩大半径并往随机方向移动
-- 周期全图不安全区：不透明颜色，略小于边界安全区（提供颜色提示并消除z-fighting），极低伤害（触发受击音效但不影响血量）
+- 周期烟花区：不透明颜色，略小于边界安全区（提供颜色提示并消除z-fighting）
 
 # English
 Relaxed and enjoyable game experience, reducing competitive pressure and increasing interactivity.
@@ -206,7 +206,7 @@ Players are divided into Police and Thief factions. Initial spawn points refresh
 ---
 
 ### Invisible Hustle
-Non-materialized hide-and-seek. Hiders gain time and pick up items and materials to defend against Catchers by distracting them or utilizing cover for maneuvering. During the game, additional blockade beams and expulsion beams refresh to interfere with Hider movement or deplete their status. Periodically, low-damage unsafe zones generate across the entire map to reveal injured sound locations. Victory is achieved if any Hider remains alive within the time limit.
+Non-materialized hide-and-seek. Hiders gain time and pick up items and materials to defend against Catchers by distracting them or utilizing cover for maneuvering. During the game, additional blockade beams and expulsion beams refresh to interfere with Hider movement or deplete their status, and periodic fireworks zones to indicate whereabouts. Victory is achieved if any Hider remains alive within the time limit.
 
 #### Pre-Game Setup
 
@@ -234,13 +234,13 @@ Non-materialized hide-and-seek. Hiders gain time and pick up items and materials
 - Blockade Beam Preparation: Special semi-transparent color, no damage.
 - Blockade Beams: Low transparency color, high damage.
 - Expulsion Beams: Low transparency color, high damage, gradually expands radius and moves in random directions.
-- Periodic Full Map Unsafe Zone: Opaque color, slightly smaller than boundary safe zone (provides color hint and eliminates z-fighting), very low damage (triggers hit sound effect but does not affect health).
+- Periodic firework zone: Opaque color, slightly smaller than boundary safe zone (provides color hint and eliminates z-fighting)
 
 ---
 
 ### Maze Expedition
 
-Player factions are divided into Explorers and Overseers, entering the maze area sequentially. During the game, random blockade beams and expulsion beams refresh to interfere with movement, and periodic low-damage unsafe zones generate across the entire map to reveal injured sound locations. Within the time limit, Explorers must reach a treasure point to acquire powerful weapons and return to the entrance. At a designated time, an unsafe zone will expel both factions from the treasure point towards the entrance. If Explorers fail to acquire powerful weapons, they will ultimately face a highly unbalanced struggle with the Overseers at the entrance.
+Player factions are divided into Explorers and Overseers, entering the maze area sequentially. During the game, random blockade beams and expulsion beams refresh to interfere with movement, and periodic fireworks zones to indicate whereabouts. Within the time limit, Explorers must reach a treasure point to acquire powerful weapons and return to the entrance. At a designated time, an unsafe zone will expel both factions from the treasure point towards the entrance. If Explorers fail to acquire powerful weapons, they will ultimately face a highly unbalanced struggle with the Overseers at the entrance.
 
 #### Pre-Game Setup
 **Game Map**:
@@ -269,4 +269,4 @@ Player factions are divided into Explorers and Overseers, entering the maze area
 - Blockade Beam Preparation: Special semi-transparent color, no damage.
 - Blockade Beams: Low transparency color, high damage.
 - Expulsion Beams: Low transparency color, high damage, gradually expands radius and moves in random directions.
-- Periodic Full Map Unsafe Zone: Opaque color, slightly smaller than boundary safe zone (provides color hint and eliminates z-fighting), very low damage (triggers hit sound effect but does not affect health).
+- Periodic firework zone: Opaque color, slightly smaller than boundary safe zone (provides color hint and eliminates z-fighting)
