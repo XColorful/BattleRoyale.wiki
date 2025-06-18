@@ -71,6 +71,7 @@
 ### 烟花区
 
 等价于烟花指令
+- zoneFuncType："firework"
 - trackPlayer：烟花生成是否持续追踪玩家，设置为false则在玩家触发烟花区域的位置继续生成
 - outside：若设置为true，则将对区域内的玩家生成烟花
 ```json
@@ -410,13 +411,17 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 
 ## Zone function entry
 
+- damage: the amount of zone damage caused in a single time, only works in some zone type
+- moveDelay: delay in area movement, the movement path is a straight line segment between two points
+- moveTime: duration of area movement, 0 means immediate movement to the end position
+- tickFrequency: zone function trigger frequency
+- tickOffset: zone function trigger delay, set to -1 to randomly select [0, tickFrequency)
+
 ### Safe zone
 
 Periodic zone damage outside the shape range, default is once per second
 - zoneFuncType："safe"
 - damage: the amount of zone damage caused in a single time
-- moveDelay: delay in area movement, the movement path is a straight line segment between two points
-- moveTime: duration of area movement, 0 means immediate movement to the end position
 ```json
 {
 	"zoneFuncType": "safe",
@@ -446,6 +451,7 @@ The only difference from the safe zone is the periodic zone damage within the sh
 ### Firework zone
 
 Equivalent to firework command
+- zoneFuncType: "firework"
 - trackPlayer: Whether the fireworks will continue to track the player. If set to false, the fireworks will continue to be generated at the location where the player triggers the fireworks zone
 - outside: If set to true, fireworks will be generated for players in the zone
 ```json
