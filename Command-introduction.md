@@ -17,6 +17,7 @@
 ### 其他指令
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)：_/battleroyale loot_
+- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)：_/battleroyale firework_
 
 # English
 
@@ -37,3 +38,4 @@ Except for Team command, all require permission level 2
 ### Other
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English): _/battleroyale loot_
+- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)：_/battleroyale firework_
