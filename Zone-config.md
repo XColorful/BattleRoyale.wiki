@@ -124,6 +124,7 @@
 - end：终点位置词条
 - center：区域底面中心点
 - dimension：因形状而异
+- rotation：在水平平面旋转区域
 ```json
 {
 	"zoneShapeType": 形状类型
@@ -133,6 +134,9 @@
 		},
 		"dimension": {
 			起始维度词条
+		},
+		"rotation": {
+			起始旋转词条
 		}
 	},
 	"end": {
@@ -141,6 +145,9 @@
 		},
 		"dimension": {
 			终点维度词条
+		},
+		"rotation": {
+			终点旋转词条
 		}
 	}
 }
@@ -156,6 +163,7 @@
 - playerId：_(centerType为"lockPlayer"时可用)_ 在玩家列表里选定该id的玩家，0则表示随机，没找到则该区域生成失败
 - selectStanding：_(centerType为"lockPlayer"时可用)_ 是否在未被淘汰玩家列表里锁定玩家位置
 - randomRange：确定坐标后，x、z方向速记偏移[-randomRange, randomRange]
+- playerCenterLerp：取坐标到玩家中心点的向量，将坐标加上该倍数的向量（例如设置为1，则等价于玩家中心点，设置为0.5，则为距离中点）
 
 #### 起止维度
 
@@ -179,7 +187,8 @@
 			"centerType": "previous",
 			"previousZoneId": 0,
 			"progress": 1.0,
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
@@ -194,7 +203,8 @@
 			"centerType": "previous",
 			"previousZoneId": 1,
 			"progress": 0.0,
-			"randomRange": 64.0
+			"randomRange": 64.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
@@ -218,7 +228,8 @@
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 			"dimension": {
 			"dimensionType": "fixed",
@@ -230,7 +241,8 @@
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -252,7 +264,8 @@
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-30.0,0.0",
-			"randomRange": 128.0
+			"randomRange": 128.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -264,7 +277,8 @@
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-50.0,0.0",
-			"randomRange": 64.0
+			"randomRange": 64.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -288,7 +302,8 @@
 			"previousZoneId": 0,
 			"progress": 1.0,
 			"relative": "0.0,0.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.2
 		},
 		"dimension": {
 			"dimensionType": "relative",
@@ -305,7 +320,8 @@
 			"previousZoneId": 4,
 			"progress": 0.0,
 			"relative": "0.0,-10.0,0.0",
-			"randomRange": 100.0
+			"randomRange": 100.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -329,7 +345,8 @@
 			"centerType": "lockPlayer",
 			"playerId": 0,
 			"selectStanding": true,
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -341,7 +358,8 @@
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -504,6 +522,7 @@ Provide special victory conditions
 - end: end position entry
 - center: center point of the bottom surface of the zone
 - dimension: varies according to the shape
+- rotation: rotate zone in horizontal plane
 ```json
 {
 	"zoneShapeType": ZONE SHAPE TYPE
@@ -513,6 +532,9 @@ Provide special victory conditions
 		},
 		"dimension": {
 			START DIMENSION ENTRY
+		},
+		"rotation": {
+			START ROTATION ENTRY
 		}
 	},
 	"end": {
@@ -521,6 +543,9 @@ Provide special victory conditions
 		},
 		"dimension": {
 			END DIMENSION ENTRY
+		},
+		"rotation": {
+			END ROTATION ENTRY
 		}
 	}
 }
@@ -536,6 +561,7 @@ Provide special victory conditions
 - playerId: _(available when centerType is "lockPlayer")_ Select the player with this id in the player list, 0 means random, if not found, the zone generation fails
 - selectStanding: _(available when centerType is "lockPlayer")_ Whether to select the player's position in the list of non-eliminated players
 - randomRange: After determining the coordinates, the x and z directions are offset in shorthand [-randomRange, randomRange]
+- playerCenterLerp: Takes the vector from the current coordinate to the player center point, and adds that vector multiplied by this value to the coordinate (e.g., set to 1 is equivalent to the player center point, set to 0.5 is the midpoint).
 
 #### Start/End dimension
 
@@ -559,7 +585,8 @@ Provide special victory conditions
 			"centerType": "previous",
 			"previousZoneId": 0,
 			"progress": 1.0,
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
@@ -574,7 +601,8 @@ Provide special victory conditions
 			"centerType": "previous",
 			"previousZoneId": 1,
 			"progress": 0.0,
-			"randomRange": 64.0
+			"randomRange": 64.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "previous",
@@ -598,7 +626,8 @@ Provide special victory conditions
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 			"dimension": {
 			"dimensionType": "fixed",
@@ -610,7 +639,8 @@ Provide special victory conditions
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -632,7 +662,8 @@ Provide special victory conditions
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-30.0,0.0",
-			"randomRange": 128.0
+			"randomRange": 128.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -644,7 +675,8 @@ Provide special victory conditions
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-50.0,0.0",
-			"randomRange": 64.0
+			"randomRange": 64.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -668,7 +700,8 @@ Provide special victory conditions
 			"previousZoneId": 0,
 			"progress": 1.0,
 			"relative": "0.0,0.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.2
 		},
 		"dimension": {
 			"dimensionType": "relative",
@@ -685,7 +718,8 @@ Provide special victory conditions
 			"previousZoneId": 4,
 			"progress": 0.0,
 			"relative": "0.0,-10.0,0.0",
-			"randomRange": 100.0
+			"randomRange": 100.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -709,7 +743,8 @@ Provide special victory conditions
 			"centerType": "lockPlayer",
 			"playerId": 0,
 			"selectStanding": true,
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
@@ -721,7 +756,8 @@ Provide special victory conditions
 		"center": {
 			"centerType": "fixed",
 			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
 		},
 		"dimension": {
 			"dimensionType": "fixed",
