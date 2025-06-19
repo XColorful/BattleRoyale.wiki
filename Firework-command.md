@@ -1,5 +1,5 @@
 # 烟花指令
-_/battleroyale firework [player/~ ~ ~] [amount] [interval] [vRange] [hRange]_
+_/battleroyale firework [player/~ ~ ~/clear] [amount] [interval] [vRange] [hRange]_
 
 **游戏初始化后会清空剩余待生成烟花**
 
@@ -23,6 +23,14 @@ _/battleroyale firework [~ ~ ~] [amount] [interval] [vRange] [hRange]_
 
 - 以该点为中心持续生成烟花
 - 当前维度失效则取消烟花任务
+
+## 清除烟花任务
+_/battleroyale firework clear_
+
+### 清除所有烟花
+_/battleroyale firework clear_
+
+- 清除剩余待生成烟花，不包含已经发射但未爆炸的烟花
 
 # English
 _/battleroyale firework [player/~ ~ ~] [amount] [interval] [vRange] [hRange]_
@@ -49,3 +57,11 @@ _/battleroyale firework [~ ~ ~] [amount] [interval] [vRange] [hRange]_
 
 - Continuously generate fireworks with this point as the center
 - Cancel the fireworks task if the current level is invalid
+
+## Clear Fireworks Task
+_/battleroyale firework clear_
+
+### Clear all fireworks
+_/battleroyale firework clear_
+
+- Clears the remaining fireworks to be generated, excluding fireworks that have been launched but not exploded
