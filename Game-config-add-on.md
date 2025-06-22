@@ -33,6 +33,8 @@
 - 初始半径为0，半径增长速度需保证玩家看到自身位置出现驱逐光柱后能及时躲避。
 - 建议使用独立的颜色以供玩家快速区分
 
+---
+
 ### 多功能区
 用zoneId为x0的[无功能区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#无功能区)确定起止状态，后续多个zoneId为x1、x2、x3的区域起止状态使用previous类型，randomRange为0，scale为1，颜色为#RRGGBB00（完全透明）
 
@@ -76,6 +78,8 @@ Unsafe zones that are emitted randomly outwards from the center point with incre
 #### Recommended Specifications
 - The initial radius is 0. The radius growth speed must ensure that players can promptly dodge when they see an Expulsion Beam appearing at their position.
 - It is recommended to use independent colors for players to quickly distinguish.
+
+---
 
 ### Multifunctional Zone
 
