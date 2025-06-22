@@ -33,6 +33,15 @@
 - 初始半径为0，半径增长速度需保证玩家看到自身位置出现驱逐光柱后能及时躲避。
 - 建议使用独立的颜色以供玩家快速区分
 
+### 多功能区
+用zoneId为x0的[无功能区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#无功能区)确定起止状态，后续多个zoneId为x1、x2、x3的区域起止状态使用previous类型，randomRange为0，scale为1，颜色为#RRGGBB00（完全透明）
+
+#### 建议规范：
+- 用于确定运动的zoneId个位为0
+- 多个叠加的zongId个位从1开始叠加
+- 若已叠加到zoneId为x9，则下一个用{x+1}1
+- 多功能区之后的zoneId十位+1
+
 # English
 Combine with different game type.
 
@@ -67,3 +76,14 @@ Unsafe zones that are emitted randomly outwards from the center point with incre
 #### Recommended Specifications
 - The initial radius is 0. The radius growth speed must ensure that players can promptly dodge when they see an Expulsion Beam appearing at their position.
 - It is recommended to use independent colors for players to quickly distinguish.
+
+### Multifunctional Zone
+
+A Multifunctional Zone uses a [No function zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#No-function-zone) with zoneId as x0 to determine its start and end states. Subsequent zones with zoneId as x1, x2, x3 will use the "previous" type for their start and end states, with randomRange set to 0, scale set to 1, and color set to \#RRGGBB00 (fully transparent).
+
+#### Recommended Specifications:
+
+- The zoneId for determining movement should have a unit digit of 0.
+- Multiple superimposed zoneIds should have unit digits starting from 1.
+- If superimposed zones reach a zoneId of x9, the next should be {x+1}1.
+- For zones after a Multifunctional Zone, increment the tens digit of the zoneId by 1.
