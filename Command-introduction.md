@@ -14,10 +14,15 @@
 - [大逃杀指令](https://github.com/XColorful/BattleRoyale/wiki/Game-command)：_/battleroyale game_
 - [队伍管理](https://github.com/XColorful/BattleRoyale/wiki/Team-command)：_/battleroyale team_
 
+### 效果指令
+
+- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)：_/battleroyale firework_
+- [无敌指令](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command)：_/battleroyale muteki_
+- [粒子指令](https://github.com/XColorful/BattleRoyale/wiki/Particle-command)：_/battleroyale particle_
+
 ### 其他指令
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)：_/battleroyale loot_
-- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)：_/battleroyale firework_
 
 # English
 
@@ -35,7 +40,11 @@ Except for Team command, all require permission level 2
 - [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English): _/battleroyale game_
 - [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English): _/battleroyale team_
 
+### Effect
+- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English): _/battleroyale firework_
+- [Muteki time](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command#English): _/battleroyale muteki_
+- [Particle effect](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English): _/battleroyale particle_
+
 ### Other
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English): _/battleroyale loot_
-- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)：_/battleroyale firework_
