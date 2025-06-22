@@ -19,6 +19,7 @@
 - [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)：_/battleroyale firework_
 - [无敌指令](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command)：_/battleroyale muteki_
 - [粒子指令](https://github.com/XColorful/BattleRoyale/wiki/Particle-command)：_/battleroyale particle_
+- [能量指令](https://github.com/XColorful/BattleRoyale/wiki/Boost-command)：_/battleroyale boost_
 
 ### 其他指令
 
@@ -44,6 +45,7 @@ Except for Team command, all require permission level 2
 - [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English): _/battleroyale firework_
 - [Muteki time](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command#English): _/battleroyale muteki_
 - [Particle effect](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English): _/battleroyale particle_
+- [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boost-command#English)：_/battleroyale boost_
 
 ### Other
 
