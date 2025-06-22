@@ -1,8 +1,8 @@
 # 切换配置
-_/battleroyale config [spawn/gamerule/bot] [id]_
+_/battleroyale config [loot/game/effect] [subType] [id/switch] [fileName]_
 
 ## 切换配置文件
-_/battleroyale config [loot/game] [loot_spawner/entity_spawner/airdrop/airdrop_special/secret_room/bot/gamerule/spawn/zone] switch [fileName]_
+_/battleroyale config [loot/game/effect] [subType] switch [fileName]_
 
 更改使用的配置文件
 - 不带 _fileName_ 则按文件名顺序切换至下一个
@@ -27,6 +27,11 @@ _/battleroyale config game [bot/gamerule/spawn/zone] switch [fileName]_
 
 > 区域配置文件可以用 _区域控制器_ 切换，无需权限等级
 
+### 效果配置
+_/battleroyale config effect [particle] switch [fileName]_
+
+- 粒子配置文件：_/battleroyale config effect particle switch [fileName]
+
 ## 切换大逃杀选中配置
 _/battleroyale config game [bot/gamerule/spawn] [id]_
 
@@ -39,10 +44,10 @@ _/battleroyale config game [bot/gamerule/spawn] [id]_
 - 出生配置： _/battleroyale config game spawn [id]_
 
 # English
-_/battleroyale config [spawn/gamerule/bot] [id]_
+_/battleroyale config [loot/game/effect] [subType] [id/switch] [fileName]_
 
 ## Switch config file
-_/battleroyale config [loot/game] [loot_spawner/entity_spawner/airdrop/airdrop_special/secret_room/bot/gamerule/spawn/zone] switch [fileName]_
+_/battleroyale config [loot/game/effect] [subType] switch [fileName]_
 
 Change the config file used
 - Without _fileName_, switch to the next one in the order of file names
@@ -66,6 +71,11 @@ _/battleroyale config game [bot/gamerule/spawn/zone] switch [fileName]_
 - Zone config file: _/battleroyale config game zone switch [fileName]_
 
 > Zone config file can be switched with _Zone Controller_ , no permission level requried
+
+### Effect config
+_/battleroyale config effect [particle] switch [fileName]_
+
+- Particle config file: _/battleroyale config effect particle switch [fileName]
 
 ## Switch BattleRoyale selected config
 _/battleroyale config game [bot/gamerule/spawn] [id]_
