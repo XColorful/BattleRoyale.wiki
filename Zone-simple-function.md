@@ -85,6 +85,17 @@
 }
 ```
 
+#### 无功能区
+
+- zoneFuncType："noFunc"
+```json
+{
+	"zoneFuncType": "noFunc",
+	"moveDelay": 0,
+	"moveTime": 0
+}
+```
+
 # English
 
 ### Simple function entry
@@ -176,5 +187,16 @@ Equivalent to [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boos
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"boost": 80
+}
+```
+
+#### No function zone
+
+- zoneFuncType: "noFunc"
+```json
+{
+	"zoneFuncType": "noFunc",
+	"moveDelay": 0,
+	"moveTime": 0
 }
 ```
