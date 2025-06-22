@@ -31,89 +31,32 @@
 
 ## 区域功能词条
 
-- damage：单次造成的区域伤害量，仅部分区域生效
+### 简单功能词条
+
 - moveDelay：区域移动延迟，移动路径为两点间直线段
 - moveTime：区域移动时长，0表示立即移动至结束位置
 - tickFrequency：区域功能触发频率
 - tickOffset：区域功能触发延迟，设置为-1则随机取[0, tickFrequency)
 
-### 安全区
+#### [安全区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#安全区)
 
-形状范围外周期毒伤，默认1秒1次
-- zoneFuncType："safe"
-- damage：单次造成的区域伤害量
-```json
-{
-	"zoneFuncType": "safe",
-	"damage": 1.0,
-	"moveDelay": 600,
-	"moveTime": 1200,
-	"tickFrequency": 20,
-	"tickOffset": -1
-}
-```
+#### [不安全区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#不安全区)
 
-### 不安全区
+#### [烟花区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#烟花区)
 
-与安全区的区别仅为形状范围内周期毒伤
-- zoneFuncType："unsafe"
-```json
-{
-	"zoneFuncType": "unsafe",
-	"damage": 1.0,
-	"moveDelay": 600,
-	"moveTime": 1200,
-	"tickFrequency": 20,
-	"tickOffset": -1
-}
-```
+#### [无敌区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#无敌区)
 
-### 烟花区
+#### [能量区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#能量区)
 
-等价于烟花指令
-- zoneFuncType："firework"
-- trackPlayer：烟花生成是否持续追踪玩家，设置为false则在玩家触发烟花区域的位置继续生成
-- outside：若设置为true，则将对区域内的玩家生成烟花
-```json
-{
-	"zoneFuncType": "firework",
-	"moveDelay": 600,
-	"moveTime": 1200,
-	"tickFrequency": 20,
-	"tickOffset": -1,
-	"trackPlayer": true,
-	"amount": 1,
-	"interval": 20,
-	"verticalRange": 5,
-	"horizontalRange": 3,
-	"outside": false
-}
-```
+### 特殊功能词条
 
-### 实体刷新区
-暂未实现
+#### [实体刷新区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#实体刷新区)
 
-目前设计为：刷新补给箱，轰炸区，空降boos等
+#### [强制刷新区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#强制刷新区)
 
-### 强制刷新区
-暂未实现
+#### [撤离区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#撤离区)
 
-强制在区域内再次处理物资刷新
-
-### 撤离区
-暂未实现
-
-提供特殊胜利条件
-
-### 无敌区
-暂未实现
-
-提供与大厅同款的无敌效果
-
-### 占领区
-暂未实现
-
-提供特殊胜利条件
+#### [占领区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#占领区)
 
 ## 区域形状词条
 
@@ -125,6 +68,7 @@
 - center：区域底面中心点
 - dimension：因形状而异
 - rotation：在水平平面旋转区域
+- allowBadShape：是否允许负维度，因形状而异
 ```json
 {
 	"zoneShapeType": 形状类型
@@ -149,7 +93,8 @@
 		"rotation": {
 			终点旋转词条
 		}
-	}
+	},
+	"allowBadShape": 启用坏形状
 }
 ```
 
@@ -173,228 +118,59 @@
 - progress：_（centerType为"previous"或"relative"时可用）_ 范围[0,1]，选定区域开始到结束进度中某时刻
 - relative：_(dimensionType为"relative"时可用)_ 在获取到先前区域维度后加上该向量
 - randomRange：确定维度后，x、z方向随机调整[-randomRange, randomRange]
-- scale：_（dimensionType为"previous"或"relative"时可用）_ 在随机调整维度后，x、z方向缩放scale倍，scale不小于0
+- scale：_（dimensionType为"previous"或"relative"时可用）_ 在随机调整维度后，x、z方向缩放 _scale_ 倍
+- randomRange：确定坐标后，x、z方向速记偏移[-randomRange, randomRange]
 
-#### 圆形
+#### 起止旋转
+- rotationType："fixed"固定角度，"previous"先前区域角度，"relative"取先前区域角度再旋转，"lockPlayer"锁定玩家视角
+- fixed：_（rotationType为"fixed"时可用）_ 区域Y轴旋转角度，正值为顺时针旋转
+- previousZoneId：_（rotationType为"previous"或"relative"时可用）_ start、end词条分别使用区域id选定先前区域
+- progress：_（rotationType为"previous"或"relative"时可用）_ 范围[0,1]，选定区域开始到结束进度中某时刻
+- relative：_(rotationType为"relative"时可用)_ 在获取到先前区域旋转后加上该角度
+- playerId：_(rotationType为"lockPlayer"时可用)_ 在玩家列表里选定该id的玩家，0则表示随机，没找到则该区域生成失败
+- scale：_（rotationType为"previous"或"relative"时可用）_ 在随机调整角度后，角度缩放 _scale_ 倍
+- randomRange：确定角度后，随机旋转[-randomRange, randomRange]
 
-- zoneShapeType: "circle"
-- "dimension"：取dimension.x作为半径
-```json
-{
-	"zoneShapeType": "circle",
-	"start": {
-		"center": {
-			"centerType": "previous",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "previous",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"scale": 1.414,
-			"randomRange": 0.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "previous",
-			"previousZoneId": 1,
-			"progress": 0.0,
-			"randomRange": 64.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "previous",
-			"previousZoneId": 1,
-			"progress": 0.0,
-			"scale": 0.5,
-			"randomRange": 0.0
-		}
-	}
-}
-```
+#### 坏形状
+值为 _true_ 或 _false_ ，默认为false
+- 若在生成区域时的预计算期间判断会出现维度为负，且不允许坏形状，则会至少进行正值校正
 
-#### 方形
+#### [圆形](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#圆形)
 
-- zoneShapeType："square"
-- dimension：取dimension.x作为半边长
-```json
-{
-	"zoneShapeType": "square",
-	"start": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-			"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "128.0,255.0,128.0",
-			"randomRange": 0.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "128.0,255.0,128.0",
-			"randomRange": 0.0
-		}
-	}
-}
-```
+#### [方形](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#方形)
 
-#### 矩形
+#### [矩形](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#矩形)
 
-- zoneShapeType："rectangle"
-- dimension：取dimension.x，dimension.z作为x、z方向半边长
-```json
-{
-	"zoneShapeType": "rectangle",
-	"start": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-30.0,0.0",
-			"randomRange": 128.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "30.0,20.0,50.0",
-			"randomRange": 10.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-50.0,0.0",
-			"randomRange": 64.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "30.0,20.0,50.0",
-			"randomRange": 20.0
-		}
-	}
-}
-```
+#### [平顶正六边形](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#平顶正六边形)
 
-#### 平顶正六边形
+#### [尖顶正多边形](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#尖顶正多边形)
 
-- zoneShapeType："hexagon"
-- dimension：取dimension.x作为外接圆半径
-```json
-{
-	"zoneShapeType": "hexagon",
-	"start": {
-		"center": {
-			"centerType": "relative",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"relative": "0.0,0.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.2
-		},
-		"dimension": {
-			"dimensionType": "relative",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"scale": 1.0,
-			"relative": "-100.0,-240.0,-100.0",
-			"randomRange": 10.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "relative",
-			"previousZoneId": 4,
-			"progress": 0.0,
-			"relative": "0.0,-10.0,0.0",
-			"randomRange": 100.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "0.0,0.0,0.0",
-			"randomRange": 0.0
-		}
-	}
-}
-```
+#### [星形](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#星形)
 
-#### 尖顶正多边形
+#### [椭圆](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#椭圆)
 
-- zoneShapeType："polygon"
-- dimension：取dimension.x作为外接圆半径
-- segments：多边形边数，不小于3
-```json
-{
-	"zoneShapeType": "polygon",
-	"start": {
-		"center": {
-			"centerType": "lockPlayer",
-			"playerId": 0,
-			"selectStanding": true,
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "80.0,2.0,80.0",
-			"randomRange": 0.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "15.0,4.0,15.0",
-			"randomRange": 0.0
-		}
-	},
-	"segments": 5
-}
-```
-
-#### 星形
-暂未实现
-
-#### 椭圆
-暂未实现
-
-#### 正三角形
-暂未实现
-
-#### 不规则多边形
+#### [不规则多边形](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#不规则多边形)
 暂未实现
 
 ### 立体判定形状
-暂未实现
 
-#### 球
+#### 起止中心
 
-#### 半球
+- randomRange：确定坐标后，x、y、z方向随机偏移[-randomRange, randomRange]
 
-#### 正方体
+#### 起止维度
 
-#### 长方体
+- randomRange：确定维度后，x、y、z方向随机调整[-randomRange, randomRange]
 
-#### 椭球
+#### [球](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#球)
+
+#### [半球](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#半球)
+
+#### [正方体](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#正方体)
+
+#### [长方体](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#长方体)
+
+#### [椭球](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#椭球)
 
 # English
 
@@ -429,86 +205,38 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 
 ## Zone function entry
 
-- damage: the amount of zone damage caused in a single time, only works in some zone type
+### Zone simple function
+
 - moveDelay: delay in area movement, the movement path is a straight line segment between two points
 - moveTime: duration of area movement, 0 means immediate movement to the end position
 - tickFrequency: zone function trigger frequency
 - tickOffset: zone function trigger delay, set to -1 to randomly select [0, tickFrequency)
 
-### Safe zone
+#### [Safe zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Safe-zone)
 
-Periodic zone damage outside the shape range, default is once per second
-- zoneFuncType："safe"
-- damage: the amount of zone damage caused in a single time
-```json
-{
-	"zoneFuncType": "safe",
-	"damage": 1.0,
-	"moveDelay": 600,
-	"moveTime": 1200,
-	"tickFrequency": 20,
-	"tickOffset": -1
-}
-```
+#### [Unsafe zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Unsafe-zone)
 
-### Unsafe zone
+#### [Firework zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Firework-zone)
 
-The only difference from the safe zone is the periodic zone damage within the shape range
-- zoneFuncType："unsafe"
-```json
-{
-	"zoneFuncType": "unsafe",
-	"damage": 1.0,
-	"moveDelay": 600,
-	"moveTime": 1200,
-	"tickFrequency": 20,
-	"tickOffset": -1
-}
-```
+#### [Muteki zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Muteki-zone)
 
-### Firework zone
+#### [Boost zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Boost-zone)
 
-Equivalent to firework command
-- zoneFuncType: "firework"
-- trackPlayer: Whether the fireworks will continue to track the player. If set to false, the fireworks will continue to be generated at the location where the player triggers the fireworks zone
-- outside: If set to true, fireworks will be generated for players in the zone
-```json
-{
-	"zoneFuncType": "firework",
-	"moveDelay": 600,
-	"moveTime": 1200,
-	"tickFrequency": 20,
-	"tickOffset": -1,
-	"trackPlayer": true,
-	"amount": 1,
-	"interval": 20,
-	"verticalRange": 5,
-	"horizontalRange": 3,
-	"outside": false
-}
-```
+### Zone special function
 
-### Entity loot zone
-Not yet implemented
+#### [Entity loot zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Entity-loot-zone)
 
-Currently designed to: loot airdrop, bombing area entity, airborne boos, etc.
-
-### Forced loot zone
+#### [Forced loot zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Forced-loot-zone)
 Not yet implemented
 
 Forced to process loot generation again in the area
 
-### Extraction zone
+#### [Extraction zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Extraction-zone)
 Not yet implemented
 
 Provide special victory conditions
 
-### Muteki zone
-Not yet implemented
-
-Provide the same invulnerable effect as the lobby
-
-### Capture zone
+#### [Capture zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Capture-zone)
 Not yet implemented
 
 Provide special victory conditions
@@ -523,6 +251,7 @@ Provide special victory conditions
 - center: center point of the bottom surface of the zone
 - dimension: varies according to the shape
 - rotation: rotate zone in horizontal plane
+- allowBadShape: whether allow negative dimension, varies according to the shape
 ```json
 {
 	"zoneShapeType": ZONE SHAPE TYPE
@@ -547,7 +276,8 @@ Provide special victory conditions
 		"rotation": {
 			END ROTATION ENTRY
 		}
-	}
+	},
+	"allowBadShape": ALLOW BAD SHAPE
 }
 ```
 
@@ -571,225 +301,54 @@ Provide special victory conditions
 - progress: _(available when centerType is "previous" or "relative")_ The range is [0,1], the selected zone starts and ends at a certain moment in the progress
 - relative: _(available when dimensionType is "relative")_ Add this vector after getting the previous zone dimension
 - randomRange: After determining the dimension, randomly adjust the x and z directions [-randomRange, randomRange]
-- scale: _(available when dimensionType is "previous" or "relative")_ After randomly adjusting the dimension, scale the x and z directions by scale times, scale is not less than 0
+- scale: _(available when dimensionType is "previous" or "relative")_ After randomly adjusting the dimension, scale the x and z directions by _scale_ times
 
-#### Circle
+#### Start/End rotation
+- rotationType: "fixed" for fixed angle, "previous" for previous zone angle, "relative" for previous zone angle and then rotate, "lockPlayer" to lock player's view direction
+- fixed: _(available when rotationType is "fixed")_ The Y-axis rotation angle of the zone; positive values rotate clockwise
+- previousZoneId: _(available when rotationType is "previous" or "relative")_ The start and end entries use the zoneId to select the previous zone respectively
+- progress: _(available when rotationType is "previous" or "relative")_ The range is [0,1], the selected zone starts and ends at a certain moment in the progress
+- relative: _(available when rotationType is "relative")_ Add this angle after getting the previous zone's rotation
+- playerId: _(available when rotationType is "lockPlayer")_ Select the player with this id in the player list, 0 means random, if not found, the zone generation fails
+- scale: _(available when rotationType is "previous" or "relative")_ After randomly adjusting the angle, scale the angle by _scale_ times
+-  randomRange: After determining the angle, randomly rotate [-randomRange, randomRange]
 
-- zoneShapeType: "circle"
-- "dimension": take dimension.x as the radius
-```json
-{
-	"zoneShapeType": "circle",
-	"start": {
-		"center": {
-			"centerType": "previous",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "previous",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"scale": 1.414,
-			"randomRange": 0.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "previous",
-			"previousZoneId": 1,
-			"progress": 0.0,
-			"randomRange": 64.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "previous",
-			"previousZoneId": 1,
-			"progress": 0.0,
-			"scale": 0.5,
-			"randomRange": 0.0
-		}
-	}
-}
-```
+#### Bad Shape
+The value is _true_ or _false_, default it false
+- During the pre-calculation phase of zone generation, if a negative dimension is found and _allowBadShape_ set to _false_, at least a positive correction will be performed
 
-#### Square
+#### [Circle](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Circle)
 
-- zoneShapeType: "square"
-- dimension: take dimension.x as the half side length
-```json
-{
-	"zoneShapeType": "square",
-	"start": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-			"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "128.0,255.0,128.0",
-			"randomRange": 0.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "128.0,255.0,128.0",
-			"randomRange": 0.0
-		}
-	}
-}
-```
+#### [Square](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Square)
 
-#### Rectangle
+#### [Rectangle](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Rectangle)
 
-- zoneShapeType: "rectangle"
-- dimension: take dimension.x, dimension.z as the half-length in the x and z directions
-```json
-{
-	"zoneShapeType": "rectangle",
-	"start": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-30.0,0.0",
-			"randomRange": 128.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "30.0,20.0,50.0",
-			"randomRange": 10.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-50.0,0.0",
-			"randomRange": 64.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "30.0,20.0,50.0",
-			"randomRange": 20.0
-		}
-	}
-}
-```
+#### [Flat top regular hexagon](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Flat-top-regular-hexagon)
 
-#### Flat top regular hexagon
+#### [Spike regular polygon](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Spike-regular-polygon)
 
-- zoneShapeType: "hexagon"
-- dimension: take dimension.x as the radius of the circumscribed circle
-```json
-{
-	"zoneShapeType": "hexagon",
-	"start": {
-		"center": {
-			"centerType": "relative",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"relative": "0.0,0.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.2
-		},
-		"dimension": {
-			"dimensionType": "relative",
-			"previousZoneId": 0,
-			"progress": 1.0,
-			"scale": 1.0,
-			"relative": "-100.0,-240.0,-100.0",
-			"randomRange": 10.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "relative",
-			"previousZoneId": 4,
-			"progress": 0.0,
-			"relative": "0.0,-10.0,0.0",
-			"randomRange": 100.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "0.0,0.0,0.0",
-			"randomRange": 0.0
-		}
-	}
-}
-```
+#### [Star](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Star)
 
-#### Spike regular polygon
+#### [Ellipse](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Ellipse)
 
-- zoneShapeType: "polygon"
-- dimension: take dimension.x as the radius of the circumscribed circle
-- segments: the number of polygon edges, no less than 3
-```json
-{
-	"zoneShapeType": "polygon",
-	"start": {
-		"center": {
-			"centerType": "lockPlayer",
-			"playerId": 0,
-			"selectStanding": true,
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "80.0,2.0,80.0",
-			"randomRange": 0.0
-		}
-	},
-	"end": {
-		"center": {
-			"centerType": "fixed",
-			"fixed": "0.0,-60.0,0.0",
-			"randomRange": 0.0,
-			"playerCenterLerp": 0.0
-		},
-		"dimension": {
-			"dimensionType": "fixed",
-			"fixed": "15.0,4.0,15.0",
-			"randomRange": 0.0
-		}
-	},
-	"segments": 5
-}
-```
-
-#### Star
-Not implemented yet
-
-#### Ellipse
-Not implemented yet
-
-#### Regular triangle
-Not implemented yet
-
-#### Irregular polygon
-Not implemented yet
+#### [Irregular polygon](https://github.com/XColorful/BattleRoyale/wiki/Zone-2D-shape#Irregular-polygon)
 
 ### 3D shape
-Not implemented yet
 
-#### Sphere
+#### Start/End center
 
-#### Hemisphere
+- randomRange: After determining the coordinates, the x , y, z directions are offset in shorthand [-randomRange, randomRange]
 
-#### Cube
+#### Start/End dimension
 
-#### Cuboid
+- randomRange: After determining the dimension, randomly adjust the x, y, z directions [-randomRange, randomRange]
 
-#### Ellipse
+#### [Sphere](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#Sphere)
+
+#### [Hemisphere](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#Hemisphere)
+
+#### [Cube](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#Cube)
+
+#### [Cuboid](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#Cuboid)
+
+#### [Ellipsoid](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#Ellipsoid)
