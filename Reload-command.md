@@ -1,5 +1,5 @@
 # 重载配置
-_/battleroyale reload [loot/game] [subclass]_
+_/battleroyale reload [loot/game/effect] [subType]_
 
 从 _./minecraft/config/battleroyale_ 重新读取配置文件
 - 不保存读取前的配置
@@ -9,9 +9,14 @@ _/battleroyale reload [loot/game] [subclass]_
 - 对于每个读取的配置类别，如最终没有已读取的配置则创建示例配置并再次读取
 
 ## 物资刷新配置
-_/battleroyale reload loot_
+_/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
 
 从 _./minecraft/config/battleroyale/loot_ 重新读取配置文件
+
+### 全部物资刷新配置
+_/battleroyale reload loot_
+
+处理所有子命令
 
 ### 物资刷新器
 _/battleroyale reload loot loot_spawner_
@@ -41,9 +46,14 @@ _/battleroyale reload loot secret_room_
 从  _./minecraft/config/battleroyale/loot/secret_room_ 重新读取配置文件
 
 ## 大逃杀游戏配置
-_/battleroyale reload game_
+_/battleroyale reload game [gamerule/spawn/zone]_
 
 从 _./minecraft/config/battleroyale/game_ 重新读取配置文件
+
+### 全部大逃杀游戏配置
+_/battleroyale reload game_
+
+处理所有子命令
 
 ### 游戏规则配置
 _/battleroyale reload game gamerule_
@@ -62,8 +72,21 @@ _/battleroyale reload game zone_
 
 从 _./minecraft/config/battleroyale/game/zone_ 重新读取配置文件
 
+## 效果配置
+_/battleroyale reload effect [particle]_
+
+### 所有效果配置
+_/battleroyale reload effect_
+
+处理所有子命令
+
+### 粒子配置
+_/battleroyale reload effect particle_
+
+从 _./minecraft/config/battleroyale/effect/particle_ 重新读取配置文件
+
 # English
-_/battleroyale reload [loot/game] [subclass]_
+_/battleroyale reload [loot/game/effect] [subType]_
 
 Re-read config files from _./minecraft/config/battleroyale_
 - Do not save previous config
@@ -72,10 +95,15 @@ Re-read config files from _./minecraft/config/battleroyale_
 - Skip invalid config files
 - For each config category read, if there is no config read in the end, create example configs and read again
 
-## Loot Refresh Config
-_/battleroyale reload loot_
+## Loot Config
+_/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
 
 Re-read config files from _./minecraft/config/battleroyale/loot_
+
+### All loot config
+_/battleroyale reload loot_
+
+Process all sub commands
 
 ### Loot spawner
 _/battleroyale reload loot loot_spawner_
@@ -106,9 +134,14 @@ _/battleroyale reload loot secret_room_
 Reread config files from _./minecraft/config/battleroyale/loot/secret_room_
 
 ## BattleRoyale game config
-_/battleroyale reload game_
+_/battleroyale reload game [gamerule/spawn/zone]_
 
 Re-read config files from _./minecraft/config/battleroyale/game_
+
+### All BattleRoyale config
+_/battleroyale reload game_
+
+Process all sub commands
 
 ### Gamerule config
 _/battleroyale reload game gamerule_
@@ -125,3 +158,16 @@ Re-read config files from _./minecraft/config/battleroyale/game/spawn_
 _/battleroyale reload game zone_
 
 Re-read config files from _./minecraft/config/battleroyale/game/zone_
+
+## Effect config
+_/battleroyale reload effect [particle]_
+
+### All effect config
+_/battleroyale reload effect_
+
+Process all sub commands
+
+### Particle command
+_/battleroyale reload effect particle_
+
+Re-read config files from _./minecraft/config/battleroyale/effect/particle_
