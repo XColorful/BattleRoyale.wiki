@@ -1,4 +1,4 @@
-### 普通功能词条
+### 简单功能词条
 
 #### 安全区
 
@@ -84,6 +84,8 @@
 	"boost": 80
 }
 ```
+
+# English
 
 ### Simple function entry
 
