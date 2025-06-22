@@ -30,6 +30,8 @@ _/battleroyale firework clear_
 ### 清除所有烟花
 _/battleroyale firework clear_
 
+需要权限等级3
+
 - 清除剩余待生成烟花，不包含已经发射但未爆炸的烟花
 
 # English
@@ -63,5 +65,7 @@ _/battleroyale firework clear_
 
 ### Clear all fireworks
 _/battleroyale firework clear_
+
+Require permission level 3
 
 - Clears the remaining fireworks to be generated, excluding fireworks that have been launched but not exploded
