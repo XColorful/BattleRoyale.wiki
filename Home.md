@@ -52,10 +52,23 @@
 - [大逃杀指令](https://github.com/XColorful/BattleRoyale/wiki/Game-command)
 - [队伍管理](https://github.com/XColorful/BattleRoyale/wiki/Team-command)
 
+### 效果指令
+
+- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)
+- [无敌指令](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command)
+- [粒子指令](https://github.com/XColorful/BattleRoyale/wiki/Particle-command)
+
 ### 其他指令
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
-- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)
+
+## 关于模组
+
+### 模组物品
+
+### 模组生成文件
+
+- [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/)
 
 # English
 
@@ -109,7 +122,11 @@
 - [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English)
 - [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English)
 
+### Effect
+- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)
+- [Muteki time](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command#English)
+- [Particle effect](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English)
+
 ### Other
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
-- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)
