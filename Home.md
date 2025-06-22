@@ -57,6 +57,7 @@
 - [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)
 - [无敌指令](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command)
 - [粒子指令](https://github.com/XColorful/BattleRoyale/wiki/Particle-command)
+- [能量指令](https://github.com/XColorful/BattleRoyale/wiki/Boost-command)
 
 ### 其他指令
 
@@ -126,6 +127,7 @@
 - [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)
 - [Muteki time](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command#English)
 - [Particle effect](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English)
+- [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boost-command#English)
 
 ### Other
 
