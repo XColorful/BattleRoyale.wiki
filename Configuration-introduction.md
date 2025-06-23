@@ -28,6 +28,11 @@
 - spawn：[出生配置](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
 - zone：[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
 
+### 效果配置
+
+位于 _./minecraft/config/battleroyale/effect_ 下的子文件夹：
+- particle：[粒子配置](https://github.com/XColorful/BattleRoyale/wiki/Particle-config)
+
 # English
 
 Configuration directory located in _./minecraft/config/battleroyale_
@@ -57,3 +62,8 @@ Located in subfolders under _./minecraft/config/battleroyale/game_
 - [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#English)
 - [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English)
 - [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
+
+### Effect
+
+Located in subfolders under _./minecraft/config/battleroyale/effect_
+- [particle](https://github.com/XColorful/BattleRoyale/wiki/Particle-config#English)
