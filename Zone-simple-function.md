@@ -85,6 +85,76 @@
 }
 ```
 
+#### 粒子区
+
+等价于[粒子指令](https://github.com/XColorful/BattleRoyale/wiki/Particle-command)，但用游戏专用通道并追踪玩家生成粒子
+- zoneFuncType："particle"
+- particles：粒子配置唯一id列表，见[粒子配置](https://github.com/XColorful/BattleRoyale/wiki/Particle-config#单一配置)
+- selectCount：从粒子列表中重复随机选取的次数
+- channel：粒子生成任务的通道名称，相同通道共享通道冷却
+- cooldown：通道冷却
+> 第一个粒子生成失败将导致后续粒子不生成，即使可能是缺失配置文件导致的
+```json
+{
+	"zoneFuncType": "particle",
+	"moveDelay": 200,
+	"moveTime": 400,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"particles": [
+		1,
+		1,
+		2
+	],
+	"selectCount": 1,
+	"channel": "zone11",
+	"cooldown": 50
+}
+```
+```java
+// 第一个粒子检测是否在冷却  
+int selected = (int) (size * random.get());
+if (!EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel, selected, 0)) {
+    continue;
+}
+for (int i = 1; i < this.select - 1; i++) {
+    selected = (int) (size * random.get());
+    EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel, selected, 0);
+}
+// 最后一个粒子添加冷却
+selected = (int) (size * random.get());
+EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel, selected, cooldown);
+```
+
+#### 效果区
+
+-zoneFuncType："effect"
+- effects：效果列表
+- type：效果类型
+- duration：效果持续时长
+- level：效果等级
+```json
+{
+	"zoneFuncType": "effect",
+	"moveDelay": 200,
+	"moveTime": 400,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"effects": [
+		{
+			"type": "minecraft:speed",
+			"duration": 20,
+			"level": 1
+		},
+		{
+			"type": "minecraft:jump_boost",
+			"duration": 20,
+			"level": 1
+		}
+	]
+}
+```
+
 #### 无功能区
 
 - zoneFuncType："noFunc"
@@ -187,6 +257,76 @@ Equivalent to [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boos
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"boost": 80
+}
+```
+
+#### Particle zone
+
+Equivalent to [Particle command](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English), but use game special channel and track game player to generate particles
+- zoneFuncType: "particle"
+- particles: A list of particle configuration IDs. See [Particle config](https://github.com/XColorful/BattleRoyale/wiki/Particle-config#Single-particle-config).
+- selectCount: The number of times particles are randomly selected from the _particles_ list.
+- channel: The name of the channel for particle generation tasks. Channels with the same name share a cooldown.
+- cooldown: The cooldown duration for the _channel_
+> If the first particle fails to generate, subsequent particles will not be generated, even if the failure is due to a missing configuration file
+```json
+{
+	"zoneFuncType": "particle",
+	"moveDelay": 200,
+	"moveTime": 400,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"particles": [
+		1,
+		1,
+		2
+	],
+	"selectCount": 1,
+	"channel": "zone11",
+	"cooldown": 50
+}
+```
+```java
+// 第一个粒子检测是否在冷却  
+int selected = (int) (size * random.get());
+if (!EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel, selected, 0)) {
+    continue;
+}
+for (int i = 1; i < this.select - 1; i++) {
+    selected = (int) (size * random.get());
+    EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel, selected, 0);
+}
+// 最后一个粒子添加冷却
+selected = (int) (size * random.get());
+EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel, selected, cooldown);
+```
+
+#### Effect zone
+
+-zoneFuncType: "effect"
+- effects: a list of effect configurations
+- type: the type of the effect
+- duration: the duration of the effect
+- level: the level of the effect
+```json
+{
+	"zoneFuncType": "effect",
+	"moveDelay": 200,
+	"moveTime": 400,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"effects": [
+		{
+			"type": "minecraft:speed",
+			"duration": 20,
+			"level": 1
+		},
+		{
+			"type": "minecraft:jump_boost",
+			"duration": 20,
+			"level": 1
+		}
+	]
 }
 ```
 
