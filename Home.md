@@ -5,23 +5,28 @@
 [游戏类型说明](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction)
 
 ### 竞技模式
+
 - [大逃杀](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#大逃杀)
 - [区域争夺](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#区域争夺)
 - [空间压缩](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#空间压缩)
 - [团战](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#团战)
 
 ### 非对称竞技
+
 - [猎人游戏](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode#猎人游戏)
 
 ### PVE模式
+
 - [存活至上](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#存活至上)
 - [持续抵抗](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#持续抵抗)
 
 ### 休闲模式
+
 - [冲刺](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#冲刺)
 - [追与逃](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#追与逃)
 
 ### 游戏补充配置
+
 - [特殊功能圈](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#特殊功能圈)
 
 ## 配置文件
@@ -37,6 +42,10 @@
 - [游戏规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)
 - [出生配置](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
 - [区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
+
+### 效果配置
+
+- [粒子配置](https://github.com/XColorful/BattleRoyale/wiki/Particle-config)
 
 ## 指令
 
@@ -76,23 +85,28 @@
 ## Game type
 
 ### Competitive mode
+
 - [Battle Royale](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Battle-Royale)
 - [Territorial Conquest](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Territorial-Conquest)
 - [Area Compression](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Area-Compression)
 - [Team Battle](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Team-Battle)
 
 ### Asymmetric mode
+
 - [The Hunt](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode#The-Hunt)
 
 ### PVE mode
+
 - [Survival Focus](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#Survival-Focus)
 - [Endless Resistance](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#Endless-Resistance)
 
 ### Casual mode
+
 - [Dash](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#Dash)
 - [Chase & Escape](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#Chase--Escape)
 
 ### Game config add-on
+
 - [Special Functional Zones](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#Special-Functional-Zones)
 
 ## Configuration
@@ -109,6 +123,10 @@
 - [Spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English)
 - [Zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
 
+### Effect
+
+- [Particle](https://github.com/XColorful/BattleRoyale/wiki/Particle-config#English)
+
 ## Command
 
 [Command Introduction](https://github.com/XColorful/BattleRoyale/wiki/Command-introduction#English)
@@ -124,6 +142,7 @@
 - [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English)
 
 ### Effect
+
 - [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English)
 - [Muteki time](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command#English)
 - [Particle effect](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English)
