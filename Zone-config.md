@@ -48,6 +48,12 @@
 
 #### [能量区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#能量区)
 
+#### [粒子区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#粒子区)
+
+#### [效果区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#效果区)
+
+#### [无功能区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#无功能区)
+
 ### 特殊功能词条
 
 #### [实体刷新区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#实体刷新区)
@@ -221,6 +227,12 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 #### [Muteki zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Muteki-zone)
 
 #### [Boost zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Boost-zone)
+
+#### [Particle zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Particle-zone)
+
+#### [Effect zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Effect-zone)
+
+#### [No function zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#No-function-zone)
 
 ### Zone special function
 
