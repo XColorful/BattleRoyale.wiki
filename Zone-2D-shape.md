@@ -3,7 +3,7 @@
 #### 圆形
 
 - zoneShapeType: "circle"
-- "dimension"：取dimension.x作为半径
+- dimension：取dimension.x作为半径
 > allowBadShape: 正值校正额外使用dimension.x绝对值作为dimension.z绝对值，dimension.x * dimension.z < 0时反转
 ```json
 {
@@ -463,7 +463,7 @@ return (result <= 1.0 + EPSILON) != isZoneInverted;
 #### Circle
 
 - zoneShapeType: "circle"
-- "dimension": take dimension.x as the radius
+- dimension: take dimension.x as the radius
 > allowBadShape: Positive correction additionally uses the absolute value of dimension.x as the absolute value of dimension.z, Invert when dimension.x * dimension.z < 0
 ```json
 {
