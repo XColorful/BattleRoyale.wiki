@@ -175,6 +175,56 @@ return (isWithinAbsX != invertX) && (isWithinAbsY != invertY) && (isWithinAbsZ !
 
 #### 椭球
 
+- zoneShapeType："ellipsoid"
+- allowBadShape:：同长方体
+```json
+{
+	"zoneShapeType": "ellipsoid",
+	"start": {
+		"center": {
+			"centerType": "relative",
+			"previousZoneId": 0,
+			"progress": 0.0,
+			"relative": "0.000000,50.000000,0.000000",
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
+		},
+		"dimension": {
+			"dimensionType": "fixed",
+			"fixed": "15.000000,5.000000,8.000000",
+			"randomRange": 0.0
+		},
+		"rotation": {
+			"rotationType": "fixed",
+			"fixed": 0.0,
+			"randomRange": 0.0
+		}
+	},
+	"end": {
+		"center": {
+			"centerType": "previous",
+			"previousZoneId": 13,
+			"progress": 0.0,
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
+		},
+		"dimension": {
+			"dimensionType": "previous",
+			"previousZoneId": 13,
+			"progress": 0.0,
+			"scale": 1.0,
+			"randomRange": 0.0
+		},
+		"rotation": {
+			"rotationType": "fixed",
+			"fixed": 5400.0,
+			"randomRange": 0.0
+		}
+	},
+	"allowBadShape": false
+}
+```
+
 # English
 
 ### 3D shape
@@ -353,3 +403,53 @@ return (isWithinAbsX != invertX) && (isWithinAbsY != invertY) && (isWithinAbsZ !
 ```
 
 #### Ellipsoid
+
+- zoneShapeType: "ellipsoid"
+- allowBadShape: Same as cuboid
+```json
+{
+	"zoneShapeType": "ellipsoid",
+	"start": {
+		"center": {
+			"centerType": "relative",
+			"previousZoneId": 0,
+			"progress": 0.0,
+			"relative": "0.000000,50.000000,0.000000",
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
+		},
+		"dimension": {
+			"dimensionType": "fixed",
+			"fixed": "15.000000,5.000000,8.000000",
+			"randomRange": 0.0
+		},
+		"rotation": {
+			"rotationType": "fixed",
+			"fixed": 0.0,
+			"randomRange": 0.0
+		}
+	},
+	"end": {
+		"center": {
+			"centerType": "previous",
+			"previousZoneId": 13,
+			"progress": 0.0,
+			"randomRange": 0.0,
+			"playerCenterLerp": 0.0
+		},
+		"dimension": {
+			"dimensionType": "previous",
+			"previousZoneId": 13,
+			"progress": 0.0,
+			"scale": 1.0,
+			"randomRange": 0.0
+		},
+		"rotation": {
+			"rotationType": "fixed",
+			"fixed": 5400.0,
+			"randomRange": 0.0
+		}
+	},
+	"allowBadShape": false
+}
+```
