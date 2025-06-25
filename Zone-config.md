@@ -7,7 +7,7 @@
 - zoneId：区域配置唯一id
 - zoneName：为该区域命名，可重复
 - zoneColor：区域在客户端渲染的颜色
-- preZoneDelayId：叠加先前区域延迟
+- preZoneDelayId：（可选）叠加先前区域延迟
 - zoneDelay：区域生成延迟
 - zoneTime：区域持续时间
 - zoneFunc：区域功能词条
@@ -96,7 +96,9 @@
 	},
 	"end": {
 		"center": {
-			终点中心词条
+			终点中心词条,
+			"rangeAsStartDimScale": false,
+			"useCircleRange", false
 		},
 		"dimension": {
 			终点维度词条
@@ -120,6 +122,12 @@
 - selectStanding：_(centerType为"lockPlayer"时可用)_ 是否在未被淘汰玩家列表里锁定玩家位置
 - randomRange：确定坐标后，x、z方向速记偏移[-randomRange, randomRange]
 - playerCenterLerp：取坐标到玩家中心点的向量，将坐标加上该倍数的向量（例如设置为1，则等价于玩家中心点，设置为0.5，则为距离中点）
+
+#### 终点中心
+- rangeAsStartDimScale：（可选）使用randomRange * 起始维度作为随机向量（分别取dim.x，dim.y，dim.z作为三个方向的随机量）
+- useCircleRange：（可选） _rangeAsStartDimScale_ 是否使用圆形随机
+> - 2D形状则取向量x分量为半径在平面内圆上等概率随机
+> - 3D形状则在球内等概率随机
 
 #### 起止维度
 
@@ -192,7 +200,7 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 - zoneId: unique zone id
 - zoneName: name the zone, can be repeated
 - zoneColor: color of the zone rendered on the client side
-- preZoneDelayId: add previous zone delay
+- preZoneDelayId: (Optional) add previous zone delay
 - zoneDelay: zone generation delay
 - zoneTime: zone duration
 - zoneFunc: zone function entry
@@ -290,7 +298,9 @@ Provide special victory conditions
 	},
 	"end": {
 		"center": {
-			END CENTER ENTRY
+			END CENTER ENTRY,
+			"rangeAsStartDimScale": false,
+			"useCircleRange", false
 		},
 		"dimension": {
 			END DIMENSION ENTRY
@@ -314,6 +324,12 @@ Provide special victory conditions
 - selectStanding: _(available when centerType is "lockPlayer")_ Whether to select the player's position in the list of non-eliminated players
 - randomRange: After determining the coordinates, the x and z directions are offset in shorthand [-randomRange, randomRange]
 - playerCenterLerp: Takes the vector from the current coordinate to the player center point, and adds that vector multiplied by this value to the coordinate (e.g., set to 1 is equivalent to the player center point, set to 0.5 is the midpoint).
+
+#### End center
+- rangeAsStartDimScale: (Optional) Use randomRange * starting dimension as random vector (take dim.x, dim.y, dim.z as random quantities in three directions respectively)
+- useCircleRange: (Optional) _rangeAsStartDimScale_ Whether to use circular randomness.
+> - For 2D shapes, the vector x component is used as the radius to randomly generate random numbers with equal probability on the circle in the plane.
+> - For 3D shapes, the vector x component is used as the radius to randomly generate random numbers with equal probability on the circle in the plane.
 
 #### Start/End dimension
 
