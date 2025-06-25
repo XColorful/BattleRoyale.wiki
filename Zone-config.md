@@ -7,15 +7,20 @@
 - zoneId：区域配置唯一id
 - zoneName：为该区域命名，可重复
 - zoneColor：区域在客户端渲染的颜色
+- preZoneDelayId：叠加先前区域延迟
 - zoneDelay：区域生成延迟
 - zoneTime：区域持续时间
 - zoneFunc：区域功能词条
 - zoneShape：区域形状词条
+> preZoneDelayId生效规则：
+> 所有区域按id从小到大排序依次执行叠加，查找到zondId存在则叠加并更新自身延迟
+> 例如区域0延迟90秒，区域1延迟60秒，区域1叠加区域0后变为150秒，此时区域2若叠加区域1则可获得150秒延迟
 ```json
 {
 "zoneId": 0,
 "zoneName": "Blue opaque border",
 "zoneColor": "#0000FFFF",
+"preZoneDelayId": -1,
 "zoneDelay": 0,
 "zoneTime": 12000,
 "zoneFunc": {
@@ -187,15 +192,20 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 - zoneId: unique zone id
 - zoneName: name the zone, can be repeated
 - zoneColor: color of the zone rendered on the client side
+- preZoneDelayId: add previous zone delay
 - zoneDelay: zone generation delay
 - zoneTime: zone duration
 - zoneFunc: zone function entry
 - zoneShape: zone shape entry
+> preZoneDelayId effective rules:
+> All zones are sorted from small to large by id and superimposed in sequence. If zondId exists, it is superimposed and its own delay is updated.
+> For example, zone 0 has a delay of 90 seconds, zone 1 has a delay of 60 seconds, and zone 1 becomes 150 seconds by adding zone 0. At this time, if zone 2 add zone 1, it can get a 150-second delay
 ```json
 {
 "zoneId": 0,
 "zoneName": "Blue opaque border",
 "zoneColor": "#0000FFFF",
+"preZoneDelayId": -1,
 "zoneDelay": 0,
 "zoneTime": 12000,
 "zoneFunc": {
