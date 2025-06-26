@@ -7,6 +7,7 @@
 - color：暂时没有功能
 - battleroyale：大逃杀规则配置
 - minecraft：原版规则配置
+- game：（可选）游戏配置
 ```json
 {
 	"gameId": 0,
@@ -17,6 +18,9 @@
 	},
 	"minecraft": {
 		原版规则配置
+	},
+	"game": {
+		游戏配置
 	}
 }
 ```
@@ -71,6 +75,32 @@
 }
 ```
 
+### 游戏配置
+
+- maxPlayerInvalidTime：玩家离开维度或离线累计时间超时将强制淘汰
+- maxBotInvalidTime：人机未加载累计时间超时将强制淘汰
+- removeInvalidTeam：队伍成员离线是否算作倒地
+> 自己倒地而队友离线则视为队伍被淘汰
+- allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
+- keepTeamAfterGame：游戏结束后是否保留队伍分配
+- teleportAfterGame：游戏结束后将所有非胜利玩家传送回大厅
+- teleportWinnerAfterGame：游戏结束后将胜利玩家传送回大厅
+- winnerFireworkId：（暂未生效）庆祝胜利玩家的烟花配置id
+- winnerParticleId：庆祝胜利玩家的粒子配置id
+```json
+"game": {
+	"maxPlayerInvalidTime": 1200,
+	"maxBotInvalidTime": 200,
+	"removeInvalidTeam": false,
+	"allowRemainingBot": true,
+	"keepTeamAfterGame": true,
+	"teleportAfterGame": true,
+	"teleportWinnerAfterGame": false,
+	"winnerFireworkId": 0,
+	"winnerParticleId": 0
+}
+```
+
 # English
 
 ## Single gamerule config
@@ -80,6 +110,7 @@
 - color: no function for now
 - battleroyale: BattleRoyale gamerule config
 - minecraft: Vanilla gamerule config
+- game: (optional) game config
 ```json
 {
 	"gameId": 0,
@@ -90,6 +121,9 @@
 	},
 	"minecraft": {
 		MINECRAFT GAMERULE
+	},
+	"game": {
+		GAME CONFIG
 	}
 }
 ```
@@ -140,5 +174,31 @@
 	"tntExplodes": false,
 	"spectatorGenerateChunks": false,
 	"timeSet": 5000
+}
+```
+
+### Game config
+
+- maxPlayerInvalidTime: The time (in ticks) after which a player leaving the dimension or being offline will be forcibly eliminated
+- maxBotInvalidTime: The time (in ticks) after which an unloaded bot will be forcibly eliminated
+- removeInvalidTeam: Whether a team member being offline counts as being downed
+> If a player is downed and their teammate is offline, the team is considered eliminated
+- allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
+- keepTeamAfterGame: Whether to keep the team assignments after the game ends
+- teleportAfterGame: Whether to teleport all non-winning players back to the lobby after the game ends
+- teleportWinnerAfterGame: Whether to teleport the winning players back to the lobby after the game ends
+- winnerFireworkId: (Not yet effective) The firework config ID for celebrating the winning players
+- winnerParticleId: The particle config ID for celebrating the winning players
+```json
+"game": {
+	"maxPlayerInvalidTime": 1200,
+	"maxBotInvalidTime": 200,
+	"removeInvalidTeam": false,
+	"allowRemainingBot": true,
+	"keepTeamAfterGame": true,
+	"teleportAfterGame": true,
+	"teleportWinnerAfterGame": false,
+	"winnerFireworkId": 0,
+	"winnerParticleId": 0
 }
 ```
