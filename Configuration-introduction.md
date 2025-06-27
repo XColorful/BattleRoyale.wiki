@@ -28,6 +28,7 @@
 - gamerule：[游戏规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)
 - spawn：[出生配置](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
 - zone：[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
+- bot：[人机配置](https://github.com/XColorful/BattleRoyale/wiki/Bot-config)
 
 ### 效果配置
 
@@ -64,6 +65,7 @@ Located in subfolders under _./minecraft/config/battleroyale/game_
 - [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#English)
 - [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English)
 - [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
+- [bot](https://github.com/XColorful/BattleRoyale/wiki/Bot-config#English)
 
 ### Effect
 
