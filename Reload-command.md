@@ -46,7 +46,7 @@ _/battleroyale reload loot secret_room_
 从  _./minecraft/config/battleroyale/loot/secret_room_ 重新读取配置文件
 
 ## 大逃杀游戏配置
-_/battleroyale reload game [gamerule/spawn/zone]_
+_/battleroyale reload game [gamerule/spawn/zone/bot]_
 
 从 _./minecraft/config/battleroyale/game_ 重新读取配置文件
 
@@ -71,6 +71,12 @@ _/battleroyale reload game spawn_
 _/battleroyale reload game zone_
 
 从 _./minecraft/config/battleroyale/game/zone_ 重新读取配置文件
+
+### 人机配置
+
+_/battleroyale reload game bot_
+
+从 _./minecraft/config/battleroyale/game/bot_ 重新读取配置文件
 
 ## 效果配置
 _/battleroyale reload effect [particle]_
@@ -134,7 +140,7 @@ _/battleroyale reload loot secret_room_
 Reread config files from _./minecraft/config/battleroyale/loot/secret_room_
 
 ## BattleRoyale game config
-_/battleroyale reload game [gamerule/spawn/zone]_
+_/battleroyale reload game [gamerule/spawn/zone/bot]_
 
 Re-read config files from _./minecraft/config/battleroyale/game_
 
@@ -158,6 +164,12 @@ Re-read config files from _./minecraft/config/battleroyale/game/spawn_
 _/battleroyale reload game zone_
 
 Re-read config files from _./minecraft/config/battleroyale/game/zone_
+
+### Bot config
+
+_/battleroyale reload game bot_
+
+Re-read config files from _./minecraft/config/battleroyale/game/bot_
 
 ## Effect config
 _/battleroyale reload effect [particle]_
