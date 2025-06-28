@@ -8,6 +8,7 @@ lootId：
 ## 单个配置
 
 - lootId：刷新配置唯一id
+- default：是否选用该文件
 - name：为该配置命名，可重复
 - color：暂时没有功能
 - entry：刷新词条
@@ -101,11 +102,11 @@ lootId：
 	"lootType": "weight",
 	"entries": [
 		{
-			"weight": 20,
+			"weight": 20.0,
 			"entry": {
 				刷新词条
 			},
-			"weight": 80,
+			"weight": 80.0,
 			"entry": {
 				刷新词条
 			},
@@ -270,11 +271,11 @@ Weighted selection of a single loot entry for processing, the probability of eac
 	"lootType": "weight",
 	"entries": [
 		{
-			"weight": 20,
+			"weight": 20.0,
 			"entry": {
 				LOOT ENTRY
 			},
-			"weight": 80,
+			"weight": 80.0,
 			"entry": {
 				LOOT ENTRY
 			},
