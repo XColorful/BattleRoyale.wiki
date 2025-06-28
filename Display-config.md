@@ -40,15 +40,15 @@
 
 ### 游戏信息显示
 
-- aliveColor：“生存”的显示颜色，格式#RRGGBB
-- aliveCountColor：总生存玩家数的显示颜色，格式#RRGGBB
+- aliveColor：“生存”的显示颜色，格式#RRGGBBAA
+- aliveCountColor：总生存玩家数的显示颜色，格式#RRGGBBAA
 ```json
 "game": {
 	"display": true,
 	"xRatio": 0.85,
 	"yRatio": 0.9,
-	"aliveColor": "#FFFFFF",
-	"aliveCountColor": "#00FFFF"
+	"aliveColor": "#FFFFFFFF",
+	"aliveCountColor": "#00FFFFFF"
 }
 ```
 
@@ -94,14 +94,14 @@
 
 ### Game info display
 
-- aliveColor: the display color of "Alive", format \#RRGGBB
-- aliveCountColor: the display color of the total number of alive players, format \#RRGGBB
+- aliveColor: the display color of "Alive", format \#RRGGBBAA
+- aliveCountColor: the display color of the total number of alive players, format \#RRGGBBAA
 ```json
 "game": {
 	"display": true,
 	"xRatio": 0.85,
 	"yRatio": 0.9,
-	"aliveColor": "#FFFFFF",
-	"aliveCountColor": "#00FFFF"
+	"aliveColor": "#FFFFFFFF",
+	"aliveCountColor": "#00FFFFFF"
 }
 ```
