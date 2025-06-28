@@ -1,13 +1,29 @@
 # 出生配置
 
+## 单个配置
+
 - id：出生配置唯一id
 - name：为该配置命名，可重复
 - color：暂时没有功能
+- preZoneCenterOffset：（可选）以指定区域的起始中心为原点进行偏移
 - entry：出生词条
+```json
+{
+	"id": 0,
+	"name": "Random ground spawn",
+	"color": "#FFFFFFAA",
+	"preZoneCenterOffset": -1,
+	"entry": {
+		出生词条
+	}
+}
+```
 
-## 原版出生类型
+## 出生词条
 
-### 传送
+### 原版出生类型
+
+#### 传送
 - spawnType："teleport"
 - spawnShapeType：传送区域形状，"square"方形，"rectangle"矩形，"circle"圆形
 - center：传送区域底面的中心点坐标
@@ -51,9 +67,10 @@ _固定点位传送_
 	"randomRange": 0.0
 }
 ```
-## 特殊出生类型
 
-### 飞机
+### 特殊出生类型
+
+#### 飞机
 暂未实现
 
 - spawnType："plane"
@@ -69,14 +86,30 @@ _固定点位传送_
 
 # English
 
+## Single spawn config
+
 - id: unique spawn id
 - name: name the config, can be repeated
 - color: no function for now
+- preZoneCenterOffset: (optional) offset from the specified zone start center
 - entry: spawn entry
+```json
+{
+	"id": 0,
+	"name": "Random ground spawn",
+	"color": "#FFFFFFAA",
+	"preZoneCenterOffset": -1,
+	"entry": {
+		SPAWN ENTRY
+	}
+}
+```
 
-## Original birth type
+## Spawn entry
 
-### Teleport
+### Original spawn types
+
+#### Teleport
 - spawnType: "teleport"
 - spawnShapeType: shape of the teleport area, "square", "rectangle", "circle"
 - center: coordinates of the center point of the bottom of the teleport area
@@ -120,9 +153,10 @@ _Fixed point teleport_
 	"randomRange": 0.0
 }
 ```
-## Special spawn types
 
-### Plane
+### Special spawn types
+
+#### Plane
 Not implemented yet
 
 - spawnType: "plane"
