@@ -48,6 +48,11 @@
 
 - [粒子配置](https://github.com/XColorful/BattleRoyale/wiki/Particle-config)
 
+### 客户端配置
+
+- [渲染配置](https://github.com/XColorful/BattleRoyale/wiki/Render-config)
+- [显示配置](https://github.com/XColorful/BattleRoyale/wiki/Display-config)
+
 ## 指令
 
 [指令说明](https://github.com/XColorful/BattleRoyale/wiki/Command-introduction)
@@ -128,6 +133,11 @@
 ### Effect
 
 - [Particle](https://github.com/XColorful/BattleRoyale/wiki/Particle-config#English)
+
+### Client
+
+- [Render](https://github.com/XColorful/BattleRoyale/wiki/Render-config#English)
+- [Display](https://github.com/XColorful/BattleRoyale/wiki/Display-config#English)
 
 ## Command
 
