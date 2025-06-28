@@ -30,7 +30,7 @@
 
 - offlineTime：经过多久没收到服务端消息时更改渲染颜色
 ```json
-{
+"team": {
 	"display": true,
 	"xRatio": -0.9,
 	"yRatio": -0.9,
@@ -43,7 +43,7 @@
 - aliveColor：“生存”的显示颜色，格式#RRGGBBAA
 - aliveCountColor：总生存玩家数的显示颜色，格式#RRGGBBAA
 ```json
-{
+"game": {
 	"display": true,
 	"xRatio": 0.85,
 	"yRatio": 0.9,
@@ -84,7 +84,7 @@
 
 - offlineTime: how long it takes to change the rendering color after not receiving a message from the server
 ```json
-{
+"team": {
 	"display": true,
 	"xRatio": -0.9,
 	"yRatio": -0.9,
@@ -97,7 +97,7 @@
 - aliveColor: the display color of "Alive", format \#RRGGBBAA
 - aliveCountColor: the display color of the total number of alive players, format \#RRGGBBAA
 ```json
-{
+"game": {
 	"display": true,
 	"xRatio": 0.85,
 	"yRatio": 0.9,
