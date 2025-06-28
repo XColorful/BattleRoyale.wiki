@@ -1,5 +1,5 @@
 # 重载配置
-_/battleroyale reload [loot/game/effect] [subType]_
+_/battleroyale reload [loot/game/effect/client] [subType]_
 
 从 _./minecraft/config/battleroyale_ 重新读取配置文件
 - 不保存读取前的配置
@@ -7,6 +7,11 @@ _/battleroyale reload [loot/game/effect] [subType]_
 - 跳过无效的配置
 - 跳过无效的文件
 - 对于每个读取的配置类别，如最终没有已读取的配置则创建示例配置并再次读取
+
+## 重载全部配置
+_/battleroyale reload_
+
+从 _./minecraft/config/battleroyale_ 重新读取配置文件
 
 ## 物资刷新配置
 _/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
@@ -91,8 +96,21 @@ _/battleroyale reload effect particle_
 
 从 _./minecraft/config/battleroyale/effect/particle_ 重新读取配置文件
 
+## 客户端配置
+_/battleroyale reload client [render/display]_
+
+### 渲染配置
+_/battleroyale reload client render_
+
+从 _./minecraft/config/battleroyale/client/render_ 重新读取配置文件
+
+### 显示配置
+_/battleroyale reload client display_
+
+从 _./minecraft/config/battleroyale/client/display_ 重新读取配置文件
+
 # English
-_/battleroyale reload [loot/game/effect] [subType]_
+_/battleroyale reload [loot/game/effect/client] [subType]_
 
 Re-read config files from _./minecraft/config/battleroyale_
 - Do not save previous config
@@ -100,6 +118,11 @@ Re-read config files from _./minecraft/config/battleroyale_
 - Skip invalid configs
 - Skip invalid config files
 - For each config category read, if there is no config read in the end, create example configs and read again
+
+## Reload all config
+_/battleroyale reload_
+
+Re-read config files from _./minecraft/config/battleroyale_
 
 ## Loot Config
 _/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
@@ -183,3 +206,16 @@ Process all sub commands
 _/battleroyale reload effect particle_
 
 Re-read config files from _./minecraft/config/battleroyale/effect/particle_
+
+## Client config
+_/battleroyale reload client [render/display]_
+
+### Render config
+_/battleroyale reload client render_
+
+Re-read config files from _./minecraft/config/battleroyale/client/render_
+
+### Display config
+_/battleroyale reload client display_
+
+Re-read config files from _./minecraft/config/battleroyale/client/display_
