@@ -1,5 +1,5 @@
 # 大逃杀指令
-_/battleroyale game [load/init/start/stop/lobby/toLobby]_
+_/battleroyale game [load/init/start/stop/lobby/toLobby/offset] [xyz]_
 
 ## 开始大逃杀游戏
 _/battleroyale game [load/init/start]_
@@ -47,17 +47,17 @@ _/battleroyale game stop_
 - 清除或保留队伍信息
 
 ## 大厅
-_/battleroyale [lobby/toLobby]_
+_/battleroyale game [lobby/toLobby]_
 
 ### 大厅信息
-_/battleroyale lobby_
+_/battleroyale game lobby_
 
 - 查看大厅坐标
 - 查看大厅规模
 - 查看大厅是否启用无敌
 
 ### 传送至大厅
-_/battleroyale toLobby_
+_/battleroyale game toLobby_
 
 - 游戏中执行该命令将被强制淘汰
 - 传送前清零下落距离
@@ -65,8 +65,18 @@ _/battleroyale toLobby_
 > 
 > 传送不规范，玩家两行泪
 
+## 全局偏移
+_/battleroyale game offset [xyz]_
+
+### 区域偏移
+_/battleroyale game offset [xyz]_
+
+使区域的固定起止中心往三个方向分别偏移x、y、z
+使固定出生方式的点位往三个方向分别偏移x、y、z
+> 出生方式的偏移会被出生配置生效的preZoneCenterOffset覆盖
+
 # English
-_/battleroyale game [load/init/start/stop/lobby/toLobby]_
+_/battleroyale game [load/init/start/stop/lobby/toLobby/offset] [xyz]_
 
 ## Start BattleRoyale game
 _/battleroyale game [load/init/start]_
@@ -114,20 +124,30 @@ _/battleroyale game stop_
 - Clear or retain team information
 
 ## Lobby
-_/battleroyale [lobby/toLobby]_
+_/battleroyale game [lobby/toLobby]_
 
 ### Lobby information
-_/battleroyale lobby_
+_/battleroyale game lobby_
 
 - Check lobby coordinates
 - Check lobby size
 - Check whether invulnerable is enabled in the lobby
 
 ### Teleport to lobby
-_/battleroyale toLobby_
+_/battleroyale game toLobby_
 
 - Executing this command in the game will result in forced elimination
 - Reset fall distance before teleporting
 > Safe teleportation, civilized drop
 > 
 > Irregular teleportation, players shed tears
+
+## Global offset
+_/battleroyale game offset [xyz]_
+
+### Zone offset
+_/battleroyale game offset [xyz]_
+
+Shifts the fixed start and end center points of the zone along the x, y, and z axes.
+Shifts the fixed spawn point along the x, y, and z axes.
+> The spawn offset will be overwritten by the effective preZoneCenterOffset in the spawn configuration
