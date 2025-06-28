@@ -35,6 +35,12 @@
 位于 _./minecraft/config/battleroyale/effect_ 下的子文件夹：
 - particle：[粒子配置](https://github.com/XColorful/BattleRoyale/wiki/Particle-config)
 
+### 客户端配置
+
+位于 _./minecraft/config/battleroyale/client_ 下的子文件夹：
+- render：[渲染配置](https://github.com/XColorful/BattleRoyale/wiki/Render-config)
+- display：[显示配置](https://github.com/XColorful/BattleRoyale/wiki/Display-config)
+
 # English
 
 Configuration directory located in _./minecraft/config/battleroyale_
@@ -71,3 +77,9 @@ Located in subfolders under _./minecraft/config/battleroyale/game_
 
 Located in subfolders under _./minecraft/config/battleroyale/effect_
 - [particle](https://github.com/XColorful/BattleRoyale/wiki/Particle-config#English)
+
+### Client
+
+Located in subfolders under _./minecraft/config/battleroyale/client_
+- [Render](https://github.com/XColorful/BattleRoyale/wiki/Render-config#English)
+- [Display](https://github.com/XColorful/BattleRoyale/wiki/Display-config#English)
