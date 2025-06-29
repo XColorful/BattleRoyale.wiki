@@ -1,6 +1,8 @@
 # 大逃杀指令
 _/battleroyale game [load/init/start/stop/lobby/toLobby/offset] [xyz]_
 
+需要权限等级2
+
 ## 开始大逃杀游戏
 _/battleroyale game [load/init/start]_
 
@@ -52,6 +54,8 @@ _/battleroyale game stop_
 ## 大厅
 _/battleroyale game [lobby/toLobby]_
 
+**此命令不需要权限等级**
+
 ### 大厅信息
 _/battleroyale game lobby_
 
@@ -80,6 +84,8 @@ _/battleroyale game offset [xyz]_
 
 # English
 _/battleroyale game [load/init/start/stop/lobby/toLobby/offset] [xyz]_
+
+Require permission level 2
 
 ## Start BattleRoyale game
 _/battleroyale game [load/init/start]_
@@ -131,6 +137,8 @@ _/battleroyale game stop_
 
 ## Lobby
 _/battleroyale game [lobby/toLobby]_
+
+**This command doesn't require permission level**
 
 ### Lobby information
 _/battleroyale game lobby_
