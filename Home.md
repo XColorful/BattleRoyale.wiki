@@ -85,7 +85,8 @@
 
 ### 模组生成文件
 
-- [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/)
+- [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats)
+- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
 
 # English
 
@@ -172,4 +173,5 @@
 
 ### Mod generated file
 
-- [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/)
+- [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
+- [Temp data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
