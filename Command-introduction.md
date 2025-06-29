@@ -24,6 +24,7 @@
 ### 其他指令
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)：_/battleroyale loot_
+- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command)：_/battleroyale temp_
 - [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 
 # English
@@ -51,4 +52,5 @@ Except for Team command, all require permission level 2
 ### Other
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English): _/battleroyale loot_
+- [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#English)：_/battleroyale temp_
 - [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
