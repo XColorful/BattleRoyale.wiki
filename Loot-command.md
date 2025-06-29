@@ -1,7 +1,8 @@
 # 手动刷新
 _/battleroyale loot generate_
 
-**游戏进行时无法执行**
+需要权限等级2
+- **游戏进行时无法执行**
 
 ## 执行刷新
 _/battleroyale loot generate_
@@ -13,7 +14,8 @@ _/battleroyale loot generate_
 # English
 _/battleroyale loot generate_
 
-**Cannot be executed while the game is in progress**
+Require permission level 2
+- **Cannot be executed while the game is in progress**
 
 ## Execute loot
 _/battleroyale loot generate_
