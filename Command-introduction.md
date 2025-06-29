@@ -2,8 +2,6 @@
 
 以 _/battleroyale_ 开头
 
-除队伍管理外，均需要权限等级2
-
 ### 配置指令
 
 - [切换配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command)：_/battleroyale config_
@@ -30,8 +28,6 @@
 # English
 
 Start with _/battleroyale_
-
-Except for Team command, all require permission level 2
 
 ### Config
 
