@@ -1,6 +1,8 @@
 # 重载配置
 _/battleroyale reload [loot/game/effect/client] [subType]_
 
+需要权限等级2
+
 从 _./minecraft/config/battleroyale_ 重新读取配置文件
 - 不保存读取前的配置
 - 跳过无效的词条
@@ -99,6 +101,8 @@ _/battleroyale reload effect particle_
 ## 客户端配置
 _/battleroyale reload client [render/display]_
 
+**客户端指令不需要权限等级**
+
 ### 渲染配置
 _/battleroyale reload client render_
 
@@ -111,6 +115,8 @@ _/battleroyale reload client display_
 
 # English
 _/battleroyale reload [loot/game/effect/client] [subType]_
+
+Require permission level 2
 
 Re-read config files from _./minecraft/config/battleroyale_
 - Do not save previous config
@@ -209,6 +215,8 @@ Re-read config files from _./minecraft/config/battleroyale/effect/particle_
 
 ## Client config
 _/battleroyale reload client [render/display]_
+
+**Client command doesn't require permission level**
 
 ### Render config
 _/battleroyale reload client render_
