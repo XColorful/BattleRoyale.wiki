@@ -1,6 +1,8 @@
 # 能量指令
 _/battleroyale boost [player/clear] [amount/player]_
 
+需要权限等级2
+
 ## 补充能量
 _/battleroyale boost player [amount]_
 
@@ -28,6 +30,8 @@ _/battleroyale boost clear [player]_
 
 # English
 _/battleroyale boost [player/clear] [amount/player]_
+
+Require permission level 2
 
 ## Add Boost
 _/battleroyale boost player [amount]_
