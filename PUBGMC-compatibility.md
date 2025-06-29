@@ -8,6 +8,8 @@
 }
 ```
 
+需要权限等级2
+
 ## 游戏指令
 _/game [init/start/map/lobby/select/leave/reloadConfigs/map] [map/xyz/type/create/map] [radius/map/delete] [center] [xz] [side]_
 
@@ -24,6 +26,8 @@ _/game start [mapName]_
 
 ### 大厅信息
 _/game lobby_
+
+**此命令不需要权限等级**
 
 执行[大厅信息](https://github.com/XColorful/BattleRoyale/wiki/Game-command#大厅信息)
 
@@ -45,6 +49,8 @@ _/game stop_
 
 ### 离开游戏
 _/game leave_
+
+**此命令不需要权限等级**
 
 执行[离开队伍](https://github.com/XColorful/BattleRoyale/wiki/Team-command#离开队伍)
 
@@ -81,6 +87,8 @@ To enable PUBGMC commands, add "pubgmcCommand": true to the registry.json file l
 }
 ```
 
+Require permission level 2
+
 ## Game command
 _/game [init/start/map/lobby/select/leave/reloadConfigs/map] [map/xyz/type/create/map] [radius/map/delete] [center] [xz] [side]_
 
@@ -97,6 +105,8 @@ Execute [Start game](https://github.com/XColorful/BattleRoyale/wiki/Game-command
 
 ### Lobby information
 _/game lobby_
+
+**This command doesn't require permission level**
 
 Execute [Lobby information](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Lobby-information)
 
@@ -118,6 +128,8 @@ Execute [Forcibly end the game](https://github.com/XColorful/BattleRoyale/wiki/G
 
 ### Leave game
 _/game leave_
+
+**This command doesn't require permission level**
 
 Execute [Leave the team](https://github.com/XColorful/BattleRoyale/wiki/Team-command#Leave-the-team)
 
