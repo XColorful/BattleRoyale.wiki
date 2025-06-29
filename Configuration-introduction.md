@@ -1,6 +1,6 @@
 # 配置文件说明
 
-配置文件目录位于 _.minecraft/config/battleroyale_
+配置文件目录位于 _./minecraft/config/battleroyale_
 
 模组会尝试读取每个配置目录下所有 .json 文件
 一般配置文件都具有：
