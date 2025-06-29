@@ -29,6 +29,9 @@
 		- [能量指令](https://github.com/XColorful/BattleRoyale/wiki/Boost-command)
 		- [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
 		- [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
+	- 关于模组
+		- [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats)
+		- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
 
 - [Home](https://github.com/XColorful/BattleRoyale/wiki#English)
 	- [Game type introduction](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction#English)
@@ -61,3 +64,6 @@
 		- [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boost-command#English)
 		- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
 		- [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
+	- About
+		- [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
+		- [Temp data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
