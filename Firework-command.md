@@ -1,7 +1,9 @@
 # 烟花指令
 _/battleroyale firework [player/~ ~ ~/clear] [amount] [interval] [vRange] [hRange]_
 
-**游戏初始化后会清空剩余待生成烟花**
+需要权限等级2
+
+- **游戏初始化后会清空剩余待生成烟花**
 
 ## 添加烟花任务
 _/battleroyale firework [player/~ ~ ~] [amount] [interval] [vRange] [hRange]_
@@ -37,7 +39,8 @@ _/battleroyale firework clear_
 # English
 _/battleroyale firework [player/~ ~ ~] [amount] [interval] [vRange] [hRange]_
 
-**The remaining fireworks will be cleared after the game initialization**
+Require permission level 2
+- **The remaining fireworks will be cleared after the game initialization**
 
 ## Add fireworks task
 _/battleroyale firework [player/~ ~ ~] [amount] [interval] [vRange] [hRange]_
