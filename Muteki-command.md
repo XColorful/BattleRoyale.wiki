@@ -1,6 +1,8 @@
 # 无敌指令
 _/battleroyale muteki [player/clear] [time/player]_
 
+需要权限等级2
+
 ## 添加无敌效果
 _/battleroyale muteki player [time]_
 
@@ -28,6 +30,8 @@ _/battleroyale muteki clear [player]_
 
 # English
 _/battleroyale muteki [player/clear] [time/player]_
+
+Require permission level 2
 
 ## Add Invincibility Effect
 _/battleroyale muteki player [time]_
