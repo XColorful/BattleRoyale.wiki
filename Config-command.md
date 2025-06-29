@@ -1,6 +1,8 @@
 # 切换配置
 _/battleroyale config [loot/game/effect/client] [subType] [id/switch] [fileName]_
 
+需要权限等级2
+
 ## 切换配置文件
 _/battleroyale config [loot/game/effect/client] [subType] switch [fileName]_
 
@@ -35,6 +37,8 @@ _/battleroyale config effect [particle] switch [fileName]_
 ### 客户端配置
 _/battleroyale config client [render/display] switch [fileName]_
 
+**客户端指令不需要权限等级**
+
 - 渲染配置文件：_/battleroyale config client render switch [fileName]_
 - 显示配置文件：_/battleroyale config client display switch [fileName]_
 
@@ -62,6 +66,8 @@ _/battleroyale config client [render/display] [id]_
 
 # English
 _/battleroyale config [loot/game/effect/client] [subType] [id/switch] [fileName]_
+
+Require permission level 2
 
 ## Switch config file
 _/battleroyale config [loot/game/effect/client] [subType] switch [fileName]_
@@ -96,6 +102,8 @@ _/battleroyale config effect [particle] switch [fileName]_
 
 ### Client config
 _/battleroyale config client [render/display] switch [fileName]_
+
+**Client command doesn't require permission level**
 
 - Render config file: _/battleroyale config client render switch [fileName]_
 - Display config file: _/battleroyale config client display switch [fileName]_
