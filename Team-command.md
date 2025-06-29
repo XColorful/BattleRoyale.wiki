@@ -1,6 +1,8 @@
 # 队伍管理
 _/battleroyale team [join/leave/kick/invite/request/accept/decline/id] [player/senderName/requesterName/teamId]_
 
+所有指令均不需要权限
+
 ## 加入队伍
 _/battleroyale team join [teamId]_
 
@@ -87,6 +89,8 @@ _/battleroyale team id_
 
 # English
 _/battleroyale team [join/leave/kick/invite/request/accept/decline/id] [player/senderName/requesterName/teamId]_
+
+All commands don't require permission level
 
 ## Join a team
 _/battleroyale team join [teamId]_
