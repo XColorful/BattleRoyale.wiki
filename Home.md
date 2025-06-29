@@ -77,6 +77,7 @@
 ### 其他指令
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
+- [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 
 ## 关于模组
 
@@ -163,3 +164,12 @@
 ### Other
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
+- [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
+
+## About
+
+### Mod item
+
+### Mod generated file
+
+- [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/)
