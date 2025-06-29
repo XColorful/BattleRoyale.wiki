@@ -1,6 +1,8 @@
 # 临时数据
 _/battleroyale temp [pubgmc/clear] [boolean]_
 
+需要权限等级2
+
 ## 配置类
 _/battleroyale temp pubgmc [boolean]_
 
@@ -19,6 +21,8 @@ _/battleroyale temp clear_
 
 # English
 _/battleroyale temp [pubgmc/clear] [boolean]_
+
+Require permission level 2
 
 ## Configuration category
 _/battleroyale temp pubgmc [boolean]_
