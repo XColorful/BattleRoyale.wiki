@@ -1,6 +1,8 @@
 # 粒子指令
 _/battleroyale particle [~ ~ ~/id/clear] [id/all] [cooldown]_
 
+需要权限等级2
+
 ## 生成粒子效果
 _/battleroyale particle [~ ~ ~/id] [id] [cooldown]_
 
@@ -29,6 +31,8 @@ _/battleroyale particle clear all_
 
 # English
 _/battleroyale particle [~ ~ ~/id/clear] [id/all] [cooldown]_
+
+Require permission level 2
 
 ## Generate Particle Effect
 _/battleroyale particle [~ ~ ~/id] [id] [cooldown]_
