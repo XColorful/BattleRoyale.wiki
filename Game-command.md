@@ -42,6 +42,9 @@ _/battleroyale game start_
 ## 结束游戏
 _/battleroyale game stop_
 
+### 强制结束游戏
+_/battleroyale game stop_
+
 - 将所有游戏玩家传送回大厅
 - 取消新登录的玩家自动加入游戏
 - 清除或保留队伍信息
@@ -117,6 +120,9 @@ If the game manager is not ready, execute _/battleroyale game init_ once, and ca
 - Refill the boost for all game players
 
 ## End the game
+_/battleroyale game stop_
+
+### Forcibly end the game
 _/battleroyale game stop_
 
 - Teleport all game players back to the lobby
