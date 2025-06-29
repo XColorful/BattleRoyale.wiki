@@ -174,4 +174,4 @@
 ### Mod generated file
 
 - [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
-- [Temp data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
+- [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
