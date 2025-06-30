@@ -1,5 +1,5 @@
 # 大逃杀指令
-_/battleroyale game [load/init/start/stop/lobby/toLobby/offset] [xyz]_
+_/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected] [xyz]_
 
 需要权限等级2
 
@@ -82,8 +82,19 @@ _/battleroyale game offset [xyz]_
 使固定出生方式的点位往三个方向分别偏移x、y、z
 > 出生方式的偏移会被出生配置生效的preZoneCenterOffset覆盖
 
+## 查询选定游戏配置
+_/battleroyale game selected_
+
+### 查询全部选定游戏配置
+_/battleroyale game selected_
+
+- 查询选用的[人机配置](https://github.com/XColorful/BattleRoyale/wiki/Bot-config)id及名称
+- 查询选用的[游戏规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)id及名称
+- 查询选用的[出生配置](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)id及名称
+- 查询选用的[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)文件名称及区域数量
+
 # English
-_/battleroyale game [load/init/start/stop/lobby/toLobby/offset] [xyz]_
+_/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected] [xyz]_
 
 Require permission level 2
 
@@ -165,3 +176,14 @@ _/battleroyale game offset [xyz]_
 Shifts the fixed start and end center points of the zone along the x, y, and z axes.
 Shifts the fixed spawn point along the x, y, and z axes.
 > The spawn offset will be overwritten by the effective preZoneCenterOffset in the spawn configuration
+
+## Query selected game config
+_/battleroyale game selected_
+
+### Query all selected game config
+_/battleroyale game selected_
+
+- Query the selected [bot](https://github.com/XColorful/BattleRoyale/wiki/Bot-config#English) id and name
+- Query the selected [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#English) id and name
+- Query the selected [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English) id and name
+- Query the selected [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English) file name and zone quantity
