@@ -32,10 +32,21 @@
 
 - useClientColor：所有区域使用固定颜色渲染，不影响透明度
 - fixedColor：_(useClientColor为"true"时可用)_ 区域颜色，格式#RRGGBB
+- circleSegments：圆形渲染边数
+- ellipseSegments：椭圆渲染边数
+- sphereSegments：球体赤道的渲染边数
+- ellipsoidSegments：椭球赤道的渲染边数
+> - 边数均默认为64，不小于32
+> - 边数越高越平滑，但设置为1024时已经有显著性能差异
+> - 边数设置仅本地生效，不影响区域的判定范围
 ```json
 "zone": {
 	"useClientColor": true,
-	"fixedColor": "#0000FF"
+	"fixedColor": "#0000FF",
+	"circleSegments": 64,
+	"ellipseSegments": 64,
+	"sphereSegments": 64,
+	"ellispoidSegments": 64
 }
 ```
 
@@ -73,9 +84,20 @@
 
 - useClientColor: All zones are rendered with fixed colors, has no impact on transparency
 - fixedColor：_(available when useClientColor is "true")_ Zone color, format \#RRGGBB
+- circleSegments: Number of segments for rendering circles
+- ellipseSegments: Number of segments for rendering ellipses
+- sphereSegments: Number of segments for rendering the equator of a sphere
+- ellipsoidSegments: Number of segments for rendering the equator of an ellipsoid
+> - All segment counts default to 64 and must be no less than 32
+> - Higher segment counts result in a smoother appearance, but a noticeable performance difference can be seen at 1024
+> - The segment count setting is client-side only and does not affect the zone's detection area
 ```json
 "zone": {
 	"useClientColor": true,
-	"fixedColor": "#0000FF"
+	"fixedColor": "#0000FF",
+	"circleSegments": 64,
+	"ellipseSegments": 64,
+	"sphereSegments": 64,
+	"ellispoidSegments": 64
 }
 ```
