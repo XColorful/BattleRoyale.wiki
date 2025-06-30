@@ -77,6 +77,8 @@
 
 ### 游戏配置
 
+- teamMessageExpireSeconds：[申请入队](https://github.com/XColorful/BattleRoyale/wiki/Team-command#申请入队)/[邀请入队](https://github.com/XColorful/BattleRoyale/wiki/Team-command#邀请入队)消息的过期时长
+- teamColors：队伍序号颜色列表，格式为#RRGGBBAA
 - maxPlayerInvalidTime：玩家离开维度或离线累计时间超时将强制淘汰
 - maxBotInvalidTime：人机未加载累计时间超时将强制淘汰
 - removeInvalidTeam：队伍成员离线是否算作倒地
@@ -94,6 +96,11 @@
 > - 在不修改模组代码的情况下，玩家掉线的15秒内仍然渲染区域，对于刻意频繁离线超过15秒的玩家应视为作弊者而不是网络不佳
 ```json
 "game": {
+	"teamMessageExpireSeconds": 300,
+	"teamColors": [
+		"#E9ECEC", "#F07613", "#BD44B3", "#3AAFD9", "#F8C627", "#70B919", "#ED8DAC", "#8E8E86",
+		"#A0A0A0", "#158991", "#792AAC", "#35399D", "#724728", "#546D1B", "#A02722", "#141519"
+	],
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
@@ -187,6 +194,8 @@
 
 ### Game config
 
+- teamMessageExpireSeconds: [Team request](https://github.com/XColorful/BattleRoyale/wiki/Team-command#Team-request)/[Team invitation](https://github.com/XColorful/BattleRoyale/wiki/Team-command#Team-invitation) message expiration time
+- teamColors: Team number color list, format \#RRGGBBAA
 - maxPlayerInvalidTime: The time (in ticks) after which a player leaving the dimension or being offline will be forcibly eliminated
 - maxBotInvalidTime: The time (in ticks) after which an unloaded bot will be forcibly eliminated
 - removeInvalidTeam: Whether a team member being offline counts as being downed
@@ -204,6 +213,11 @@
 > - Without modifying the mod's code, the Zone will still be rendered within 15 seconds after the player is offline. Anyone disconnecting frequently for longer than 15 seconds should be flagged as a cheater, not someone with a bad internet connection.
 ```json
 "game": {
+	"teamMessageExpireSeconds": 300,
+	"teamColors": [
+		"#E9ECEC", "#F07613", "#BD44B3", "#3AAFD9", "#F8C627", "#70B919", "#ED8DAC", "#8E8E86",
+		"#A0A0A0", "#158991", "#792AAC", "#35399D", "#724728", "#546D1B", "#A02722", "#141519"
+	],
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
