@@ -87,6 +87,11 @@
 - teleportWinnerAfterGame：游戏结束后将胜利玩家传送回大厅
 - winnerFireworkId：（暂未生效）庆祝胜利玩家的烟花配置id
 - winnerParticleId：庆祝胜利玩家的粒子配置id
+- messageCleanFrequency：服务端清理过期消息的频率，不小于0
+- messageExpireTime：服务端消息多久算过期，不小于清理频率
+- messageSyncFrequency：服务端强制完整同步消息的频率，不小于过期频率
+> - 客户端有不可修改的过期频率：区域消息、游戏信息消息过期频率为15秒，队伍信息消息过期频率为30秒
+> - 在不修改模组代码的情况下，玩家掉线的15秒内仍然渲染区域，对于刻意频繁离线超过15秒的玩家应视为作弊者而不是网络不佳
 ```json
 "game": {
 	"maxPlayerInvalidTime": 1200,
@@ -97,7 +102,10 @@
 	"teleportAfterGame": true,
 	"teleportWinnerAfterGame": false,
 	"winnerFireworkId": 0,
-	"winnerParticleId": 0
+	"winnerParticleId": 0,
+	"messageCleanFreq": 140,
+	"messageExpireTime": 100,
+	"messageSyncFrequency": 100
 }
 ```
 
@@ -189,6 +197,11 @@
 - teleportWinnerAfterGame: Whether to teleport the winning players back to the lobby after the game ends
 - winnerFireworkId: (Not yet effective) The firework config ID for celebrating the winning players
 - winnerParticleId: The particle config ID for celebrating the winning players
+- messageCleanFrequency: How often the server clears expired messages (minimum 0)
+- messageExpireTime: How long a message stays on the server before expiring (minimum: messageCleanFrequency)
+- messageSyncFrequency: How often the server forces a full message resync (minimum: messageExpireTime)
+> - The client's expiration frequency cannot be changed: Zone and game messages expire after 15 seconds; team messages expire after 30 seconds.
+> - Without modifying the mod's code, the Zone will still be rendered within 15 seconds after the player is offline. Anyone disconnecting frequently for longer than 15 seconds should be flagged as a cheater, not someone with a bad internet connection.
 ```json
 "game": {
 	"maxPlayerInvalidTime": 1200,
@@ -199,6 +212,9 @@
 	"teleportAfterGame": true,
 	"teleportWinnerAfterGame": false,
 	"winnerFireworkId": 0,
-	"winnerParticleId": 0
+	"winnerParticleId": 0,
+	"messageCleanFreq": 140,
+	"messageExpireTime": 100,
+	"messageSyncFrequency": 100
 }
 ```
