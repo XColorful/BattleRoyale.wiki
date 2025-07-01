@@ -1,5 +1,5 @@
 # 重载配置
-_/battleroyale reload [loot/game/effect/client] [subType]_
+_/battleroyale reload [loot/game/effect/client/server] [subType]_
 
 需要权限等级2
 
@@ -113,8 +113,16 @@ _/battleroyale reload client display_
 
 从 _./minecraft/config/battleroyale/client/display_ 重新读取配置文件
 
+## 服务端配置
+_/battleroyale reload server performance_
+
+### 性能配置
+_/battleroyale reload server performance_
+
+从 _./minecraft/config/battleroyale/server/performance_ 重新读取配置文件
+
 # English
-_/battleroyale reload [loot/game/effect/client] [subType]_
+_/battleroyale reload [loot/game/effect/client/server] [subType]_
 
 Require permission level 2
 
@@ -227,3 +235,11 @@ Re-read config files from _./minecraft/config/battleroyale/client/render_
 _/battleroyale reload client display_
 
 Re-read config files from _./minecraft/config/battleroyale/client/display_
+
+## Server config
+_/battleroyale reload server performance_
+
+### Performance config
+_/battleroyale reload server performance_
+
+Re-read config files from _./minecraft/config/battleroyale/server/performance_
