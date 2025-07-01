@@ -1,10 +1,10 @@
 # 切换配置
-_/battleroyale config [loot/game/effect/client] [subType] [id/switch] [fileName]_
+_/battleroyale config [loot/game/effect/client/server] [subType] [id/switch] [fileName]_
 
 需要权限等级2
 
 ## 切换配置文件
-_/battleroyale config [loot/game/effect/client] [subType] switch [fileName]_
+_/battleroyale config [loot/game/effect/client/server] [subType] switch [fileName]_
 
 更改使用的配置文件
 - 不带 _fileName_ 则按文件名顺序切换至下一个
@@ -42,6 +42,11 @@ _/battleroyale config client [render/display] switch [fileName]_
 - 渲染配置文件：_/battleroyale config client render switch [fileName]_
 - 显示配置文件：_/battleroyale config client display switch [fileName]_
 
+### 服务端配置
+_/battleroyale config server [performance] switch [fileName]_
+
+- 性能配置文件：_/battleroyale config server performance switch [fileName]_
+
 ## 切换大逃杀选中配置
 _/battleroyale config game [bot/gamerule/spawn] [id]_
 
@@ -64,13 +69,21 @@ _/battleroyale config client [render/display] [id]_
 
 > 区域渲染将在下一次接收服务端区域消息时生效，通常有几秒的延迟
 
+## 应用选中的服务端配置
+_/battleroyale config server performance [id]_
+
+应用特定配置
+- 如不存在相应id的配置则不应用
+
+- 性能配置：_/battleroyale config performance [id]
+
 # English
-_/battleroyale config [loot/game/effect/client] [subType] [id/switch] [fileName]_
+_/battleroyale config [loot/game/effect/client/server] [subType] [id/switch] [fileName]_
 
 Require permission level 2
 
 ## Switch config file
-_/battleroyale config [loot/game/effect/client] [subType] switch [fileName]_
+_/battleroyale config [loot/game/effect/client/server] [subType] switch [fileName]_
 
 Change the config file used
 - Without _fileName_, switch to the next one in the order of file names
@@ -108,6 +121,11 @@ _/battleroyale config client [render/display] switch [fileName]_
 - Render config file: _/battleroyale config client render switch [fileName]_
 - Display config file: _/battleroyale config client display switch [fileName]_
 
+### Server config
+_/battleroyale config server [performance] switch [fileName]_
+
+- Server config file: _/battleroyale config server performance switch [fileName]_
+
 ## Switch BattleRoyale selected config
 _/battleroyale config game [bot/gamerule/spawn] [id]_
 
@@ -129,3 +147,11 @@ Apply specific configuration
 - Display config: _/battleroyale config display [id]
 
 > Zone rendering will take effect the next time a zone message is received from the server, usually with a delay of several seconds
+
+## Apply selected Server config
+_/battleroyale config server performance [id]_
+
+Apply specific configuration
+- If there is no configuration with the corresponding id, it will not be applied
+
+- Performance config：_/battleroyale config performance [id]
