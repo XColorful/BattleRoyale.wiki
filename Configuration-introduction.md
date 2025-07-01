@@ -41,6 +41,12 @@
 - render：[渲染配置](https://github.com/XColorful/BattleRoyale/wiki/Render-config)
 - display：[显示配置](https://github.com/XColorful/BattleRoyale/wiki/Display-config)
 
+### 服务端配置
+
+位于 _./minecraft/config/battleroyale/server_ 下的子文件夹：
+
+- performance：[性能配置](https://github.com/XColorful/BattleRoyale/wiki/Performance-config)
+
 # English
 
 Configuration directory located in _./minecraft/config/battleroyale_
@@ -83,3 +89,9 @@ Located in subfolders under _./minecraft/config/battleroyale/effect_
 Located in subfolders under _./minecraft/config/battleroyale/client_
 - [Render](https://github.com/XColorful/BattleRoyale/wiki/Render-config#English)
 - [Display](https://github.com/XColorful/BattleRoyale/wiki/Display-config#English)
+
+### Server
+
+Located in subfolders under _./minecraft/config/battleroyale/server_
+
+- [performance](https://github.com/XColorful/BattleRoyale/wiki/Performance-config#English)
