@@ -53,6 +53,10 @@
 - [渲染配置](https://github.com/XColorful/BattleRoyale/wiki/Render-config)
 - [显示配置](https://github.com/XColorful/BattleRoyale/wiki/Display-config)
 
+### 服务端配置
+
+- [性能配置](https://github.com/XColorful/BattleRoyale/wiki/Performance-config)
+
 ## 指令
 
 [指令说明](https://github.com/XColorful/BattleRoyale/wiki/Command-introduction)
@@ -141,6 +145,10 @@
 
 - [Render](https://github.com/XColorful/BattleRoyale/wiki/Render-config#English)
 - [Display](https://github.com/XColorful/BattleRoyale/wiki/Display-config#English)
+
+### Server
+
+- [Performance](https://github.com/XColorful/BattleRoyale/wiki/Performance-config#English)
 
 ## Command
 
