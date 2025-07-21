@@ -45,15 +45,15 @@
 
 ### 游戏刷新设置
 
-maxGameTickLootChunk：每tick最多刷新的区块数，范围[5, 500]
-maxLootDistance：最远刷新区块的曼哈顿（区块）距离，范围[3, 128]
-bfsTolerantCenterDistance：中心容忍距离，使玩家在上次刷新位置一定范围内不立即完整刷新，范围[0, 10]
-maxCachedCenter：缓存记录的中心数量，达到上限自动清理30%，范围[0, 50000]
-maxQueuedChunk：最大待处理区块数，范围[100, 200000]
-bfsFrequency：完整刷新的频率，范围[100, 2147483647]
-instantNextBfs：在bfsFrequency内刷新完成，是否立即开始下一次刷新
-maxCachedLootChunk：缓存记录的刷新区块数量，范围[100, 300000]
-cleanCachedChunk：清理记录的刷新区块的数量，范围[10, 10000]
+- maxGameTickLootChunk：每tick最多刷新的区块数，范围[5, 500]
+- maxLootDistance：最远刷新区块的曼哈顿（区块）距离，范围[3, 128]
+- bfsTolerantCenterDistance：中心容忍距离，使玩家在上次刷新位置一定范围内不立即完整刷新，范围[0, 10]
+- maxCachedCenter：缓存记录的中心数量，达到上限自动清理30%，范围[0, 50000]
+- maxQueuedChunk：最大待处理区块数，范围[100, 200000]
+- bfsFrequency：完整刷新的频率，范围[100, 2147483647]
+- instantNextBfs：在bfsFrequency内刷新完成，是否立即开始下一次刷新
+- maxCachedLootChunk：缓存记录的刷新区块数量，范围[100, 300000]
+- cleanCachedChunk：清理记录的刷新区块的数量，范围[10, 10000]
 ```json
 "game": {
 	"maxGameTickLootChunk": 47,
