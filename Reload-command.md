@@ -15,108 +15,108 @@ _/battleroyale reload_
 
 从 _./minecraft/config/battleroyale_ 重新读取配置文件
 
-## 物资刷新配置
+### 物资刷新配置
 _/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
 
 从 _./minecraft/config/battleroyale/loot_ 重新读取配置文件
 
-### 全部物资刷新配置
+#### 全部物资刷新配置
 _/battleroyale reload loot_
 
 处理所有子命令
 
-### 物资刷新器
+#### 物资刷新器
 _/battleroyale reload loot loot_spawner_
 
 从 _./minecraft/config/battleroyale/loot/loot_spawner_ 重新读取配置文件
 - 不更改世界中已有物资刷新器的lootId，不立即处理物资刷新
 
-### 实体生成器
+#### 实体生成器
 _/battleroyale reload loot entity_spawner_
 
 从  _./minecraft/config/battleroyale/loot/entity_spawner_ 重新读取配置文件
 - 不更改世界中已有实体生成器的lootId，不立即处理实体生成
 
-### 补给箱
+#### 补给箱
 _/battleroyale reload loot airdrop_
 
 从  _./minecraft/config/battleroyale/loot/airdrop_ 重新读取配置文件
 
-### 特殊补给箱
+#### 特殊补给箱
 _/battleroyale reload loot airdrop_special_
 
 从  _./minecraft/config/battleroyale/loot/airdrop_special_ 重新读取配置文件
 
-### 神秘点位
+#### 神秘点位
 _/battleroyale reload loot secret_room_
 
 从  _./minecraft/config/battleroyale/loot/secret_room_ 重新读取配置文件
 
-## 大逃杀游戏配置
+### 大逃杀游戏配置
 _/battleroyale reload game [gamerule/spawn/zone/bot]_
 
 从 _./minecraft/config/battleroyale/game_ 重新读取配置文件
 
-### 全部大逃杀游戏配置
+#### 全部大逃杀游戏配置
 _/battleroyale reload game_
 
 处理所有子命令
 
-### 游戏规则配置
+#### 游戏规则配置
 _/battleroyale reload game gamerule_
 
 从 _./minecraft/config/battleroyale/game/gamerule_ 重新读取配置文件
 
 
-### 出生配置
+#### 出生配置
 _/battleroyale reload game spawn_
 
 从 _./minecraft/config/battleroyale/game/spawn_ 重新读取配置文件
 
-### 区域配置
+#### 区域配置
 
 _/battleroyale reload game zone_
 
 从 _./minecraft/config/battleroyale/game/zone_ 重新读取配置文件
 
-### 人机配置
+#### 人机配置
 
 _/battleroyale reload game bot_
 
 从 _./minecraft/config/battleroyale/game/bot_ 重新读取配置文件
 
-## 效果配置
+### 效果配置
 _/battleroyale reload effect [particle]_
 
-### 所有效果配置
+#### 所有效果配置
 _/battleroyale reload effect_
 
 处理所有子命令
 
-### 粒子配置
+#### 粒子配置
 _/battleroyale reload effect particle_
 
 从 _./minecraft/config/battleroyale/effect/particle_ 重新读取配置文件
 
-## 客户端配置
+### 客户端配置
 _/battleroyale reload client [render/display]_
 
 **客户端指令不需要权限等级**
 
-### 渲染配置
+#### 渲染配置
 _/battleroyale reload client render_
 
 从 _./minecraft/config/battleroyale/client/render_ 重新读取配置文件
 
-### 显示配置
+#### 显示配置
 _/battleroyale reload client display_
 
 从 _./minecraft/config/battleroyale/client/display_ 重新读取配置文件
 
-## 服务端配置
+### 服务端配置
 _/battleroyale reload server performance_
 
-### 性能配置
+#### 性能配置
 _/battleroyale reload server performance_
 
 从 _./minecraft/config/battleroyale/server/performance_ 重新读取配置文件
@@ -138,108 +138,108 @@ _/battleroyale reload_
 
 Re-read config files from _./minecraft/config/battleroyale_
 
-## Loot Config
+### Loot Config
 _/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
 
 Re-read config files from _./minecraft/config/battleroyale/loot_
 
-### All loot config
+#### All loot config
 _/battleroyale reload loot_
 
 Process all sub commands
 
-### Loot spawner
+#### Loot spawner
 _/battleroyale reload loot loot_spawner_
 
 Re-read config files from _./minecraft/config/battleroyale/loot/loot_spawner_
 - Do not change the lootId of existing loot spawners in the world, and do not process loot refreshes immediately
 
-### Entity spawner
+#### Entity spawner
 _/battleroyale reload loot entity_spawner_
 
 Re-read config files from _./minecraft/config/battleroyale/loot/entity_spawner_
 
 - Does not change lootId of existing entity spawners in the world, does not process entity spawns immediately
 
-### Airdrop
+#### Airdrop
 _/battleroyale reload loot airdrop_
 
 Re-read config files from _./minecraft/config/battleroyale/loot/airdrop_
 
-### Special airdrop
+#### Special airdrop
 _/battleroyale reload loot airdrop_special_
 
 Re-read config files from _./minecraft/config/battleroyale/loot/airdrop_special_
 
-### Secret room
+#### Secret room
 _/battleroyale reload loot secret_room_
 
 Reread config files from _./minecraft/config/battleroyale/loot/secret_room_
 
-## BattleRoyale game config
+### BattleRoyale game config
 _/battleroyale reload game [gamerule/spawn/zone/bot]_
 
 Re-read config files from _./minecraft/config/battleroyale/game_
 
-### All BattleRoyale config
+#### All BattleRoyale config
 _/battleroyale reload game_
 
 Process all sub commands
 
-### Gamerule config
+#### Gamerule config
 _/battleroyale reload game gamerule_
 
 Re-read config files from _./minecraft/config/battleroyale/game/gamerule_
 
-### Spawn config
+#### Spawn config
 _/battleroyale reload game spawn_
 
 Re-read config files from _./minecraft/config/battleroyale/game/spawn_
 
-### Zone config
+#### Zone config
 
 _/battleroyale reload game zone_
 
 Re-read config files from _./minecraft/config/battleroyale/game/zone_
 
-### Bot config
+#### Bot config
 
 _/battleroyale reload game bot_
 
 Re-read config files from _./minecraft/config/battleroyale/game/bot_
 
-## Effect config
+### Effect config
 _/battleroyale reload effect [particle]_
 
-### All effect config
+#### All effect config
 _/battleroyale reload effect_
 
 Process all sub commands
 
-### Particle command
+#### Particle command
 _/battleroyale reload effect particle_
 
 Re-read config files from _./minecraft/config/battleroyale/effect/particle_
 
-## Client config
+### Client config
 _/battleroyale reload client [render/display]_
 
 **Client command doesn't require permission level**
 
-### Render config
+#### Render config
 _/battleroyale reload client render_
 
 Re-read config files from _./minecraft/config/battleroyale/client/render_
 
-### Display config
+#### Display config
 _/battleroyale reload client display_
 
 Re-read config files from _./minecraft/config/battleroyale/client/display_
 
-## Server config
+### Server config
 _/battleroyale reload server performance_
 
-### Performance config
+#### Performance config
 _/battleroyale reload server performance_
 
 Re-read config files from _./minecraft/config/battleroyale/server/performance_
