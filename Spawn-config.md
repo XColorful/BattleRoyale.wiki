@@ -107,7 +107,7 @@ _固定点位传送_
 
 ## Spawn entry
 
-### Original spawn types
+### Vanilla spawn types
 
 #### Teleport
 - spawnType: "teleport"
