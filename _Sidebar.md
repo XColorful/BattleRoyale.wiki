@@ -29,6 +29,7 @@
 		- [粒子指令](https://github.com/XColorful/BattleRoyale/wiki/Particle-command)
 		- [能量指令](https://github.com/XColorful/BattleRoyale/wiki/Boost-command)
 		- [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
+		- [生成配置](https://github.com/XColorful/BattleRoyale/wiki/Example-command): _/battleroyale example_
 		- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command)
 		- [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 	- 关于模组
@@ -66,6 +67,7 @@
 		- [Particle effect](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English)
 		- [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boost-command#English)
 		- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
+		- [Generate config](https://github.com/XColorful/BattleRoyale/wiki/Example-command#English): _/battleroyale example_
 		- [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#English)
 		- [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
 	- About
