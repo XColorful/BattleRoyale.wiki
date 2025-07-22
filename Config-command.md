@@ -32,7 +32,7 @@ _/battleroyale config game [bot/gamerule/spawn/zone] switch [fileName]_
 ### 效果配置
 _/battleroyale config effect [particle] switch [fileName]_
 
-- 粒子配置文件：_/battleroyale config effect particle switch [fileName]
+- 粒子配置文件：_/battleroyale config effect particle switch [fileName]_
 
 ### 客户端配置
 _/battleroyale config client [render/display] switch [fileName]_
@@ -64,8 +64,8 @@ _/battleroyale config client [render/display] [id]_
 应用特定配置
 - 如不存在相应id的配置则不应用
 
-- 渲染配置： _/battleroyale config render [id]
-- 显示配置： _/battleroyale config display [id]
+- 渲染配置： _/battleroyale config render [id]_
+- 显示配置： _/battleroyale config display [id]_
 
 > 区域渲染将在下一次接收服务端区域消息时生效，通常有几秒的延迟
 
@@ -75,7 +75,7 @@ _/battleroyale config server performance [id]_
 应用特定配置
 - 如不存在相应id的配置则不应用
 
-- 性能配置：_/battleroyale config performance [id]
+- 性能配置：_/battleroyale config performance [id]_
 
 # English
 _/battleroyale config [loot/game/effect/client/server] [subType] [id/switch] [fileName]_
@@ -111,7 +111,7 @@ _/battleroyale config game [bot/gamerule/spawn/zone] switch [fileName]_
 ### Effect config
 _/battleroyale config effect [particle] switch [fileName]_
 
-- Particle config file: _/battleroyale config effect particle switch [fileName]
+- Particle config file: _/battleroyale config effect particle switch [fileName]_
 
 ### Client config
 _/battleroyale config client [render/display] switch [fileName]_
@@ -143,8 +143,8 @@ _/battleroyale config client [render/display] [id]_
 Apply specific configuration
 - If there is no configuration with the corresponding id, it will not be applied
 
-- Render config: _/battleroyale config render [id]
-- Display config: _/battleroyale config display [id]
+- Render config: _/battleroyale config render [id]_
+- Display config: _/battleroyale config display [id]_
 
 > Zone rendering will take effect the next time a zone message is received from the server, usually with a delay of several seconds
 
@@ -154,4 +154,4 @@ _/battleroyale config server performance [id]_
 Apply specific configuration
 - If there is no configuration with the corresponding id, it will not be applied
 
-- Performance config：_/battleroyale config performance [id]
+- Performance config：_/battleroyale config performance [id]_
