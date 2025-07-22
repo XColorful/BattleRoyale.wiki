@@ -15,14 +15,12 @@ _/battleroyale reload_
 
 从 _./minecraft/config/battleroyale_ 重新读取配置文件
 
-### 物资刷新配置
+### 全部物资刷新配置
 _/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
 
 从 _./minecraft/config/battleroyale/loot_ 重新读取配置文件
 
-#### 全部物资刷新配置
 _/battleroyale reload loot_
-
 处理所有子命令
 
 #### 物资刷新器
@@ -52,14 +50,12 @@ _/battleroyale reload loot secret_room_
 
 从  _./minecraft/config/battleroyale/loot/secret_room_ 重新读取配置文件
 
-### 大逃杀游戏配置
+### 全部大逃杀游戏配置
 _/battleroyale reload game [gamerule/spawn/zone/bot]_
 
 从 _./minecraft/config/battleroyale/game_ 重新读取配置文件
 
-#### 全部大逃杀游戏配置
 _/battleroyale reload game_
-
 处理所有子命令
 
 #### 游戏规则配置
@@ -85,12 +81,12 @@ _/battleroyale reload game bot_
 
 从 _./minecraft/config/battleroyale/game/bot_ 重新读取配置文件
 
-### 效果配置
+### 全部效果配置
 _/battleroyale reload effect [particle]_
 
-#### 所有效果配置
-_/battleroyale reload effect_
+从 _./minecraft/config/battleroyale/effect_ 重新读取配置文件
 
+_/battleroyale reload effect_
 处理所有子命令
 
 #### 粒子配置
@@ -98,10 +94,15 @@ _/battleroyale reload effect particle_
 
 从 _./minecraft/config/battleroyale/effect/particle_ 重新读取配置文件
 
-### 客户端配置
+### 全部客户端配置
 _/battleroyale reload client [render/display]_
 
 **客户端指令不需要权限等级**
+
+从 _./minecraft/config/battleroyale/client_ 重新读取配置文件
+
+_/battleroyale reload client_
+处理所有子命令
 
 #### 渲染配置
 _/battleroyale reload client render_
@@ -113,8 +114,13 @@ _/battleroyale reload client display_
 
 从 _./minecraft/config/battleroyale/client/display_ 重新读取配置文件
 
-### 服务端配置
+### 全部服务端配置
 _/battleroyale reload server performance_
+
+从 _./minecraft/config/battleroyale/server_ 重新读取配置文件
+
+_/battleroyale reload server_
+处理所有子命令
 
 #### 性能配置
 _/battleroyale reload server performance_
@@ -138,14 +144,12 @@ _/battleroyale reload_
 
 Re-read config files from _./minecraft/config/battleroyale_
 
-### Loot Config
+### All loot Config
 _/battleroyale reload loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
 
 Re-read config files from _./minecraft/config/battleroyale/loot_
 
-#### All loot config
 _/battleroyale reload loot_
-
 Process all sub commands
 
 #### Loot spawner
@@ -176,14 +180,12 @@ _/battleroyale reload loot secret_room_
 
 Reread config files from _./minecraft/config/battleroyale/loot/secret_room_
 
-### BattleRoyale game config
+### All BattleRoyale game config
 _/battleroyale reload game [gamerule/spawn/zone/bot]_
 
 Re-read config files from _./minecraft/config/battleroyale/game_
 
-#### All BattleRoyale config
 _/battleroyale reload game_
-
 Process all sub commands
 
 #### Gamerule config
@@ -208,12 +210,12 @@ _/battleroyale reload game bot_
 
 Re-read config files from _./minecraft/config/battleroyale/game/bot_
 
-### Effect config
+### All effect config
 _/battleroyale reload effect [particle]_
 
-#### All effect config
-_/battleroyale reload effect_
+Re-read config files from _./minecraft/config/battleroyale/effect_
 
+_/battleroyale reload effect_
 Process all sub commands
 
 #### Particle command
@@ -221,10 +223,15 @@ _/battleroyale reload effect particle_
 
 Re-read config files from _./minecraft/config/battleroyale/effect/particle_
 
-### Client config
+### All client config
 _/battleroyale reload client [render/display]_
 
 **Client command doesn't require permission level**
+
+Re-read config files from _./minecraft/config/battleroyale/client_
+
+_/battleroyale reload client_
+Process all sub commands
 
 #### Render config
 _/battleroyale reload client render_
@@ -236,8 +243,13 @@ _/battleroyale reload client display_
 
 Re-read config files from _./minecraft/config/battleroyale/client/display_
 
-### Server config
+### All server config
 _/battleroyale reload server performance_
+
+Re-read config files from _./minecraft/config/battleroyale/server_
+
+_/battleroyale reload server_
+Process all sub commands
 
 #### Performance config
 _/battleroyale reload server performance_
