@@ -39,7 +39,6 @@ _/battleroyale game start_
 - 若无就绪的区域则取消执行
 - 若无出生信息则取消执行
 - 开始记录大逃杀游戏统计数据
-- 为所有游戏玩家补满能量条
 
 ## 结束游戏
 _/battleroyale game stop_
@@ -134,7 +133,6 @@ If the game manager is not ready, execute _/battleroyale game init_ once, and ca
 - Cancel execution if there is no pending zone
 - Cancel execution if there is no spawn information
 - Start recording battle royale game statistics
-- Refill the boost for all game players
 
 ## End the game
 _/battleroyale game stop_
