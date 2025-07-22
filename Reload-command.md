@@ -218,7 +218,7 @@ Re-read config files from _./minecraft/config/battleroyale/effect_
 _/battleroyale reload effect_
 Process all sub commands
 
-#### Particle command
+#### Particle config
 _/battleroyale reload effect particle_
 
 Re-read config files from _./minecraft/config/battleroyale/effect/particle_
