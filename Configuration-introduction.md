@@ -1,54 +1,97 @@
-# 指令说明
+# 配置文件说明
 
-以 _/battleroyale_ 开头
+配置文件目录位于 _./minecraft/config/battleroyale_
 
-### 配置指令
+模组会尝试读取每个配置目录下所有 .json 文件
+一般配置文件都具有：
+- id：配置唯一id，遇到重复id则覆盖，不小于0
+- default：当配置文件里任意单个配置设置为true，则默认选用该文件/配置（该项可选，默认为 _false_ ）
+- name：给配置起名，可重复
+- color：用途不同的颜色，可使用 _\#RRGGBB_ 或 _\#RRGGBBAA_
 
-- [切换配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command)：_/battleroyale config_
-- [重载配置](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)：_/battleroyale reload_
+一个配置文件内可包含多个配置，用方括号包围，内部每个花括号为一项配置
 
-### 游戏指令
+### 物资刷新配置
 
-- [大逃杀指令](https://github.com/XColorful/BattleRoyale/wiki/Game-command)：_/battleroyale game_
-- [队伍管理](https://github.com/XColorful/BattleRoyale/wiki/Team-command)：_/battleroyale team_
+位于 _./minecraft/config/battleroyale/loot_ 下的子文件夹：
+- airdrop：补给箱配置文件
+- airdrop_special：特殊补给箱配置文件
+- entity_spawner：实体生成器配置文件
+- loot_spawner：物资刷新器配置文件
+- secret_room：暂未使用
 
-### 效果指令
+以上刷新配置均使用[通用刷新配置](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config)
 
-- [烟花指令](https://github.com/XColorful/BattleRoyale/wiki/Firework-command)：_/battleroyale firework_
-- [无敌指令](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command)：_/battleroyale muteki_
-- [粒子指令](https://github.com/XColorful/BattleRoyale/wiki/Particle-command)：_/battleroyale particle_
-- [能量指令](https://github.com/XColorful/BattleRoyale/wiki/Boost-command)：_/battleroyale boost_
+### 大逃杀游戏配置
 
-### 其他指令
+位于 _./minecraft/config/battleroyale/game_ 下的子文件夹：
+- gamerule：[游戏规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config)
+- spawn：[出生配置](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)
+- zone：[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
+- bot：[人机配置](https://github.com/XColorful/BattleRoyale/wiki/Bot-config)
 
-- [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)：_/battleroyale loot_
-- [生成配置](https://github.com/XColorful/BattleRoyale/wiki/Example-command): _/battleroyale example_
-- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command)：_/battleroyale temp_
-- [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
+### 效果配置
+
+位于 _./minecraft/config/battleroyale/effect_ 下的子文件夹：
+- particle：[粒子配置](https://github.com/XColorful/BattleRoyale/wiki/Particle-config)
+
+### 客户端配置
+
+位于 _./minecraft/config/battleroyale/client_ 下的子文件夹：
+- render：[渲染配置](https://github.com/XColorful/BattleRoyale/wiki/Render-config)
+- display：[显示配置](https://github.com/XColorful/BattleRoyale/wiki/Display-config)
+
+### 服务端配置
+
+位于 _./minecraft/config/battleroyale/server_ 下的子文件夹：
+
+- performance：[性能配置](https://github.com/XColorful/BattleRoyale/wiki/Performance-config)
 
 # English
 
-Start with _/battleroyale_
+Configuration directory located in _./minecraft/config/battleroyale_
 
-### Config
+The mod will attempt to read every .json file in each config directory
+Generally, the configuration will has:
+- id: a unique id, overwrite if duplicate, not less than 0
+- default: When any single configuration in the file is set to true, the file/config is selected by default (optional, defaults to _false_ )
+- name: name the config, can be repeated
+- color: color for different purposes, use _\#RRGGBB_ or _\#RRBBGGAA_
 
-- [Switch config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#English): _/battleroyale config_
-- [Reload config](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English): _/battleroyale reload_
+A config file can contain multiple configs, surrounded by square brackets, each curly brace inside is a single config
 
-### Game
+### Loot
 
-- [BattleRoyale command](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English): _/battleroyale game_
-- [Team management](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English): _/battleroyale team_
+Located in subfolders under _./minecraft/config/battleroyale/loot_
+- airdrop
+- airdrop_special
+- entity_spawner: for battleroyale:entity_spawner
+- loot_spawner: for battleroyale:loot_spawner
+- secret_room: currently has no idea
+
+All of them use the [General loot](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config#English)
+
+### BattleRoyale
+
+Located in subfolders under _./minecraft/config/battleroyale/game_
+- [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#English)
+- [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English)
+- [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
+- [bot](https://github.com/XColorful/BattleRoyale/wiki/Bot-config#English)
 
 ### Effect
-- [Firework generation](https://github.com/XColorful/BattleRoyale/wiki/Firework-command#English): _/battleroyale firework_
-- [Muteki time](https://github.com/XColorful/BattleRoyale/wiki/Muteki-command#English): _/battleroyale muteki_
-- [Particle effect](https://github.com/XColorful/BattleRoyale/wiki/Particle-command#English): _/battleroyale particle_
-- [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boost-command#English)：_/battleroyale boost_
 
-### Other
+Located in subfolders under _./minecraft/config/battleroyale/effect_
+- [particle](https://github.com/XColorful/BattleRoyale/wiki/Particle-config#English)
 
-- [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English): _/battleroyale loot_
-- [Generate config](https://github.com/XColorful/BattleRoyale/wiki/Example-command#English): _/battleroyale example_
-- [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#English)：_/battleroyale temp_
-- [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
+### Client
+
+Located in subfolders under _./minecraft/config/battleroyale/client_
+- [Render](https://github.com/XColorful/BattleRoyale/wiki/Render-config#English)
+- [Display](https://github.com/XColorful/BattleRoyale/wiki/Display-config#English)
+
+### Server
+
+Located in subfolders under _./minecraft/config/battleroyale/server_
+
+- [performance](https://github.com/XColorful/BattleRoyale/wiki/Performance-config#English)
