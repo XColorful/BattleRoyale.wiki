@@ -22,6 +22,7 @@
 ### 其他指令
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)：_/battleroyale loot_
+- [生成配置](https://github.com/XColorful/BattleRoyale/wiki/Example-command): _/battleroyale example_
 - [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command)：_/battleroyale temp_
 - [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 
@@ -48,5 +49,6 @@ Start with _/battleroyale_
 ### Other
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English): _/battleroyale loot_
+- [Generate config](https://github.com/XColorful/BattleRoyale/wiki/Example-command#English): _/battleroyale example_
 - [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#English)：_/battleroyale temp_
 - [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
