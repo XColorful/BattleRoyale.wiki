@@ -77,8 +77,8 @@ _/battleroyale game offset [xyz]_
 ### 区域偏移
 _/battleroyale game offset [xyz]_
 
-使区域的固定起止中心往三个方向分别偏移x、y、z
-使固定出生方式的点位往三个方向分别偏移x、y、z
+- 使区域的固定起止中心往三个方向分别偏移x、y、z
+- 使固定出生方式的点位往三个方向分别偏移x、y、z
 > 出生方式的偏移会被出生配置生效的preZoneCenterOffset覆盖
 
 ## 查询选定游戏配置
@@ -171,8 +171,8 @@ _/battleroyale game offset [xyz]_
 ### Zone offset
 _/battleroyale game offset [xyz]_
 
-Shifts the fixed start and end center points of the zone along the x, y, and z axes.
-Shifts the fixed spawn point along the x, y, and z axes.
+- Shifts the fixed start and end center points of the zone along the x, y, and z axes.
+- Shifts the fixed spawn point along the x, y, and z axes.
 > The spawn offset will be overwritten by the effective preZoneCenterOffset in the spawn configuration
 
 ## Query selected game config
