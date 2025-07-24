@@ -1,6 +1,7 @@
 # 指令说明
 
 以 _/battleroyale_ 开头
+> 自0.2.5起，可以用 _/cbr_ 开头，但Wiki中仍然使用更清晰的"battleroyale"
 
 ### 配置指令
 
@@ -29,6 +30,7 @@
 # English
 
 Start with _/battleroyale_
+> Since 0.2.5, you can start with _/cbr_, but the wiki still uses the clearer "battleroyale"
 
 ### Config
 
