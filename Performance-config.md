@@ -26,10 +26,12 @@
 ### 公共设置
 
 - lootVanillaChest：是否刷新原版箱子
+- removeLootTable：是否移除原版战利品刷新
 - removeNoGameidEntity：是否清除未添加游戏ID的掉落物/实体
 ```json
 "common": {
 	"lootVanillaChest": true,
+	"removeLootTable": false,
 	"removeNoGameidEntity": false
 }
 ```
@@ -96,10 +98,12 @@
 ### General Settings
 
 - lootVanillaChest: Whether to loot vanilla chests.
+- removeLootTable: Whether to remove vanilla loot table.
 - removeNoGameidEntity: Whether to clear dropped items or entities that do not have a game ID.
 ```json
 "common": {
 	"lootVanillaChest": true,
+	"removeLootTable": false,
 	"removeNoGameidEntity": false
 }
 ```
