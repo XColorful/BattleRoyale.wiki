@@ -196,6 +196,79 @@ lootId：
 }
 ```
 
+#### 群系刷新
+
+刷新方块位于指定群系时不刷新
+- invert：是否将列表作为白名单
+- filter：群系列表
+```json
+{
+	"lootType": "biome",
+	"invert": false,
+	"filter": [
+		"minecraft:plains"
+	],
+	"entry": {
+		刷新词条
+	}
+}
+```
+
+#### 建筑刷新
+
+刷新方块处在/不在特定建筑内则刷新
+- invert：是否将列表作为白名单
+- filter：建筑列表
+> 注意：村庄范围为村庄房子内部
+```json
+{
+	"lootType": "structure",
+	"invert": true,
+	"filter": [
+		"minecraft:village_plains"
+	],
+	"entry": {
+		刷新词条
+	}
+}
+```
+
+#### 正则刷新
+
+刷新方块的NBT符合正则表达式则刷新
+- invert：反转判定逻辑
+- regex：正则表达式字符串
+```json
+{
+	"lootType": "regex",
+	"invert": false,
+	"regex": "",
+	"entry": {
+		刷新词条
+	}
+}
+```
+
+#### 范围刷新
+暂未实现
+
+刷新方块在区域范围内/外则刷新
+- dynamic：是否将区域形状推迟到刷新时计算
+- zoneShape：同[区域形状词条](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#区域形状词条)
+```json
+{
+	"lootType": "range",
+	"dynamic": false,
+	"zoneShape": {    
+		"zoneShapeType": 区域形状类型
+		区域形状属性
+	},
+	"entry": {
+		刷新词条
+	}
+}
+```
+
 ### 实际刷新词条（最内层）
 
 #### 物品刷新
@@ -247,6 +320,66 @@ lootId：
 ```json
 {
 	"lootType": "none"
+}
+```
+
+### 功能刷新词条（最内层）
+
+#### 消息刷新
+
+发送消息至聊天栏
+- onlyGamePlayer：是否仅向游戏玩家发送
+- sendPosition：是否发送坐标（作为前缀）
+- message：发送的字面消息
+- messageColor：发送消息的颜色，格式为 \#RRGGBB
+```json
+{
+	"lootType": "message",
+	"onlyGamePlayer": false,
+	"sendPosition": true,
+	"message": "稀有物资刷新！",
+	"messageColor": "FF0000"
+}
+```
+
+#### 标签刷新
+暂未实现
+
+修改方块的NBT标签
+> LootTable标签只能写入**字符串**，否则无法覆盖
+```json
+{
+	"lootType": "nbt",
+	"overwrite": false,
+	"nbt": {
+		NBT 标签
+	},
+	"keyDelete": [
+		"GameId",
+		"ConfigId"
+	]
+}
+```
+
+#### 区域生成
+暂未实现
+
+生成指定区域
+- offset：临时偏移
+- addGlobalOffset：是否将全局偏移加至临时偏移
+- alterOffset：是否将临时偏移保留至全局偏移
+- zone：同[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
+```json
+{
+	"lootType": "zone",
+	"offset": "",
+	"addGlobalOffset": true,
+	"alterOffset": false,
+	"zone": {
+		"zoneId": 1000,
+		"zoneName": "",
+		...
+	}
 }
 ```
 
@@ -436,10 +569,83 @@ Randomly shuffle the internal loot and select [min, max] loots.
 
 #### Clean loot
 
-Remove all empty loot
+Remove all Empty loot
 ```json
 {
 	"lootType": "clean",
+	"entry": {
+		LOOT ENTRY
+	}
+}
+```
+
+#### Biome loot
+
+Generate loot only if the block is/isn't in specified biomes.
+- invert: Whether to treat the list as a whitelist.
+- filter: A list of biome
+```json
+{
+	"lootType": "biome",
+	"invert": false,
+	"filter": [
+		"minecraft:plains"
+	],
+	"entry": {
+		LOOT ENTRY
+	}
+}
+```
+
+#### Structure loot
+
+Generate loot if the block is inside/outside a specified structure.
+- invert: Whether to treat the list as a whitelist.
+- filter: A list of structures.
+> Note: The village range is the interior of the village house
+```json
+{
+	"lootType": "structure",
+	"invert": true,
+	"filter": [
+		"minecraft:village"
+	],
+	"entry": {
+		LOOT ENTRY
+	}
+}
+```
+
+#### Regex loot
+
+Generate loot if the block's NBT data matches a given regular expression.
+- invert: Negate the result
+- regex: The regular expression string to match against the block's NBT data.
+```json
+{
+	"lootType": "regex",
+	"invert": false,
+	"regex": "",
+	"entry": {
+		LOOT ENTRY
+	}
+}
+```
+
+#### Range loot
+Not implemented yet.
+
+Generate loot if the block is inside/outside a specified area.
+- dynamic: Whether to calculate the zone shape at loot generation time.
+- zoneShape: Same as [Zone shape entry](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#Zone-shape-entry)
+```json
+{
+	"lootType": "range",
+	"dynamic": false,
+	"zoneShape": {  
+		"zoneShapeType": ZONE SHAPE TYPE
+		ZONE SHAPE PROPERTY
+	},
 	"entry": {
 		LOOT ENTRY
 	}
@@ -498,5 +704,65 @@ Do nothing.
 ```json
 {
 "lootType": "none"
+}
+```
+
+### Function loot entry (innermost nesting)
+
+#### Message loot
+
+Sends message to chat
+- onlyGamePlayer: Whether to send only to game players
+- sendPosition: Whether to send coordinates (as prefix)
+- message: the literal message to send
+- messageColor: the color of the message, format \#RRGGBB
+```json
+{
+	"lootType": "message",
+	"onlyGamePlayer": false,
+	"sendPosition": true,
+	"message": "Rare loot generated!"
+	"messageColor": "FF0000"
+}
+```
+
+#### NBT loot
+Not implemented yet.
+
+Modify the NBT tag of a block
+> The LootTable tag can only be written with a **string**, otherwise it cannot be overwritten
+```json
+{
+	"lootType": "nbt",
+	"overwrite": false,
+	"nbt": {
+		NBT tag
+	},
+	"keyDelete": [
+		"GameId",
+		"ConfigId"
+	]
+}
+```
+
+#### Zone loot
+Not implemented yet.
+
+Generate a specified zone
+- offset: Temporary offset
+- addGlobalOffset: Whether to add the current global offset to the temporary offset
+- alterOffset: Whether to apply the temporary offset to the global offset
+- zone: Same as [Zone ocnfig](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English)
+```json
+{
+	"lootType": "zone",
+	"offset": "",
+	"addGlobalOffset": true,
+	"alterOffset": false,
+	"zone": {
+		"zoneId": 1000,
+		"zoneName": "",
+		...
+	}
 }
 ```
