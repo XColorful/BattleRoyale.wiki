@@ -17,20 +17,20 @@
 > 例如区域0延迟90秒，区域1延迟60秒，区域1叠加区域0后变为150秒，此时区域2若叠加区域1则可获得150秒延迟
 ```json
 {
-"zoneId": 0,
-"zoneName": "Blue opaque border",
-"zoneColor": "#0000FFFF",
-"preZoneDelayId": -1,
-"zoneDelay": 0,
-"zoneTime": 12000,
-"zoneFunc": {
-	"zoneFuncType": 区域功能类型
-	区域功能属性
-},
-"zoneShape": {
-	"zoneShapeType": 区域形状类型
-	区域形状属性
-}
+	"zoneId": 0,
+	"zoneName": "Blue opaque border",
+	"zoneColor": "#0000FFFF",
+	"preZoneDelayId": -1,
+	"zoneDelay": 0,
+	"zoneTime": 12000,
+	"zoneFunc": {
+		"zoneFuncType": 区域功能类型
+		区域功能属性
+	},
+	"zoneShape": {
+		"zoneShapeType": 区域形状类型
+		区域形状属性
+	}
 },
 ```
 
@@ -210,20 +210,20 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 > For example, zone 0 has a delay of 90 seconds, zone 1 has a delay of 60 seconds, and zone 1 becomes 150 seconds by adding zone 0. At this time, if zone 2 add zone 1, it can get a 150-second delay
 ```json
 {
-"zoneId": 0,
-"zoneName": "Blue opaque border",
-"zoneColor": "#0000FFFF",
-"preZoneDelayId": -1,
-"zoneDelay": 0,
-"zoneTime": 12000,
-"zoneFunc": {
-	"zoneFuncType": ZONE FUNCTION TYPE
-	ZONE FUNC PROPERTY
-},
-"zoneShape": {
-	"zoneShapeType": ZONE SHAPE TYPE
-	ZONE SHAPE PROPERTY
-}
+	"zoneId": 0,
+	"zoneName": "Blue opaque border",
+	"zoneColor": "#0000FFFF",
+	"preZoneDelayId": -1,
+	"zoneDelay": 0,
+	"zoneTime": 12000,
+	"zoneFunc": {
+		"zoneFuncType": ZONE FUNCTION TYPE
+		ZONE FUNC PROPERTY
+	},
+	"zoneShape": {
+		"zoneShapeType": ZONE SHAPE TYPE
+		ZONE SHAPE PROPERTY
+	}
 },
 ```
 
