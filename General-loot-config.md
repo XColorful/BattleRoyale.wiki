@@ -331,7 +331,7 @@ lootId：
 - onlyGamePlayer：是否仅向游戏玩家发送
 - sendPosition：是否发送坐标（作为前缀）
 - message：发送的字面消息
-- messageColor：发送消息的颜色，格式为 \#RRGGBB
+- messageColor：发送消息的颜色，格式为 _\#RRGGBB_
 ```json
 {
 	"lootType": "message",
@@ -715,7 +715,7 @@ Sends message to chat
 - onlyGamePlayer: Whether to send only to game players
 - sendPosition: Whether to send coordinates (as prefix)
 - message: the literal message to send
-- messageColor: the color of the message, format \#RRGGBB
+- messageColor: the color of the message, format _\#RRGGBB_
 ```json
 {
 	"lootType": "message",
