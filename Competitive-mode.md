@@ -131,6 +131,8 @@
 - 缩圈不安全区：半透明颜色，秒杀伤害
 - 四角移动不安全区：低透明颜色，高伤害
 
+---
+
 ### 边界驱逐
 玩家随机分布到地图各处，地图中间的不安全区不断扩大的同时边界也朝不安全区的终点收缩。形成“回”字行区域后，四角生成矩形不安全区向内移动，分隔地图四方。四个矩形同时顺时针移动，四方区域被挤压的同时引发不同队伍开战，队伍可提前在终点等待埋伏被迫迁徙的队伍。在挤压完毕后，中间和边界不安全区保持圈中圈的方式向中心缩小，其一缩小至梅花桩后，边界外接圆随机缩小至梅花桩。
 
@@ -184,6 +186,8 @@
 - 决战通道不安全区：半透明颜色，初始边长为 _a_ ，缩小至 _b_ （决战区域大小）后结束（此时初始边界缩小至 _a_ ）
 - 决战区域安全区：半透明颜色，初始半径为决战区域 _1.414_ 倍，随机往决战区域缩小至梅花桩
 
+---
+
 ### 螺旋围堵
 玩家队伍分布在各处，可活动区域被分割为蚊香状，边界外的安全区不断向中间收缩成梅花桩，中心区域向四周扩展高伤害不安全区。环环间隔的毒伤非秒杀伤害，但没有足够的伤害吸收无法强行跨越。可提前向内圈移动进行埋伏，或是主动向外圈移动偷袭埋伏者。最内层的间隔厚度薄且强行通过的伤害不致命，提前到达中心区域的队伍将四面受敌。中心区域还将不断向外发射扩大的驱逐光柱干扰外圈队伍。
 
@@ -235,6 +239,8 @@
 **区域配置**：
 - 固定边界安全区：不透明颜色，秒杀伤害
 - 缩圈安全区：低透明颜色，高伤害，缩圈延迟较久
+
+---
 
 ### 大战场
 两军决战，地图内随机生成封锁光柱增加活动限制，在混乱的大战场上互帮互助，不断杀敌，取得最后的胜利。
@@ -395,6 +401,8 @@ Player teams are spread out. The unsafe zone in the middle of the map continuous
 - Shrinking Unsafe Zone: Semi-transparent color, instant kill damage.
 - Moving Corner Unsafe Zone: Low transparency color, high damage.
 
+---
+
 ### Zone Purge
 Players are randomly distributed across the map. The unsafe zone in the middle of the map continuously expands while the boundaries also contract towards the unsafe zone's endpoint. After forming a "回" (return) shaped area, rectangular unsafe zones generate at the four corners, moving inwards to divide the map into four sections. The four rectangles move clockwise simultaneously, squeezing the four areas and triggering conflicts between different teams. Teams can wait at the endpoint to ambush forced-migration teams. After the squeeze is complete, the middle and boundary unsafe zones continue to shrink towards the center in a circle-within-a-circle manner. Once one shrinks to a plum blossom shape, the outer circle boundary randomly shrinks to a plum blossom shape.
 
@@ -449,6 +457,8 @@ Each 4-player team is dispersed into four quadrants of the map. During intense b
 - Battle Channel Unsafe Zone: Semi-transparent color, initial side length _a_ , shrinks to _b_ (battle zone size) then ends (at which point the initial boundary has shrunk to _a_ ).
 - Battle Zone Safe Zone: Semi-transparent color, initial radius _1.414_ times the battle zone, randomly shrinks towards the battle zone to a plum blossom shape.
 
+---
+
 ### Spiral Containment
 Player teams are spread out. The active area is divided into a spiral shape, with the safe zone outside the boundary continuously shrinking towards the center into a plum blossom shape, while the central area expands outward with high-damage unsafe zones. The spaced toxic damage is not instant kill, but cannot be forcefully crossed without sufficient damage absorption. Teams can move into the inner circle early to ambush, or actively move into the outer circle to surprise ambushers. The innermost gaps are thin and the damage from forced passage is not lethal, but teams reaching the central area early will be vulnerable from all sides. The central area will also continuously emit expanding expulsion beams outward to interfere with outer circle teams.
 
@@ -500,6 +510,8 @@ Two teams of players start from fixed spawn points, aiming to eliminate the enem
 **Zone Configuration**:
 - Fixed Boundary Safe Zone: Opaque color, instant kill damage.
 - Shrinking Safe Zone: Low transparency color, high damage, longer shrinking delay.
+
+---
 
 ### Grand Battlefield
 Two armies clash. Random blockade beams generate within the map to restrict activity. Players must cooperate and eliminate enemies in the chaotic grand battlefield to achieve final victory.
