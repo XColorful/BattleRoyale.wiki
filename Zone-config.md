@@ -31,7 +31,7 @@
 		"zoneShapeType": 区域形状类型
 		区域形状属性
 	}
-},
+}
 ```
 
 ## 区域功能词条
@@ -117,9 +117,9 @@
 - fixed：_（centerType为"fixed"时可用）_ 区域底面中心坐标
 - previousZoneId：_（centerType为"previous"或"relative"时可用）_ start、end词条分别使用区域id选定先前区域
 - progress：_（centerType为"previous"或"relative"时可用）_ 范围[0,1]，选定区域开始到结束进度中某时刻
-- relative：_(centerType为"relative"时可用)_ 在获取到先前区域坐标后加上该向量
-- playerId：_(centerType为"lockPlayer"时可用)_ 在玩家列表里选定该id的玩家，0则表示随机，没找到则该区域生成失败
-- selectStanding：_(centerType为"lockPlayer"时可用)_ 是否在未被淘汰玩家列表里锁定玩家位置
+- relative：_（centerType为"relative"时可用）_ 在获取到先前区域坐标后加上该向量
+- playerId：_（centerType为"lockPlayer"时可用）_ 在玩家列表里选定该id的玩家，0则表示随机，没找到则该区域生成失败
+- selectStanding：_（centerType为"lockPlayer"时可用）_ 是否在未被淘汰玩家列表里锁定玩家位置
 - randomRange：确定坐标后，x、z方向速记偏移[-randomRange, randomRange]
 - playerCenterLerp：取坐标到玩家中心点的向量，将坐标加上该倍数的向量（例如设置为1，则等价于玩家中心点，设置为0.5，则为距离中点）
 
@@ -135,7 +135,7 @@
 - fixed：_（dimensionType为"fixed"时可用）_ 区域维度，y方向为中心点起往上的高度
 - previousZoneId：_（dimensionType为"previous"或"relative"时可用）_ start、end词条分别使用区域id选定先前区域
 - progress：_（centerType为"previous"或"relative"时可用）_ 范围[0,1]，选定区域开始到结束进度中某时刻
-- relative：_(dimensionType为"relative"时可用)_ 在获取到先前区域维度后加上该向量
+- relative：_（dimensionType为"relative"时可用）_ 在获取到先前区域维度后加上该向量
 - randomRange：确定维度后，x、z方向随机调整[-randomRange, randomRange]
 - scale：_（dimensionType为"previous"或"relative"时可用）_ 在随机调整维度后，x、z方向缩放 _scale_ 倍
 - randomRange：确定坐标后，x、z方向速记偏移[-randomRange, randomRange]
@@ -145,8 +145,8 @@
 - fixed：_（rotationType为"fixed"时可用）_ 区域Y轴旋转角度，正值为顺时针旋转
 - previousZoneId：_（rotationType为"previous"或"relative"时可用）_ start、end词条分别使用区域id选定先前区域
 - progress：_（rotationType为"previous"或"relative"时可用）_ 范围[0,1]，选定区域开始到结束进度中某时刻
-- relative：_(rotationType为"relative"时可用)_ 在获取到先前区域旋转后加上该角度
-- playerId：_(rotationType为"lockPlayer"时可用)_ 在玩家列表里选定该id的玩家，0则表示随机，没找到则该区域生成失败
+- relative：_（rotationType为"relative"时可用）_ 在获取到先前区域旋转后加上该角度
+- playerId：_（rotationType为"lockPlayer"时可用）_ 在玩家列表里选定该id的玩家，0则表示随机，没找到则该区域生成失败
 - scale：_（rotationType为"previous"或"relative"时可用）_ 在随机调整角度后，角度缩放 _scale_ 倍
 - randomRange：确定角度后，随机旋转[-randomRange, randomRange]
 
@@ -224,7 +224,7 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 		"zoneShapeType": ZONE SHAPE TYPE
 		ZONE SHAPE PROPERTY
 	}
-},
+}
 ```
 
 ## Zone function entry
