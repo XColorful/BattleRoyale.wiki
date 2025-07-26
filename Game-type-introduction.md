@@ -81,6 +81,7 @@
 - [圈中圈](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#圈中圈)：提前确定缩圈终点
 - [封锁光柱](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#封锁光柱)：随机生成干扰柱
 - [驱逐光柱](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#驱逐光柱)：中心向四周发射干扰柱
+- [多功能区](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#多功能区)：同一阶段的多功能区
 
 # English
 Based on the highly customizable zone configurations provided by the mod, various gameplay modes can be simulated, broadly categorized into several types.
@@ -164,3 +165,4 @@ Independent functions, can be mixed into games.
 - [Circle in Circle](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#Circle-in-Circle): Determine the shrinking endpoint in advance.
 - [Blockade Beams](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#Blockade-Beams): Randomly generated interference pillars.
 - [Expulsion Beams](https://github.XColorful/BattleRoyale/wiki/Game-config-add-on#Expulsion-Beams): Interference pillars emitted from the center.
+- [Multifunctional Zone](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#Multifunctional-Zone)：Multi-function zone in the same phase.
