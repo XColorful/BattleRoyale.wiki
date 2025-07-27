@@ -74,6 +74,11 @@ _/battleroyale game toLobby_
 ## 全局偏移
 _/battleroyale game offset [xyz]_
 
+### 查看偏移
+_/battleroyale game offset_
+
+- 获取全局偏移精确值
+
 ### 区域偏移
 _/battleroyale game offset [xyz]_
 
@@ -167,6 +172,11 @@ _/battleroyale game toLobby_
 
 ## Global offset
 _/battleroyale game offset [xyz]_
+
+### Check offset
+_/battleroyale game offset_
+
+- Get the exact value of the global offset
 
 ### Zone offset
 _/battleroyale game offset [xyz]_
