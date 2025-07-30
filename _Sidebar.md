@@ -35,6 +35,7 @@
 	- 关于模组
 		- [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats)
 		- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
+		- [调试指令](https://github.com/XColorful/BattleRoyale/wiki/Debug-command)
 
 - [Home](https://github.com/XColorful/BattleRoyale/wiki#English)
 	- [Game type introduction](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction#English)
@@ -73,3 +74,4 @@
 	- About
 		- [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
 		- [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
+		- [Debug command](https://github.com/XColorful/BattleRoyale/wiki/Debug-command#English)
