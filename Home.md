@@ -94,6 +94,10 @@
 - [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats)
 - [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
 
+### 开发者工具
+
+- [调试指令](https://github.com/XColorful/BattleRoyale/wiki/Debug-command)
+
 # English
 
 ## Game type
@@ -187,3 +191,7 @@
 
 - [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
 - [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
+
+### Developer tools
+
+- [Debug command](https://github.com/XColorful/BattleRoyale/wiki/Debug-command#English)
