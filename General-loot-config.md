@@ -338,7 +338,7 @@ lootId：
 	"onlyGamePlayer": false,
 	"sendPosition": true,
 	"message": "稀有物资刷新！",
-	"messageColor": "FF0000"
+	"messageColor": "#FF0000"
 }
 ```
 
@@ -722,7 +722,7 @@ Sends message to chat
 	"onlyGamePlayer": false,
 	"sendPosition": true,
 	"message": "Rare loot generated!"
-	"messageColor": "FF0000"
+	"messageColor": "#FF0000"
 }
 ```
 
