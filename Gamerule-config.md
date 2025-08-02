@@ -35,6 +35,7 @@
 - lobbyCenter：大厅坐标
 - lobbyDimension：大厅的规模，以lobbyCenter为中心向x、y、z正负方向扩展，最终为长方体
 - lobbyMuteki：大厅内是否无敌，对未被淘汰的玩家无效
+- lobbyHeal：传送至大厅是否自动补满血量
 - recordGameStats：是否记录大逃杀游戏统计数据
 - autoJoinGame：是否在游戏初始化后自动加入游戏（加入任意队伍，如无法创建新队伍则改为发送邀请）
 ```json
@@ -47,6 +48,7 @@
 	"lobbyCenter": "128.0,-60.0,128.0",
 	"lobbyDimension": "10.0,10.0,10.0",
 	"lobbyMuteki": true,
+	"lobbyHeal": true,
 	"recordGameStats": false,
 	"autoJoinGame": true
 },
@@ -158,6 +160,7 @@
 - lobbyCenter: lobby coordinates
 - lobbyDimension: the size of the lobby, which expands in the positive and negative directions of x, y, and z with lobbyCenter as the center, and finally becomes a rectangular block
 - lobbyMuteki: whether player is invulnerable in lobby, has no effect on not eliminated game player
+- lobbyHeal: Whether to automatically replenish health when teleporting to the lobby
 - recordGameStats: whether to record the statistics of the BattleRoyale game
 - autoJoinGame: whether to automatically join the game after initializing game (join any team, if a new team cannot be created, send an invitation instead)
 ```json
@@ -170,6 +173,7 @@
 	"lobbyCenter": "128.0,-60.0,128.0",
 	"lobbyDimension": "10.0,10.0,10.0",
 	"lobbyMuteki": true,
+	"lobbyHeal": true,
 	"recordGameStats": false,
 	"autoJoinGame": true
 },
