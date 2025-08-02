@@ -83,6 +83,7 @@
 - maxBotInvalidTime：人机未加载累计时间超时将强制淘汰
 - removeInvalidTeam：队伍成员离线是否算作倒地
 > 自己倒地而队友离线则视为队伍被淘汰
+- friendlyFire：是否开启友伤
 - allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
 - keepTeamAfterGame：游戏结束后是否保留队伍分配
 - teleportAfterGame：游戏结束后将所有非胜利玩家传送回大厅
@@ -104,6 +105,7 @@
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
+	"friendlyFire": false,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
@@ -200,6 +202,7 @@
 - maxBotInvalidTime: The time (in ticks) after which an unloaded bot will be forcibly eliminated
 - removeInvalidTeam: Whether a team member being offline counts as being downed
 > If a player is downed and their teammate is offline, the team is considered eliminated
+- friendlyFire: Whether to enable friendly damage
 - allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
 - keepTeamAfterGame: Whether to keep the team assignments after the game ends
 - teleportAfterGame: Whether to teleport all non-winning players back to the lobby after the game ends
@@ -221,6 +224,7 @@
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
+	"friendlyFire": false,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
