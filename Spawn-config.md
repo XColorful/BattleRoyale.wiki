@@ -31,8 +31,9 @@
 - detailType："fixed"固定传送点，"random"范围随机取传送点
 - fixedPos： _（detailType为"fixed"时可用）_ 可用的固定传送点坐标
 - teamTogether：同队伍玩家是否一起传送
-- findGround：是否传送至该点的地面，模组会在游戏前10秒不断尝试寻找地面，超时则从该点1145.14高度处下落
+- findGround：是否传送至该点的地面，模组会在游戏前 _hangTime_ 秒不断尝试寻找地面，超时则从该点1145.14高度处下落
 - randomRange：确定传送点后，随机往x、z方向偏移[-randomRange, randomRange]，往y方向偏移[0, randomRange]
+- hangTime：当传送位置区块未加载时，让玩家停留在空中的时间
 
 _随机传送_
 ```json
@@ -44,7 +45,8 @@ _随机传送_
 	"detailType": "random",
 	"teamTogether": false,
 	"findGround": true,
-	"randomRange": 0.0
+	"randomRange": 0.0,
+	"hangTime": 300
 }
 ```
 _固定点位传送_
@@ -117,8 +119,9 @@ _固定点位传送_
 - detailType: "fixed" for fixed teleport point, "random" for range random teleport point
 - fixedPos: _ (available when detailType is "fixed")_ Available fixed teleport point coordinates
 - teamTogether: whether players on the same team are teleported together
-- findGround: whether to teleport to the ground at the teleport point. The mod will try to find the ground continuously in the first 10 seconds of the game. If it times out, it will fall from the height of 1145.14 at the point
+- findGround: whether to teleport to the ground at the teleport point. The mod will try to find the ground continuously in the first _hangTime_ of the game. If it times out, it will fall from the height of 1145.14 at the point
 - randomRange: After determining the teleport point, randomly offset to [-randomRange, randomRange] in the x and z directions, and to [0, randomRange] in the y direction
+- hangTime: How long to keep the player in the air when the teleport point chunk is not loaded
 
 _Random teleport_
 ```json
@@ -130,7 +133,8 @@ _Random teleport_
 	"detailType": "random",
 	"teamTogether": false,
 	"findGround": true,
-	"randomRange": 0.0
+	"randomRange": 0.0,
+	"hangTime": 300
 }
 ```
 _Fixed point teleport_
