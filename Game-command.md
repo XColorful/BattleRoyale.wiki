@@ -1,5 +1,5 @@
 # 大逃杀指令
-_/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected] [xyz]_
+_/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected/spectate] [xyz]_
 
 需要权限等级2
 
@@ -97,8 +97,19 @@ _/battleroyale game selected_
 - 查询选用的[出生配置](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config)id及名称
 - 查询选用的[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)文件名称及区域数量
 
+## 观战游戏
+_/battleroyale game spectate_
+
+**此命令不需要权限等级**
+
+### 切换旁观模式
+_/battleroyale game spectate_
+
+- 当游戏进行时，队伍被淘汰时可切换为旁观模式
+- 当没有进行中的游戏时，切换为大逃杀默认游戏模式
+
 # English
-_/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected] [xyz]_
+_/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected/spectate] [xyz]_
 
 Require permission level 2
 
@@ -195,3 +206,14 @@ _/battleroyale game selected_
 - Query the selected [gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#English) id and name
 - Query the selected [spawn](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#English) id and name
 - Query the selected [zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English) file name and zone quantity
+
+## Spectate game
+_/battleroyale game spectate_
+
+**This command doesn't require permission level**
+
+### Switch spectator mode
+_/battleroyale game spectate_
+
+- When game is in progress, switch to spectator mode if game team is eliminated
+- When there's no game in progress, switch to default BattleRoyale gamemode
