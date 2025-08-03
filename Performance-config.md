@@ -41,13 +41,13 @@
 - maxNormalTickLootChunk：每tick最多刷新的区块数
 ```json
 "normal": {
-	"maxNormalTickLootChunk": 47
+	"maxNormalTickLootChunk": 1000
 }
 ```
 
 ### 游戏刷新设置
 
-- maxGameTickLootChunk：每tick最多刷新的区块数，范围[5, 500]
+- maxGameTickLootChunk：每tick最多刷新的区块数，范围[5, 100000]
 - maxLootDistance：最远刷新区块的曼哈顿（区块）距离，范围[3, 128]
 - bfsTolerantCenterDistance：中心容忍距离，使玩家在上次刷新位置一定范围内不立即完整刷新，范围[0, 10]
 - maxCachedCenter：缓存记录的中心数量，达到上限自动清理30%，范围[0, 50000]
@@ -58,15 +58,15 @@
 - cleanCachedChunk：清理记录的刷新区块的数量，范围[10, 10000]
 ```json
 "game": {
-	"maxGameTickLootChunk": 47,
-	"maxLootDistance": 26,
+	"maxGameTickLootChunk": 1000,
+	"maxLootDistance": 20,
 	"bfsTolerantCenterDistance": 3,
-	"maxCachedCenter": 1500,
-	"maxQueuedChunk": 60000,
-	"bfsFrequency": 600,
+	"maxCachedCenter": 1000,
+	"maxQueuedChunk": 50000,
+	"bfsFrequency": 100,
 	"instantNextBfs": false,
-	"maxCachedLootChunk": 90000,
-	"cleanCachedChunk": 3750
+	"maxCachedLootChunk": 100000,
+	"cleanCachedChunk": 10000
 }
 ```
 
@@ -113,13 +113,13 @@
 - maxNormalTickLootChunk: The maximum number of chunks to loot per tick.
 ```json
 "normal": {
-	"maxNormalTickLootChunk": 47
+	"maxNormalTickLootChunk": 1000
 }
 ```
 
 ### In-game loot Settings
 
-- maxGameTickLootChunk: The maximum number of chunks to loot per tick, with a range of [5, 500]
+- maxGameTickLootChunk: The maximum number of chunks to loot per tick, with a range of [5, 100000]
 - maxLootDistance: The maximum Manhattan (chunk) distance for refreshing, with a range of [3, 128]
 - bfsTolerantCenterDistance: The tolerant center distance for BFS, which prevents a full refresh for players within a certain range of their last refresh location, with a range of [0, 10]
 - maxCachedCenter: The maximum number of cached center chunks. When the limit is reached, 30% are automatically cleared. The range is [0, 50000]
@@ -130,14 +130,14 @@
 - cleanCachedChunk: The number of cached chunks to remove during cleanup, with a range of [10, 10000].
 ```json
 "game": {
-	"maxGameTickLootChunk": 47,
-	"maxLootDistance": 26,
+	"maxGameTickLootChunk": 1000,
+	"maxLootDistance": 20,
 	"bfsTolerantCenterDistance": 3,
-	"maxCachedCenter": 1500,
-	"maxQueuedChunk": 60000,
-	"bfsFrequency": 600,
+	"maxCachedCenter": 1000,
+	"maxQueuedChunk": 50000,
+	"bfsFrequency": 100,
 	"instantNextBfs": false,
-	"maxCachedLootChunk": 90000,
-	"cleanCachedChunk": 3750
+	"maxCachedLootChunk": 100000,
+	"cleanCachedChunk": 10000
 }
 ```
