@@ -39,7 +39,8 @@
 |物资刷新|详细指令|简化指令|
 |-|-|-|
 |获取物资刷新状态|_/battleroyale debug get commonloot_|_/cbr db get cl_|
-||_/battleroyale debug get gameloot_|_/cbr db get gl_|
+|获取游戏刷新状态|_/battleroyale debug get gameloot_|_/cbr db get gl_|
+||[xyz]||
 
 |消息|详细指令|简化指令|
 |-|-|-|
@@ -144,7 +145,8 @@ Default permission level required is 4, modifiable by GameMaster.
 |Loot Generation|Detailed Command|Simplified Command|
 |-|-|-|
 |Get Loot Generation Status|_/battleroyale debug get commonloot_|_/cbr db get cl_|
-||_/battleroyale debug get gameloot_|_/cbr db get gl_|
+|Get Game Loot Status|_/battleroyale debug get gameloot_|_/cbr db get gl_|
+||[xyz]||
 
 |Messages|Detailed Command|Simplified Command|
 |-|-|-|
