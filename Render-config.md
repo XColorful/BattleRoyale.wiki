@@ -46,7 +46,7 @@
 	"circleSegments": 64,
 	"ellipseSegments": 64,
 	"sphereSegments": 64,
-	"ellispoidSegments": 64,
+	"ellispoidSegments": 64
 }
 ```
 
