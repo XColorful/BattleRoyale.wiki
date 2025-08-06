@@ -31,7 +31,7 @@
 ### 区域渲染配置
 
 - useClientColor：所有区域使用固定颜色渲染，不影响透明度
-- fixedColor：_(useClientColor为"true"时可用)_ 区域颜色，格式#RRGGBB
+- fixedColor：_(useClientColor为"true"时可用)_ 区域颜色，格式 _#RRGGBB_
 - circleSegments：圆形渲染边数
 - ellipseSegments：椭圆渲染边数
 - sphereSegments：球体赤道的渲染边数
@@ -46,7 +46,26 @@
 	"circleSegments": 64,
 	"ellipseSegments": 64,
 	"sphereSegments": 64,
-	"ellispoidSegments": 64
+	"ellispoidSegments": 64,
+}
+```
+
+### 队伍渲染配置
+
+- enableTeamZone：是否启用队友区域渲染
+- useClientColor：所有队伍区域使用固定颜色渲染，不影响透明度
+- fixedColor：_(useClientColor为"true"时可用)_ 队伍区域颜色，格式 _#RRGGBB_
+- beacon：渲染队友头顶信标
+- boundingBox：渲染队友碰撞箱
+- transparency：队伍区域的透明度，范围[0, 1]
+```json
+"team": {
+	"enableTeamZone": true,
+	"useClientColor": true,
+	"fixedColor": "#00FFFF",
+	"headBeacon": true,
+	"boundingBox": true,
+	"transparency": 0.5
 }
 ```
 
@@ -83,7 +102,7 @@
 ### Zone render config
 
 - useClientColor: All zones are rendered with fixed colors, has no impact on transparency
-- fixedColor：_(available when useClientColor is "true")_ Zone color, format \#RRGGBB
+- fixedColor：_(available when useClientColor is "true")_ Zone color, format _\#RRGGBB_
 - circleSegments: Number of segments for rendering circles
 - ellipseSegments: Number of segments for rendering ellipses
 - sphereSegments: Number of segments for rendering the equator of a sphere
@@ -99,5 +118,24 @@
 	"ellipseSegments": 64,
 	"sphereSegments": 64,
 	"ellispoidSegments": 64
+}
+```
+
+### Team render config
+
+- enableTeamZone: Whether to enable teammate zone rendering
+- useClientColor: All team zones are rendered with fixed colors, has no impact on transparency
+- fixedColor：_(available when useClientColor is "true")_ Team zone color, format _\#RRGGBB_
+- beacon: Renders beacons above teammates' head
+- boundingBox: Renders teammates' bounding box
+- transparency: Team zone transparency, range [0, 1]
+```json
+"team": {
+	"enableTeamZone": true,
+	"useClientColor": true,
+	"fixedColor": "#00FFFF",
+	"headBeacon": true,
+	"boundingBox": true,
+	"transparency": 0.5
 }
 ```
