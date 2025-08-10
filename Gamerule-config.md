@@ -36,6 +36,7 @@
 - lobbyDimension：大厅的规模，以lobbyCenter为中心向x、y、z正负方向扩展，最终为长方体
 - lobbyMuteki：大厅内是否无敌，对未被淘汰的玩家无效
 - lobbyHeal：传送至大厅是否自动补满血量
+- lobbyChangeGamemode：传送至大厅是否修改成默认游戏模式
 - recordGameStats：是否记录大逃杀游戏统计数据
 - autoJoinGame：是否在游戏初始化后自动加入游戏（加入任意队伍，如无法创建新队伍则改为发送邀请）
 ```json
@@ -49,6 +50,7 @@
 	"lobbyDimension": "10.0,10.0,10.0",
 	"lobbyMuteki": true,
 	"lobbyHeal": true,
+	"lobbyChangeGamemode": true,
 	"recordGameStats": false,
 	"autoJoinGame": true
 },
@@ -89,6 +91,8 @@
 - removeInvalidTeam：队伍成员离线是否算作倒地
 > 自己倒地而队友离线则视为队伍被淘汰
 - friendlyFire：是否开启友伤
+- onlyGamePlayerSpectate：是否仅游戏玩家可以观战
+- spectateAfterTeamEliminated：游戏玩家是否等队伍淘汰才能观战
 - allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
 - keepTeamAfterGame：游戏结束后是否保留队伍分配
 - teleportAfterGame：游戏结束后将所有非胜利玩家传送回大厅
@@ -111,6 +115,8 @@
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
 	"friendlyFire": false,
+	"onlyGamePlayerSpectate": false,
+	"spectateAfterTeamEliminated": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
@@ -161,6 +167,7 @@
 - lobbyDimension: the size of the lobby, which expands in the positive and negative directions of x, y, and z with lobbyCenter as the center, and finally becomes a rectangular block
 - lobbyMuteki: whether player is invulnerable in lobby, has no effect on not eliminated game player
 - lobbyHeal: Whether to automatically replenish health when teleporting to the lobby
+- lobbyChangeGamemode: Whether to change the gamemode to the default mode when teleporting to the lobby
 - recordGameStats: whether to record the statistics of the BattleRoyale game
 - autoJoinGame: whether to automatically join the game after initializing game (join any team, if a new team cannot be created, send an invitation instead)
 ```json
@@ -174,6 +181,7 @@
 	"lobbyDimension": "10.0,10.0,10.0",
 	"lobbyMuteki": true,
 	"lobbyHeal": true,
+	"lobbyChangeGamemode": true,
 	"recordGameStats": false,
 	"autoJoinGame": true
 },
@@ -213,6 +221,8 @@
 - removeInvalidTeam: Whether a team member being offline counts as being downed
 > If a player is downed and their teammate is offline, the team is considered eliminated
 - friendlyFire: Whether to enable friendly damage
+- onlyGamePlayerSpectate: Whether only game player can spectate the game
+- spectateAfterTeamEliminated: Whether game players can only spectate the game after team is eliminated
 - allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
 - keepTeamAfterGame: Whether to keep the team assignments after the game ends
 - teleportAfterGame: Whether to teleport all non-winning players back to the lobby after the game ends
@@ -235,6 +245,8 @@
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
 	"friendlyFire": false,
+	"onlyGamePlayerSpectate": false,
+	"spectateAfterTeamEliminated": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
