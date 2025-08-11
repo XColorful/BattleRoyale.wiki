@@ -91,6 +91,9 @@
 - removeInvalidTeam：队伍成员离线是否算作倒地
 > 自己倒地而队友离线则视为队伍被淘汰
 - friendlyFire：是否开启友伤
+- downDamage：倒地后承受的流血伤害，总数量为允许的倒地次数
+- downDamageFrequency：倒地流血伤害的频率
+> 倒地机制需要[玩家救援（PlayerRevive）](https://github.com/CreativeMD/PlayerRevive)模组
 - onlyGamePlayerSpectate：是否仅游戏玩家可以观战
 - spectateAfterTeamEliminated：游戏玩家是否等队伍淘汰才能观战
 - allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
@@ -115,6 +118,8 @@
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
 	"friendlyFire": false,
+	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
+	"downDamageFrequency": 20,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
 	"allowRemainingBot": true,
@@ -221,6 +226,9 @@
 - removeInvalidTeam: Whether a team member being offline counts as being downed
 > If a player is downed and their teammate is offline, the team is considered eliminated
 - friendlyFire: Whether to enable friendly damage
+- downDamage: The amount of bleeding damage incurred after being knocked down. The total amount of damage is equal to the allowed number of knockdowns
+- downDamageFrequency: The frequency of bleeding damage
+> The knockdown mechanism requires [PlayerRevive](https://github.com/CreativeMD/PlayerRevive) mod
 - onlyGamePlayerSpectate: Whether only game player can spectate the game
 - spectateAfterTeamEliminated: Whether game players can only spectate the game after team is eliminated
 - allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
@@ -245,6 +253,8 @@
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
 	"friendlyFire": false,
+	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
+	"downDamageFrequency": 20,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
 	"allowRemainingBot": true,
