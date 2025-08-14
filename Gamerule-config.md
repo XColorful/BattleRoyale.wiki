@@ -96,6 +96,7 @@
 > 倒地机制需要[玩家救援（PlayerRevive）](https://github.com/CreativeMD/PlayerRevive)模组
 - onlyGamePlayerSpectate：是否仅游戏玩家可以观战
 - spectateAfterTeamEliminated：游戏玩家是否等队伍淘汰才能观战
+- teleportInterfererToLobby：是否在游戏玩家与非游戏玩家互相造成伤害后将非游戏玩家传送回大厅
 - allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
 - keepTeamAfterGame：游戏结束后是否保留队伍分配
 - teleportAfterGame：游戏结束后将所有非胜利玩家传送回大厅
@@ -122,6 +123,7 @@
 	"downDamageFrequency": 20,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
+	"teleportInterfererToLobby": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
@@ -231,6 +233,7 @@
 > The knockdown mechanism requires [PlayerRevive](https://github.com/CreativeMD/PlayerRevive) mod
 - onlyGamePlayerSpectate: Whether only game player can spectate the game
 - spectateAfterTeamEliminated: Whether game players can only spectate the game after team is eliminated
+- teleportInterfererToLobby: Whether to teleport the non-game player back to the lobby after dealing damage with a game player
 - allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
 - keepTeamAfterGame: Whether to keep the team assignments after the game ends
 - teleportAfterGame: Whether to teleport all non-winning players back to the lobby after the game ends
@@ -257,6 +260,7 @@
 	"downDamageFrequency": 20,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
+	"teleportInterfererToLobby": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
