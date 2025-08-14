@@ -107,6 +107,7 @@ _/battleroyale game spectate_
 
 - 当游戏进行时，队伍被淘汰时可切换为旁观模式
 - 当没有进行中的游戏时，切换为大逃杀默认游戏模式
+> 可在[游戏配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#游戏配置)中更改观战规则
 
 # English
 _/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected/spectate] [xyz]_
@@ -217,3 +218,4 @@ _/battleroyale game spectate_
 
 - When game is in progress, switch to spectator mode if game team is eliminated
 - When there's no game in progress, switch to default BattleRoyale gamemode
+> Spectator rules can be changed in the [Game config](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#Game-config)
