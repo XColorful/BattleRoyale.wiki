@@ -32,6 +32,7 @@ _/battleroyale example loot loot_spawner_
 _/battleroyale example loot entity_spawner_
 
 在 _./minecraft/config/battleroyale/loot/entity_spawner_ 下写入配置文件
+- 额外生成以原版坐骑为主的载具配置
 
 #### 补给箱
 _/battleroyale example loot airdrop_
@@ -163,6 +164,7 @@ Writes configuration files under _./minecraft/config/battleroyale/loot/loot_spaw
 _/battleroyale example loot entity_spawner_
 
 Writes configuration files under _./minecraft/config/battleroyale/loot/entity_spawner/_.
+- Additionallly generates vehicle configurations based on vanilla mounts
 
 #### Airdrop
 _/battleroyale example loot airdrop_
