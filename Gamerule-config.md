@@ -90,6 +90,7 @@
 - maxBotInvalidTime：人机未加载累计时间超时将强制淘汰
 - removeInvalidTeam：队伍成员离线是否算作倒地
 > 自己倒地而队友离线则视为队伍被淘汰
+- healAllAtStart：游戏开始时治疗所有玩家
 - friendlyFire：是否开启友伤
 - downDamage：倒地后承受的流血伤害，总数量为允许的倒地次数
 - downDamageFrequency：倒地流血伤害的频率
@@ -118,6 +119,7 @@
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
+	"healAllAtStart": true,
 	"friendlyFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
@@ -227,6 +229,7 @@
 - maxBotInvalidTime: The time (in ticks) after which an unloaded bot will be forcibly eliminated
 - removeInvalidTeam: Whether a team member being offline counts as being downed
 > If a player is downed and their teammate is offline, the team is considered eliminated
+- healAllAtStart: Heals all players at the start of the game
 - friendlyFire: Whether to enable friendly damage
 - downDamage: The amount of bleeding damage incurred after being knocked down. The total amount of damage is equal to the allowed number of knockdowns
 - downDamageFrequency: The frequency of bleeding damage
@@ -255,6 +258,7 @@
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
+	"healAllAtStart": true,
 	"friendlyFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
