@@ -27,12 +27,27 @@
 
 - lootVanillaChest：是否刷新原版箱子
 - removeLootTable：是否移除原版战利品刷新
+- clearPreviousContent：是否在刷新前清空物品
 - removeNoGameidEntity：是否清除未添加游戏ID的掉落物/实体
+- vanillaWhiteList：正则表达式匹配物品 _注册名称_ ，如不为空，则必须匹配其中一项才执行刷新
+- vanillaBlackList：正则表达式匹配物品 _注册名称_ ，任意匹配一项则不执行刷新
+> 注册名称由 _命名空间_ 和 _路径_ 组成
 ```json
 "common": {
 	"lootVanillaChest": true,
 	"removeLootTable": false,
-	"removeNoGameidEntity": false
+	"clearPreviousContent": true,
+	"removeNoGameidEntity": false,
+	"vanillaWhiteList": [
+		"minecraft:chest" // 箱子
+		"minecraft:barrel" // 木桶
+		"minecraft:(chest|barrel)" // 一次性匹配箱子和木桶
+		"minecraft:.*" // 匹配所有原版方块
+		".*example.*" // 匹配注册名称中包含"example"的所有
+	],
+	"vanillaBlackList": [
+		"minecraft:furnace" // 熔炉
+	]
 }
 ```
 
@@ -99,12 +114,27 @@
 
 - lootVanillaChest: Whether to loot vanilla chests.
 - removeLootTable: Whether to remove vanilla loot table.
+- clearPreviousContent: whether to clear items before loot.
 - removeNoGameidEntity: Whether to clear dropped items or entities that do not have a game ID.
+- vanillaWhiteList: A list of regular expressions for matching item _registry names_. If not empty, a block must match at least one entry to be looted.
+- vanillaBlackList: A list of regular expressions for matching item _registry names_. If a block matches any entry, it will not be looted.
+> A registry name consists of a _namespace_ and a _path_.
 ```json
 "common": {
 	"lootVanillaChest": true,
 	"removeLootTable": false,
-	"removeNoGameidEntity": false
+	"clearPreviousContent": true,
+	"removeNoGameidEntity": false,
+	"vanillaWhiteList": [
+		"minecraft:chest" // Chest
+		"minecraft:barrel" // Barrel
+		"minecraft:(chest|barrel)" // Matches both chests and barrels at once
+		"minecraft:.*" // Matches all vanilla blocks
+		".*example.*" // Matches all registry names containing "example"
+	],
+	"vanillaBlackList": [
+		"minecraft:furnace" // Furnace
+	]
 }
 ```
 
