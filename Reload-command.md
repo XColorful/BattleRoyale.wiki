@@ -115,7 +115,7 @@ _/battleroyale reload client display_
 从 _./minecraft/config/battleroyale/client/display_ 重新读取配置文件
 
 ### 全部服务端配置
-_/battleroyale reload server performance_
+_/battleroyale reload server [performance/utility]_
 
 从 _./minecraft/config/battleroyale/server_ 重新读取配置文件
 
@@ -126,6 +126,11 @@ _/battleroyale reload server_
 _/battleroyale reload server performance_
 
 从 _./minecraft/config/battleroyale/server/performance_ 重新读取配置文件
+
+#### 实用配置
+_/battleroyale reload server utility_
+
+从 _./minecraft/config/battleroyale/server/utility_ 重新读取配置文件
 
 # English
 _/battleroyale reload [loot/game/effect/client/server] [subType]_
@@ -244,7 +249,7 @@ _/battleroyale reload client display_
 Re-read config files from _./minecraft/config/battleroyale/client/display_
 
 ### All server config
-_/battleroyale reload server performance_
+_/battleroyale reload server [performance/utility]_
 
 Re-read config files from _./minecraft/config/battleroyale/server_
 
@@ -255,3 +260,8 @@ Process all sub commands
 _/battleroyale reload server performance_
 
 Re-read config files from _./minecraft/config/battleroyale/server/performance_
+
+#### Utility config
+_/battleroyale reload server utility_
+
+Re-read config files from _./minecraft/config/battleroyale/server/utility_
