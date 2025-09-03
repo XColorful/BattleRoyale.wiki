@@ -80,7 +80,7 @@ _/battleroyale team kick [player]_
 ### 离开队伍
 _/battleroyale team leave_
 
-- 若游戏正在进行中，将被强制淘汰，返回大厅
+- 若游戏正在进行中，将被强制淘汰
 
 ### 队伍信息
 _/battleroyale team id_
@@ -169,7 +169,7 @@ _/battleroyale team kick [player]_
 ### Leave the team
 _/battleroyale team leave_
 
-- If the game is in progress, you will encounter force elimination and teleport to the lobby
+- If the game is in progress, you will encounter force elimination
 
 ### Team information
 _/battleroyale team id_
