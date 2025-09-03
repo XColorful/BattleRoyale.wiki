@@ -46,6 +46,7 @@
 位于 _./minecraft/config/battleroyale/server_ 下的子文件夹：
 
 - performance：[性能配置](https://github.com/XColorful/BattleRoyale/wiki/Performance-config)
+- utility：[实用配置](https://github.com/XColorful/BattleRoyale/wiki/Utility-config)
 
 # English
 
@@ -95,3 +96,4 @@ Located in subfolders under _./minecraft/config/battleroyale/client_
 Located in subfolders under _./minecraft/config/battleroyale/server_
 
 - [performance](https://github.com/XColorful/BattleRoyale/wiki/Performance-config#English)
+- [utility](https://github.com/XColorful/BattleRoyale/wiki/Utility-config#English)
