@@ -118,7 +118,7 @@ _/battleroyale example example display_
 在 _./minecraft/config/battleroyale/client/display_ 下写入配置文件
 
 ### 全部服务端配置
-_/battleroyale example server performance_
+_/battleroyale example server [performance/utility]_
 
 在 _./minecraft/config/battleroyale/server_ 下写入配置文件
 
@@ -129,6 +129,11 @@ _/battleroyale example server_
 _/battleroyale example server performance_
 
 在 _./minecraft/config/battleroyale/server/performance_ 下写入配置文件
+
+#### 实用配置
+_/battleroyale example server utility_
+
+在 _./minecraft/config/battleroyale/server/utility_ 下写入配置文件
 
 # English
 _/battleroyale example [loot/game/effect/client/server] [subType]_
@@ -250,7 +255,7 @@ _/battleroyale example client display_
 Writes configuration files under _./minecraft/config/battleroyale/client/display/_.
 
 ### All server config
-_/battleroyale example server performance_
+_/battleroyale example server [performance/utility]_
 
 Writes configuration files under _./minecraft/config/battleroyale/server/_.
 
@@ -262,3 +267,10 @@ Processes all subcommands.
 _/battleroyale example server performance_
 
 Writes configuration files under _./minecraft/config/battleroyale/server/performance/_.
+
+#### Utility config
+
+_/battleroyale example server utility_
+
+Writes configuration files under
+_./minecraft/config/battleroyale/server/utility_.
