@@ -104,8 +104,8 @@
 
 - id: unique performance id
 - name: name the config, can be repeated
-- color: no function for noww
-- generator: The loot generator entry.
+- color: no function for now
+- generator: loot generator entry
 ```json
 {
 	"id": 0,
