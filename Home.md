@@ -83,6 +83,7 @@
 
 - [手动刷新](https://github.com/XColorful/BattleRoyale/wiki/Loot-command)
 - [生成配置](https://github.com/XColorful/BattleRoyale/wiki/Example-command)
+- [实用功能](https://github.com/XColorful/BattleRoyale/wiki/Utility-command)
 - [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command)
 - [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 
@@ -182,6 +183,7 @@
 
 - [Loot generation](https://github.com/XColorful/BattleRoyale/wiki/Loot-command#English)
 - [Generate config](https://github.com/XColorful/BattleRoyale/wiki/Example-command#English)
+- [Utility](https://github.com/XColorful/BattleRoyale/wiki/Utility-command#English)
 - [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#English)
 - [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
 
