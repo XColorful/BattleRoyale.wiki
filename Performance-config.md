@@ -125,13 +125,13 @@
 ```json
 "generator": {
 	"common": {
-		General Settings
+		GENERAL SETTINGS
 	},
 	"normal": {
-		Command loot Settings
+		COMMAND LOOT SETTINGS
 	},
 	"game": {
-		In-game loot Settings
+		IN-GAME LOOT SETTINGS
 	}
 }
 ```
