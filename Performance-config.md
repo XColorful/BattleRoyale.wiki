@@ -22,6 +22,19 @@
 - common：公共设置
 - normal：指令刷新设置
 - game：游戏刷新设置
+```json
+"generator": {
+	"common": {
+		公共设置
+	},
+	"normal": {
+		指令刷新设置
+	},
+	"game": {
+		游戏刷新设置
+	}
+}
+```
 
 ### 公共设置
 
@@ -109,6 +122,20 @@
 - common: general settings
 - normal: settings for command-based refreshing
 - game: settings for in-game refreshing
+```json
+"generator": {
+	"common": {
+		General Settings
+	},
+	"normal": {
+		Command loot Settings
+	},
+	"game": {
+		In-game loot Settings
+	}
+}
+```
+
 
 ### General Settings
 
