@@ -61,6 +61,7 @@ _/battleroyale game lobby_
 - 查看大厅坐标
 - 查看大厅规模
 - 查看大厅是否启用无敌
+- 查看大厅是否启用治疗
 
 ### 传送至大厅
 _/battleroyale game toLobby_
@@ -172,6 +173,7 @@ _/battleroyale game lobby_
 - Check lobby coordinates
 - Check lobby size
 - Check whether invulnerable is enabled in the lobby
+- Check whether heal is enabled in the lobby
 
 ### Teleport to lobby
 _/battleroyale game toLobby_
