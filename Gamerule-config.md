@@ -32,7 +32,9 @@
 - teamSize：队伍最大人数
 - aiTeammate：是否允许人机队友
 - aiEnemy：是否允许人机敌人
+- requiredTeamToStart：开始大逃杀游戏需要的队伍数量
 - maxGameTime：最大游戏时长
+- winnerTeamTotal：队伍数量小于等于该值时大逃杀游戏结束
 - lobbyCenter：大厅坐标
 - lobbyDimension：大厅的规模，以lobbyCenter为中心向x、y、z正负方向扩展，最终为长方体
 - lobbyMuteki：大厅内是否无敌，对未被淘汰的玩家无效
@@ -47,7 +49,9 @@
 	"teamSize": 4,
 	"aiTeammate": true,
 	"aiEnemy": true,
+	"requiredTeamToStart": 2,
 	"maxGameTime": 12000,
+	"winnerTeamTotal": 1,
 	"lobbyCenter": "128.0,-60.0,128.0",
 	"lobbyDimension": "10.0,10.0,10.0",
 	"lobbyMuteki": true,
@@ -176,7 +180,9 @@
 - teamSize: maximum number of team members
 - aiTeammate: whether AI teammates are allowed
 - aiEnemy: whether AI enemies are allowed
+- requiredTeamToStart: the number of teams required to start BattleRoyale
 - maxGameTime: maximum BattleRoyale game time
+- winnerTeamTotal: the BattleRoyale ends when the number of teams is less than or equal to this value
 - lobbyCenter: lobby coordinates
 - lobbyDimension: the size of the lobby, which expands in the positive and negative directions of x, y, and z with lobbyCenter as the center, and finally becomes a rectangular block
 - lobbyMuteki: whether player is invulnerable in lobby, has no effect on not eliminated game player
@@ -191,7 +197,9 @@
 	"teamSize": 4,
 	"aiTeammate": true,
 	"aiEnemy": true,
+	"requiredTeamToStart": 2,
 	"maxGameTime": 12000,
+	"winnerTeamTotal": 1,
 	"lobbyCenter": "128.0,-60.0,128.0",
 	"lobbyDimension": "10.0,10.0,10.0",
 	"lobbyMuteki": true,
