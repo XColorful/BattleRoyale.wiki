@@ -87,6 +87,9 @@
 ||[xyz]|
 |获取建筑|_/battleroyale debug get structures_|_/cbr db get ss_|
 ||[xyz]|
+|获取维度|_/battleroyale debug get serverlevel_|_/cbr db get sl_|
+||[name]||
+|获取当前维度|_/battleroyale debug get levelkey_|_/cbr db get lk_|
 
 |本地调试|详细指令|简化指令|
 |-|-|-|
@@ -193,6 +196,9 @@ Default permission level required is 4, modifiable by GameMaster.
 ||[xyz]|
 |Get Structures|_/battleroyale debug get structures_|_/cbr db get ss_|
 ||[xyz]|
+|Get Level|_/battleroyale debug get serverlevel_|_/cbr db get sl_|
+||[name]||
+|Get Current Level|_/battleroyale debug get levelkey_|_/cbr db get lk_|
 
 |Local Debugging|Detailed Command|Simplified Command|
 |-|-|-|
