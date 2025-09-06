@@ -27,6 +27,7 @@
 
 ### 大逃杀规则配置
 
+- defaultLevelKey：未加载游戏时的初始游戏维度
 - playerTotal：玩家+人机总数
 - teamSize：队伍最大人数
 - aiTeammate：是否允许人机队友
@@ -41,6 +42,7 @@
 - autoJoinGame：是否在游戏初始化后自动加入游戏（加入任意队伍，如无法创建新队伍则改为发送邀请）
 ```json
 "battleroyale": {
+	"defaultLevelKey": "minecraft:overworld",
 	"playerTotal": 100,
 	"teamSize": 4,
 	"aiTeammate": true,
@@ -169,6 +171,7 @@
 
 ### BattleRoyale gamerule
 
+- defaultLevelKey: the initial game dimension when the game is not loaded
 - playerTotal: total number of players + AI
 - teamSize: maximum number of team members
 - aiTeammate: whether AI teammates are allowed
@@ -183,6 +186,7 @@
 - autoJoinGame: whether to automatically join the game after initializing game (join any team, if a new team cannot be created, send an invitation instead)
 ```json
 "battleroyale": {
+	"defaultLevelKey": "minecraft:overworld",
 	"playerTotal": 100,
 	"teamSize": 4,
 	"aiTeammate": true,
