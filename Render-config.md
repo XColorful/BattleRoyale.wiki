@@ -15,6 +15,12 @@
 	},
 	"zone": {
 		区域渲染配置
+	},
+	"team": {
+		队伍渲染配置
+	},
+	"spectator": {
+		观战渲染配置
 	}
 }
 ```
@@ -69,6 +75,27 @@
 }
 ```
 
+### 观战渲染配置
+
+- enableSpectateZone：是否启用观战渲染
+- useClientColor：所有观战区域使用固定颜色渲染，不影响透明度
+- fixedColor：_(useClientColor为"true"时可用)_ 观战区域颜色，格式 _#RRGGBB_
+- beacon：渲染观战玩家头顶信标
+- boundingBox：渲染观战玩家碰撞箱
+- transparency：观战区域的透明度，范围[0, 1]
+- scanFrequency：扫描周围观战玩家的频率，单位tick
+```json
+"spectate": {
+	"enableSpectateZone": true,
+	"useClientColor": true,
+	"fixedColor": "#00FFFF",
+	"headBeacon": true,
+	"boundingBox": true,
+	"transparency": 0.5,
+	"scanFrequency": 60
+}
+```
+
 # English
 
 ## Single render config
@@ -86,6 +113,12 @@
 	},
 	"zone": {
 		ZONE RENDER CONFIG
+	},
+	"team": {
+		TEAM RENDER CONFIG
+	},
+	"spectate": {
+		SPECTATE RENDER CONFIG
 	}
 }
 ```
@@ -137,5 +170,26 @@
 	"headBeacon": true,
 	"boundingBox": true,
 	"transparency": 0.5
+}
+```
+
+### Spectator render config
+
+- enableSpectateZone: Whether to enable spectator rendering
+- useClientColor: All spectator zones are rendered with fixed colors, has no impact on transparency
+- fixedColor: _(available when useClientColor is "true")_ Spectator zone color, format _#RRGGBB_
+- beacon: Renders beacons above spectator game players' head
+- boundingBox: Renders spectator game players' bounding box
+- transparency: Spectator zone transparency, range [0, 1]
+- scanFrequency: Frequency of scanning for nearby spectator game players, in ticks
+```json
+"spectate": {
+	"enableSpectateZone": true,
+	"useClientColor": true,
+	"fixedColor": "#00FFFF",
+	"headBeacon": true,
+	"boundingBox": true,
+	"transparency": 0.5,
+	"scanFrequency": 60
 }
 ```
