@@ -68,8 +68,8 @@
 - autoSaturation：每10秒自动补充饱和度
 - clearInventory：是否在游戏开始时清除游戏玩家背包
 - doTimeSet：是否使 _timeSet_ 生效
-- timeSet：等价于游戏开始时执行一次_/time set [int]_
-- 其余选项等价于原版指令_/gamerule 配置 [true/false]_
+- timeSet：等价于游戏开始时执行一次 _/time set [int]_
+- 其余选项等价于原版指令 _/gamerule 配置 [true/false]_
 ```json
 "minecraft": {
 	"adventureMode": true,
