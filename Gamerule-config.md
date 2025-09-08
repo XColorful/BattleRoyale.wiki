@@ -92,6 +92,7 @@
 
 ### 游戏配置
 
+- teleportWhenInitGame：在[初始化游戏](https://github.com/XColorful/BattleRoyale/wiki/Game-command#初始化游戏)时将所有游戏玩家传送至大厅
 - teamMessageExpireSeconds：[申请入队](https://github.com/XColorful/BattleRoyale/wiki/Team-command#申请入队)/[邀请入队](https://github.com/XColorful/BattleRoyale/wiki/Team-command#邀请入队)消息的过期时长
 - teamColors：队伍序号颜色列表，格式为 _\#RRGGBBAA_
 - maxPlayerInvalidTime：玩家离开维度或离线累计时间超时将强制淘汰
@@ -100,11 +101,13 @@
 > 自己倒地而队友离线则视为队伍被淘汰
 - healAllAtStart：游戏开始时治疗所有玩家
 - friendlyFire：是否开启友伤
+- downFire：倒地后是否允许造成伤害
 - downDamage：倒地后承受的流血伤害，总数量为允许的倒地次数
 - downDamageFrequency：倒地流血伤害的频率
 > 倒地机制需要[玩家救援（PlayerRevive）](https://github.com/CreativeMD/PlayerRevive)模组
 - onlyGamePlayerSpectate：是否仅游戏玩家可以观战
 - spectateAfterTeamEliminated：游戏玩家是否等队伍淘汰才能观战
+- spectatorSeeAllTeams：观战玩家是否可以看见全部队伍
 - teleportInterfererToLobby：是否在游戏玩家与非游戏玩家互相造成伤害后将非游戏玩家传送回大厅
 - allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
 - keepTeamAfterGame：游戏结束后是否保留队伍分配
@@ -112,6 +115,7 @@
 - teleportWinnerAfterGame：游戏结束后将胜利玩家传送回大厅
 - winnerFireworkId：（暂未生效）庆祝胜利玩家的烟花配置id
 - winnerParticleId：庆祝胜利玩家的粒子配置id
+- initGameAfterGame：大逃杀游戏以胜利队伍结束后自动初始化游戏
 - messageCleanFrequency：服务端清理过期消息的频率，不小于0
 - messageExpireTime：服务端消息多久算过期，不小于清理频率
 - messageSyncFrequency：服务端强制完整同步消息的频率，不小于过期频率
@@ -119,6 +123,7 @@
 > - 在不修改模组代码的情况下，玩家掉线的15秒内仍然渲染区域，对于刻意频繁离线超过15秒的玩家应视为作弊者而不是网络不佳
 ```json
 "game": {
+	"teleportWhenInitGame": true,
 	"teamMessageExpireSeconds": 300,
 	"teamColors": [
 		"#E9ECEC", "#F07613", "#BD44B3", "#3AAFD9", "#F8C627", "#70B919", "#ED8DAC", "#8E8E86",
@@ -129,10 +134,12 @@
 	"removeInvalidTeam": false,
 	"healAllAtStart": true,
 	"friendlyFire": false,
+	"downFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
+	"spectatorSeeAllTeams": true,
 	"teleportInterfererToLobby": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
@@ -140,6 +147,7 @@
 	"teleportWinnerAfterGame": false,
 	"winnerFireworkId": 0,
 	"winnerParticleId": 0,
+	"initGameAfterGame": false,
 	"messageCleanFreq": 140,
 	"messageExpireTime": 100,
 	"messageSyncFrequency": 100
@@ -239,6 +247,7 @@
 
 ### Game config
 
+- teleportWhenInitGame: teleport all game players to lobby in [Initialize the game](https://github.com/XColorful/BattleRoyale/wiki/Game-command#initialize-the-game)
 - teamMessageExpireSeconds: [Team request](https://github.com/XColorful/BattleRoyale/wiki/Team-command#Team-request)/[Team invitation](https://github.com/XColorful/BattleRoyale/wiki/Team-command#Team-invitation) message expiration time
 - teamColors: Team number color list, format _\#RRGGBBAA_
 - maxPlayerInvalidTime: The time (in ticks) after which a player leaving the dimension or being offline will be forcibly eliminated
@@ -247,11 +256,13 @@
 > If a player is downed and their teammate is offline, the team is considered eliminated
 - healAllAtStart: Heals all players at the start of the game
 - friendlyFire: Whether to enable friendly damage
+- downFire: Whether to enable downed game player damage
 - downDamage: The amount of bleeding damage incurred after being knocked down. The total amount of damage is equal to the allowed number of knockdowns
 - downDamageFrequency: The frequency of bleeding damage
 > The knockdown mechanism requires [PlayerRevive](https://github.com/CreativeMD/PlayerRevive) mod
 - onlyGamePlayerSpectate: Whether only game player can spectate the game
 - spectateAfterTeamEliminated: Whether game players can only spectate the game after team is eliminated
+- spectatorSeeAllTeams: Whether spectator can see all game teams
 - teleportInterfererToLobby: Whether to teleport the non-game player back to the lobby after dealing damage with a game player
 - allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
 - keepTeamAfterGame: Whether to keep the team assignments after the game ends
@@ -259,6 +270,7 @@
 - teleportWinnerAfterGame: Whether to teleport the winning players back to the lobby after the game ends
 - winnerFireworkId: (Not yet effective) The firework config ID for celebrating the winning players
 - winnerParticleId: The particle config ID for celebrating the winning players
+- initGameAfterGame: Automatically [Initialize the game](https://github.com/XColorful/BattleRoyale/wiki/Game-command#initialize-the-game) when finish BattleRoyale with winner game team(s)
 - messageCleanFrequency: How often the server clears expired messages (minimum 0)
 - messageExpireTime: How long a message stays on the server before expiring (minimum: messageCleanFrequency)
 - messageSyncFrequency: How often the server forces a full message resync (minimum: messageExpireTime)
@@ -266,6 +278,7 @@
 > - Without modifying the mod's code, the Zone will still be rendered within 15 seconds after the player is offline. Anyone disconnecting frequently for longer than 15 seconds should be flagged as a cheater, not someone with a bad internet connection.
 ```json
 "game": {
+	"teleportWhenInitGame": true,
 	"teamMessageExpireSeconds": 300,
 	"teamColors": [
 		"#E9ECEC", "#F07613", "#BD44B3", "#3AAFD9", "#F8C627", "#70B919", "#ED8DAC", "#8E8E86",
@@ -276,10 +289,12 @@
 	"removeInvalidTeam": false,
 	"healAllAtStart": true,
 	"friendlyFire": false,
+	"downFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
+	"spectatorSeeAllTeams": true,
 	"teleportInterfererToLobby": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
@@ -287,6 +302,7 @@
 	"teleportWinnerAfterGame": false,
 	"winnerFireworkId": 0,
 	"winnerParticleId": 0,
+	"initGameAfterGame": false,
 	"messageCleanFreq": 140,
 	"messageExpireTime": 100,
 	"messageSyncFrequency": 100
