@@ -95,6 +95,11 @@
 - teleportWhenInitGame：在[初始化游戏](https://github.com/XColorful/BattleRoyale/wiki/Game-command#初始化游戏)时将所有游戏玩家传送至大厅
 - teamMessageExpireSeconds：[申请入队](https://github.com/XColorful/BattleRoyale/wiki/Team-command#申请入队)/[邀请入队](https://github.com/XColorful/BattleRoyale/wiki/Team-command#邀请入队)消息的过期时长
 - teamColors：队伍序号颜色列表，格式为 _\#RRGGBBAA_
+- buildVanillaTeam：在[开始游戏](https://github.com/XColorful/BattleRoyale/wiki/Game-command#开始游戏)时为所有游戏玩家创建原版队伍
+- hideVanillaTeamName：创建原版队伍是否隐藏队伍成员名称
+> - 通过任何方式（如指令）退出或修改原版队伍，都不会影响模组内部的队伍机制
+> - 由于模组使用的原版队伍名称无法通过原版指令创建，因此无法利用原版功能修改队伍规则，且玩家离开原版队伍会使隐藏名称失效
+> - 由于原版 API 限制，原版队伍颜色只能根据模组队伍的颜色，取16种颜色中的近似色
 - maxPlayerInvalidTime：玩家离开维度或离线累计时间超时将强制淘汰
 - maxBotInvalidTime：人机未加载累计时间超时将强制淘汰
 - removeInvalidTeam：队伍成员离线是否算作倒地
@@ -129,6 +134,8 @@
 		"#E9ECEC", "#F07613", "#BD44B3", "#3AAFD9", "#F8C627", "#70B919", "#ED8DAC", "#8E8E86",
 		"#A0A0A0", "#158991", "#792AAC", "#35399D", "#724728", "#546D1B", "#A02722", "#141519"
 	],
+	"buildVanillaTeam": true,
+	"hideVanillaTeamName": true,
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
@@ -250,6 +257,11 @@
 - teleportWhenInitGame: teleport all game players to lobby in [Initialize the game](https://github.com/XColorful/BattleRoyale/wiki/Game-command#initialize-the-game)
 - teamMessageExpireSeconds: [Team request](https://github.com/XColorful/BattleRoyale/wiki/Team-command#Team-request)/[Team invitation](https://github.com/XColorful/BattleRoyale/wiki/Team-command#Team-invitation) message expiration time
 - teamColors: Team number color list, format _\#RRGGBBAA_
+- buildVanillaTeam: create vanilla teams for all game players in [Start game](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Start-game)
+- hideVanillaTeamName: hide the names of vanilla team members
+> - Manually leaving or modifying a vanilla team (e.g., via commands) will not affect the mod's internal team mechanism.
+> - Because the mod uses vanilla team names that cannot be created through vanilla commands, it's impossible to use vanilla functions to modify team rules. However, a player leaving the vanilla team will disable the hidden name effect.
+> - Due to a limitation in the vanilla API, vanilla team colors can only be approximated from the mod's team colors, using one of the 16 available Minecraft colors.
 - maxPlayerInvalidTime: The time (in ticks) after which a player leaving the dimension or being offline will be forcibly eliminated
 - maxBotInvalidTime: The time (in ticks) after which an unloaded bot will be forcibly eliminated
 - removeInvalidTeam: Whether a team member being offline counts as being downed
@@ -284,6 +296,8 @@
 		"#E9ECEC", "#F07613", "#BD44B3", "#3AAFD9", "#F8C627", "#70B919", "#ED8DAC", "#8E8E86",
 		"#A0A0A0", "#158991", "#792AAC", "#35399D", "#724728", "#546D1B", "#A02722", "#141519"
 	],
+	"buildVanillaTeam": true,
+	"hideVanillaTeamName": true,
 	"maxPlayerInvalidTime": 1200,
 	"maxBotInvalidTime": 200,
 	"removeInvalidTeam": false,
