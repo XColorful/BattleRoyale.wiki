@@ -24,7 +24,7 @@ _/battleroyale game init_
 - 若允许自动加入队伍，则强制给所有玩家分配队伍并加入游戏
 - 若允许自动加入队伍，新登录的玩家可自动加入游戏
 - 应用配置的世界规则
-- 将所有游戏玩家传送至大厅
+- 将所有游戏玩家传送至大厅，可在[游戏配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#游戏配置)中禁用 _teleportWhenInitGame_
 - 预生成出生信息（传送点位、航线）
 - 根据当前是否已准备，将游戏管理器设置为已就绪
 
@@ -136,7 +136,7 @@ If the game manager is not prepared, execute _/battleroyale game load_ once, and
 - If allow auto join team, force all players to be assigned to a team and join the game
 - If allow auto join team, newly logged in players can automatically join the game
 - Apply the configured world gamerules
-- Teleport all game players to the lobby
+- Teleport all game players to the lobby, this can be disabled in [Game config](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#Game-config) with _teleportWhenInitGame_
 - Pre-generate spawn information (teleport point, plane route, etc.)
 - Set the game manager to ready based on whether it is currently ready
 
