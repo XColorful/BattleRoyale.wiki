@@ -15,6 +15,9 @@
 	},
 	"game": {
 		游戏信息显示
+	},
+	"map": {
+		地图信息显示
 	}
 }
 ```
@@ -52,6 +55,17 @@
 }
 ```
 
+## 世界显示
+
+### 地图信息显示
+
+- enableJourneyMap：是否在[JourneyMap](https://teamjm.github.io/journeymap-docs/5.9.x/)上显示区域
+```json
+"map": {
+	"enableJourneyMap": true
+}
+```
+
 # English
 
 ## Single render config
@@ -69,6 +83,9 @@
 	},
 	"game": {
 		GAME INFO DISPLAY
+	},
+	"map": {
+		MAP INFO DISPLAY
 	}
 }
 ```
@@ -103,5 +120,16 @@
 	"yRatio": 0.9,
 	"aliveColor": "#FFFFFFFF",
 	"aliveCountColor": "#00FFFFFF"
+}
+```
+
+## World display
+
+### Map info display
+
+- enableJourneyMap: Whether to display zone on [JourneyMap](https://teamjm.github.io/journeymap-docs/5.9.x/)
+```json
+"map": {
+	"enableJourneyMap": true
 }
 ```
