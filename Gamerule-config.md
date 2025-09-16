@@ -110,6 +110,12 @@
 - downDamage：倒地后承受的流血伤害，总数量为允许的倒地次数
 - downDamageFrequency：倒地流血伤害的频率
 > 倒地机制需要[玩家救援（PlayerRevive）](https://github.com/CreativeMD/PlayerRevive)模组
+- downShoot：倒地后手持枪械是否能射击
+- downReload：倒地后手持枪械是否能换弹
+- downFireSelect：倒地后是否能切换手持枪械射击模式
+- downMelee：倒地后手持枪械是否能近战
+> 倒地枪械机制需要同时安装[玩家救援（PlayerRevive）](https://github.com/CreativeMD/PlayerRevive)和[永恒枪械工坊：零（TaCZ）]([MCModderAnchor/TACZ](https://github.com/MCModderAnchor/TACZ))模组
+> - 玩家在倒地前执行的换弹不会被取消
 - onlyGamePlayerSpectate：是否仅游戏玩家可以观战
 - spectateAfterTeamEliminated：游戏玩家是否等队伍淘汰才能观战
 - spectatorSeeAllTeams：观战玩家是否可以看见全部队伍
@@ -144,6 +150,10 @@
 	"downFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
+	"downShoot": false,
+	"downReload": false,
+	"downFireSelect": false,
+	"downMelee": false,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
 	"spectatorSeeAllTeams": true,
@@ -272,6 +282,12 @@
 - downDamage: The amount of bleeding damage incurred after being knocked down. The total amount of damage is equal to the allowed number of knockdowns
 - downDamageFrequency: The frequency of bleeding damage
 > The knockdown mechanism requires [PlayerRevive](https://github.com/CreativeMD/PlayerRevive) mod
+- downShoot: Whether downed game player can shoot
+- downReload: Whether downed game player can reload gun
+- downFireSelect: Whether downed game player can select gun fire mode
+- downMelee: Whether downed game player can do gun melee
+> The downed gun mechanic requires both the [PlayerRevive](https://github.com/CreativeMD/PlayerRevive) and [TaCZ](https://github.com/MCModderAnchor/TACZ) mods to be installed.
+> - Reloads performed by the player before being knocked down will not be canceled.
 - onlyGamePlayerSpectate: Whether only game player can spectate the game
 - spectateAfterTeamEliminated: Whether game players can only spectate the game after team is eliminated
 - spectatorSeeAllTeams: Whether spectator can see all game teams
@@ -306,6 +322,10 @@
 	"downFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
+	"downShoot": false,
+	"downReload": false,
+	"downFireSelect": false,
+	"downMelee": false,
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
 	"spectatorSeeAllTeams": true,
