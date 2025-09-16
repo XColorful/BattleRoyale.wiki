@@ -26,7 +26,7 @@ _/battleroyale example loot loot_spawner_
 
 在 _./minecraft/config/battleroyale/loot/loot_spawner_ 下写入配置文件
 - 该示例配置文件作为通用刷新配置示例
-- 额外生成以[TaCZ](https://github.com/MCModderAnchor/TACZ/tree/1.20.1)默认枪包为主的物资刷新配置，适用于[完整自定义大逃杀](https://github.com/XColorful/Custom-BattleRoyale-Complete)
+- 当任意版本[TaCZ](https://github.com/MCModderAnchor/TACZ/tree/1.20.1)加载时，额外生成以[TaCZ](https://github.com/MCModderAnchor/TACZ/tree/1.20.1)默认枪包为主的物资刷新配置，适用于[完整自定义大逃杀](https://github.com/XColorful/Custom-BattleRoyale-Complete)
 
 #### 实体生成器
 _/battleroyale example loot entity_spawner_
@@ -163,7 +163,7 @@ _/battleroyale example loot loot_spawner_
 
 Writes configuration files under _./minecraft/config/battleroyale/loot/loot_spawner/_.
 - This example configuration file serves as a general loot config example.
-- Additionally generates loot configurations primarily based on the [TaCZ](https://github.com/MCModderAnchor/TACZ/tree/1.20.1) default gun pack, suitable for [Custom BattleRoyale Complete](https://github.com/XColorful/Custom-BattleRoyale-Complete).
+- When any version of [TaCZ](https://github.com/MCModderAnchor/TACZ/tree/1.20.1) is loaded, additionally generates loot configurations primarily based on the [TaCZ](https://github.com/MCModderAnchor/TACZ/tree/1.20.1) default gun pack, suitable for [Custom BattleRoyale Complete](https://github.com/XColorful/Custom-BattleRoyale-Complete).
 
 #### Entity Spawner
 _/battleroyale example loot entity_spawner_
