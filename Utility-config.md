@@ -9,7 +9,7 @@
 ```json
 {
 	"id": 0,
-	"name": "",
+	"name": "Overworld Survival",
 	"color": "#FFFFFF",
 	"survival": {
 		生存模式功能
@@ -66,7 +66,7 @@
 ```json
 {
 	"id": 0,
-	"name": "",
+	"name": "Overworld Survival",
 	"color": "#FFFFFF",
 	"survival": {
 		SURVIVAL UTILITY
