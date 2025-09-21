@@ -40,6 +40,8 @@
 - lobbyMuteki：大厅内是否无敌，对未被淘汰的玩家无效
 - lobbyHeal：传送至大厅是否自动补满血量
 - lobbyChangeGamemode：传送至大厅是否修改成默认游戏模式
+- lobbyTeleportDropInventory：传送至大厅是否吐出背包物品（在 _lobbyTeleportClearInventory_ 之前）
+- lobbyTeleportClearInventory：传送至大厅是否清空背包
 - recordGameStats：是否记录大逃杀游戏统计数据
 - autoJoinGame：是否在游戏初始化后自动加入游戏（加入任意队伍，如无法创建新队伍则改为发送邀请）
 ```json
@@ -57,7 +59,9 @@
 	"lobbyMuteki": true,
 	"lobbyHeal": true,
 	"lobbyChangeGamemode": true,
-	"recordGameStats": false,
+	"lobbyTeleportDropInventory": false,
+	"lobbyTeleportClearInventory": false,
+	"recordGameStats": true,
 	"autoJoinGame": true
 },
 ```
@@ -120,6 +124,7 @@
 - spectateAfterTeamEliminated：游戏玩家是否等队伍淘汰才能观战
 - spectatorSeeAllTeams：观战玩家是否可以看见全部队伍
 - teleportInterfererToLobby：是否在游戏玩家与非游戏玩家互相造成伤害后将非游戏玩家传送回大厅
+- forceEliminationTeleportToLobby：是否在游戏玩家被强制淘汰后传送回大厅
 - allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
 - keepTeamAfterGame：游戏结束后是否保留队伍分配
 - teleportAfterGame：游戏结束后将所有非胜利玩家传送回大厅
@@ -158,6 +163,7 @@
 	"spectateAfterTeamEliminated": true,
 	"spectatorSeeAllTeams": true,
 	"teleportInterfererToLobby": true,
+	"forceEliminationTeleportToLobby": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
@@ -213,6 +219,8 @@
 - lobbyMuteki: whether player is invulnerable in lobby, has no effect on not eliminated game player
 - lobbyHeal: Whether to automatically replenish health when teleporting to the lobby
 - lobbyChangeGamemode: Whether to change the gamemode to the default mode when teleporting to the lobby
+- lobbyTeleportDropInventory: Whether to drop the player's inventory when teleporting to the lobby (Before _lobbyTeleportClearInventory_)
+- lobbyTeleportClearInventory: Whether to clear player's inventory when teleporting to the lobby
 - recordGameStats: whether to record the statistics of the BattleRoyale game
 - autoJoinGame: whether to automatically join the game after initializing game (join any team, if a new team cannot be created, send an invitation instead)
 ```json
@@ -230,7 +238,9 @@
 	"lobbyMuteki": true,
 	"lobbyHeal": true,
 	"lobbyChangeGamemode": true,
-	"recordGameStats": false,
+	"lobbyTeleportDropInventory": false,
+	"lobbyTeleportClearInventory": false,
+	"recordGameStats": true,
 	"autoJoinGame": true
 },
 ```
@@ -292,6 +302,7 @@
 - spectateAfterTeamEliminated: Whether game players can only spectate the game after team is eliminated
 - spectatorSeeAllTeams: Whether spectator can see all game teams
 - teleportInterfererToLobby: Whether to teleport the non-game player back to the lobby after dealing damage with a game player
+- forceEliminationTeleportToLobby: Whether to teleport game player back to the lobby after force elimination
 - allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
 - keepTeamAfterGame: Whether to keep the team assignments after the game ends
 - teleportAfterGame: Whether to teleport all non-winning players back to the lobby after the game ends
@@ -330,6 +341,7 @@
 	"spectateAfterTeamEliminated": true,
 	"spectatorSeeAllTeams": true,
 	"teleportInterfererToLobby": true,
+	"forceEliminationTeleportToLobby": true,
 	"allowRemainingBot": true,
 	"keepTeamAfterGame": true,
 	"teleportAfterGame": true,
