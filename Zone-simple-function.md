@@ -128,7 +128,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 
 #### 效果区
 
--zoneFuncType："effect"
+- zoneFuncType："effect"
 - effects：效果列表
 - type：效果类型
 - duration：效果持续时长
@@ -152,6 +152,37 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 			"level": 1
 		}
 	]
+}
+```
+
+#### 消息区
+
+- zoneFuncType："message"
+- setTitleAnimation：是否发送设置标题动画包
+- fadeInTicks：文本淡入时长
+- stayTicks：文本停留时长
+- fadeOutTicks：文本淡出时长
+- sendTitles：是否发送标题
+- title：标题Json字符串
+- subtitle：副标题Json字符串
+- sendActionBar：是否发送状态条
+- actonBar：状态条Json字符串
+```json
+{
+	"zoneFuncType": "message",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"setTitleAnimation": true,
+	"fadeInTicks": 10,
+	"stayTicks": 80,
+	"fadeOutTicks": 20,
+	"sendTitle": true,
+	"title": "{\"bold\":true,\"text\":\"§6Game Start\"}",
+	"subTitle": "{\"text\":\"\"}",,
+	"sendActionBar": true,
+	"actionBar": "{\"color\":\"blue\",\"text\":\"Good luck\"}"
 }
 ```
 
@@ -303,7 +334,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 
 #### Effect zone
 
--zoneFuncType: "effect"
+- zoneFuncType: "effect"
 - effects: a list of effect configurations
 - type: the type of the effect
 - duration: the duration of the effect
@@ -327,6 +358,37 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 			"level": 1
 		}
 	]
+}
+```
+
+#### Message zone
+
+- zoneFuncType: "message"
+- setTitleAnimation: Whether to send the title animation packet
+- fadeInTicks: text fade-in duration
+- stayTicks: text stay duration
+- fadeOutTicks: text fade-out duration
+- sendTitles: Whether to send the title packet
+- title: title Json string
+- subtitle：subtitle Json string
+- sendActionBar: Whether to send the action bar
+- actonBar: action bar Json string
+```json
+{
+	"zoneFuncType": "message",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"setTitleAnimation": true,
+	"fadeInTicks": 10,
+	"stayTicks": 80,
+	"fadeOutTicks": 20,
+	"sendTitles": true,
+	"title": "{\"bold\":true,\"text\":\"§6Game Start\"}",
+	"subTitle": "{\"text\":\"\"}",,
+	"sendActionBar": true,
+	"actionBar": "{\"color\":\"blue\",\"text\":\"Good luck\"}"
 }
 ```
 
