@@ -57,9 +57,13 @@
 
 #### [效果区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#效果区)
 
+#### [消息区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#消息区)
+
 #### [无功能区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#无功能区)
 
 ### 特殊功能词条
+
+#### [通用事件区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#通用事件区)
 
 #### [实体刷新区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#实体刷新区)
 
@@ -250,9 +254,13 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 
 #### [Effect zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Effect-zone)
 
+#### [Message zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Message-zone)
+
 #### [No function zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#No-function-zone)
 
 ### Zone special function
+
+#### [Common event zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Common-event-zone)
 
 #### [Entity loot zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Entity-loot-zone)
 
