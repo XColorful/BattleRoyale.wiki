@@ -63,9 +63,9 @@
 
 ### 特殊功能词条
 
-#### [通用事件区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#通用事件区)
+#### [通用事件区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#通用事件区)
 
-#### [补给箱区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#补给箱区)
+#### [补给箱区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#补给箱区)
 
 #### [实体刷新区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#实体刷新区)
 
