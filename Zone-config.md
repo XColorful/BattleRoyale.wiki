@@ -65,6 +65,8 @@
 
 #### [通用事件区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#通用事件区)
 
+#### [补给箱区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#补给箱区)
+
 #### [实体刷新区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#实体刷新区)
 
 #### [强制刷新区](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#强制刷新区)
@@ -262,22 +264,15 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 
 #### [Common event zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Common-event-zone)
 
+#### [Airdrop zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Airdrop-zone)
+
 #### [Entity loot zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Entity-loot-zone)
 
 #### [Forced loot zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Forced-loot-zone)
-Not yet implemented
-
-Forced to process loot generation again in the area
 
 #### [Extraction zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Extraction-zone)
-Not yet implemented
-
-Provide special victory conditions
 
 #### [Capture zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-function#Capture-zone)
-Not yet implemented
-
-Provide special victory conditions
 
 ## Zone shape entry
 
