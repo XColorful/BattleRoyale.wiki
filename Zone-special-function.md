@@ -1,12 +1,15 @@
 ### 特殊功能词条
 
+特殊功能区域均有相关的事件，供其他模组开发者监听事件
+- protocol：自定义协议名称，建议优先通过该字符串筛选要处理的事件
+- tag：自定义数据
+> UUID类型请**不要**使用 CompoundTag#putUUID()。应使用 **CompoundTag#putString(key, UUID#toString())** 写入，并用 **UUID.fromString(CompoundTag#getString(key))** 读取。
+
 #### 通用事件区
 
-该区域功能仅为发送事件，供其他模组开发者监听事件
+该区域功能仅为发送CustomZoneEvent，供其他模组开发者监听事件
 - zoneFuncType："event"
-- protocol：自定义协议名称，建议优先通过该字符串筛选要处理的事件
-- tag：自定义NBT数据
-> UUID类型请**不要**使用 CompoundTag#putUUID()。应使用 **CompoundTag#putString(key, UUID#toString())** 写入，并用 **UUID.fromString(CompoundTag#getString(key))** 读取。
+> 默认情况下，CustomZoneEvent.getTag()和CustomZoneEvent.getNbt()均返回tag
 ```json
 {
 	"zoneFuncType": "event",
@@ -32,10 +35,30 @@
 }
 ```
 
+#### 补给箱区
+
+- zoneFuncType："airdrop"
+- lootId：使用的补给箱物资刷新配置
+- nbt：为单个实体提供的NBT数据
+> 请手动获取并写入GameId以避免在刷新物资时被清除
+> - 获取GameId：AirdropEvent.getGameManager().getGameId()
+> - 写入GameId：AirdropEvent.getGameManager().getGameIdWriteApi()#addGameId
+```json
+{
+	"zoneFuncType": "airdrop",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"protocol": "cbr:airdrop",
+	"tag": {
+	},
+	"nbt": "{}"
+}
+```
+
 #### 实体刷新区
 暂未实现
-
-目前设计为：刷新补给箱，轰炸区，空降boos等
 
 #### 强制刷新区
 暂未实现
@@ -56,13 +79,16 @@
 
 ### Zone special function
 
+Special function zones all have related events for other mod developers to listen for them.
+- protocol: A custom protocol name. It's recommended to use this string to filter events to be processed.
+- tag: Custom data
+> For UUID types, **do not** use CompoundTag#putUUID(). Instead, use **CompoundTag#putString(key, UUID#toString())** to write and **UUID.fromString(CompoundTag#getString(key))** to read.
+
 #### Common event zone
 
-This zone's function is only for sending events, allowing other mod developers to listen for them.
+This zone's function is only for sending CustomZoneEvent, allowing other mod developers to listen for them.
 - zoneFuncType: "event"
-- protocol: A custom protocol name. It's recommended to use this string to filter events to be processed.
-- tag: Custom NBT data
-> For UUID types, **do not** use CompoundTag#putUUID(). Instead, use **CompoundTag#putString(key, UUID#toString())** to write and **UUID.fromString(CompoundTag#getString(key))** to read.
+> By default, both CustomZoneEvent.getTag() and CustomZoneEvent.getNbt() return tag
 ```json
 {
 	"zoneFuncType": "event",
@@ -85,6 +111,28 @@ This zone's function is only for sending events, allowing other mod developers t
 			"additional data": "some structured data"
 		}
 	}
+}
+```
+
+#### Airdrop zone
+
+- zoneFuncType: "airdrop"
+- lootId: The loot configuration used for airdrop
+- nbt: NBT data provided for a single entity
+> Manually get and write the GameId to avoid it being cleared during a loot generation:
+> - Get the GameId: AirdropEvent.getGameManager().getGameId()
+> - Write the GameId: AirdropEvent.getGameManager().getGameIdWriteApi()#addGameId
+```json
+{
+	"zoneFuncType": "airdrop",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"protocol": "cbr:airdrop",
+	"tag": {
+	},
+	"nbt": "{}"
 }
 ```
 
