@@ -166,7 +166,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - title：标题Json字符串
 - subtitle：副标题Json字符串
 - sendActionBar：是否发送状态条
-- actonBar：状态条Json字符串
+- actionBar：状态条Json字符串
 ```json
 {
 	"zoneFuncType": "message",
@@ -372,7 +372,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - title: title Json string
 - subtitle：subtitle Json string
 - sendActionBar: Whether to send the action bar
-- actonBar: action bar Json string
+- actionBar: action bar Json string
 ```json
 {
 	"zoneFuncType": "message",
