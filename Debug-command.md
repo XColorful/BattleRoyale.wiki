@@ -11,6 +11,7 @@
 - all：选取范围[Integer.MIN_VALUE, Integer.MAX_VALUE-1]
 - [name]：遍历搜索选取范围 / 玩家名称
 - [entity]：选取单个实体
+- [player]：选择单个玩家
 - [id]：获取详细信息 / 指定游戏玩家ID
 - [xyz]：指定坐标
 
@@ -83,6 +84,10 @@
 ||[xyz]|
 |获取方块实体NBT|_/battleroyale debug get blockentitynbt_|_/cbr db get benbt_|
 ||[xyz]|
+|获取玩家背包物品NBT|_/battleroyale debug get itemstacksnbt_|_/cbr db get isnbt_|
+||[player] [min max / all]||
+|获取玩家手持物品NBT|_/battleroyale debug get itemstacknbt_|_/cbr db get inbt_|
+||[player]||
 |获取群系|_/battleroyale debug get biome_|_/cbr db get bi_|
 ||[xyz]|
 |获取建筑|_/battleroyale debug get structures_|_/cbr db get ss_|
@@ -120,6 +125,7 @@ Default permission level required is 4, modifiable by GameMaster.
 - all: Select range [Integer.MIN_VALUE, Integer.MAX_VALUE-1]
 - [name]: Iterate search selection range / player name
 - [entity]: Select single entity
+- [player]: Select single player
 - [id]: Get detailed information / specified game player ID
 - [xyz]: Specify coordinates
 
@@ -192,6 +198,10 @@ Default permission level required is 4, modifiable by GameMaster.
 ||[xyz]|
 |Get Block Entity NBT|_/battleroyale debug get blockentitynbt_|_/cbr db get benbt_|
 ||[xyz]|
+|Get Player Inventory Items NBT|_/battleroyale debug get itemstacksnbt_|_/cbr db get isnbt_|
+||[player] [min max / all]||
+|Get Player Handheld Item NBT|_/battleroyale debug get itemstacknbt_|_/cbr db get inbt_|
+||[player]||
 |Get Biome|_/battleroyale debug get biome_|_/cbr db get bi_|
 ||[xyz]|
 |Get Structures|_/battleroyale debug get structures_|_/cbr db get ss_|
