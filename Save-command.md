@@ -131,7 +131,7 @@ _/battleroyale save [loot/game/effect/client/server] [subType]_
 
 Require permission level 3
 
-> There is currently no in-game config modification feature. If there are no extension mods, please use the [Backup command](https://github.com/XColorful/BattleRoyale/wiki/Backup-command).
+> There is currently no in-game config modification feature. If there are no extension mods, please use the [Backup command](https://github.com/XColorful/BattleRoyale/wiki/Backup-command#English).
 
 Save the currently loaded config files to _./minecraft/config/battleroyale_
 - **Overwrite** existing files
