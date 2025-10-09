@@ -8,7 +8,7 @@ _/battleroyale save [loot/game/effect/client/server] [subType]_
 将已加载的配置文件保存至 _./minecraft/config/battleroyale_
 - **覆盖**已有文件
 - 不删除各路径下其他文件
-- 重载配置时包含**舍弃部分无效词条**、**自动补充默认值**的操作，新写入的配置**不一定与原先相同**
+- [重载配置](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)时包含**舍弃部分无效词条**、**自动补充默认值**的操作，新写入的配置**不一定与原先相同**
 
 ## 保存全部配置
 _/battleroyale save_
@@ -136,7 +136,7 @@ Require permission level 3
 Save the currently loaded config files to _./minecraft/config/battleroyale_
 - **Overwrite** existing files
 - Do not delete other files in each path
-- Reloading configs includes operations like **discarding some invalid entries** and **automatically supplementing default values**, so the newly written configs **may not be exactly the same as the original ones**
+- [Reload command](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English) includes operations like **discarding some invalid entries** and **automatically supplementing default values**, so the newly written configs **may not be exactly the same as the original ones**
 
 ## Save all config
 _/battleroyale save_
