@@ -66,6 +66,8 @@
 
 - [切换配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command)
 - [重载配置](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)
+- [备份配置](https://github.com/XColorful/BattleRoyale/wiki/Backup-command)
+- [保存配置](https://github.com/XColorful/BattleRoyale/wiki/Save-command)
 
 ### 游戏指令
 
@@ -166,6 +168,8 @@
 
 - [Config command](https://github.com/XColorful/BattleRoyale/wiki/Config-command#English)
 - [Reload command](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English)
+- [Backup config](https://github.com/XColorful/BattleRoyale/wiki/Backup-command#English)
+- [Save config](https://github.com/XColorful/BattleRoyale/wiki/Save-command#English)
 
 ### Game
 
