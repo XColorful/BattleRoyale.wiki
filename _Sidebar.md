@@ -38,6 +38,7 @@
 		- [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 	- 关于模组
 		- [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats)
+		- [备份数据](https://github.com/XColorful/BattleRoyale/wiki/Backup-data)
 		- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
 		- [调试指令](https://github.com/XColorful/BattleRoyale/wiki/Debug-command)
 
@@ -81,5 +82,6 @@
 		- [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
 	- About
 		- [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
+		- [Backup data](https://github.com/XColorful/BattleRoyale/wiki/Backup-data#English)
 		- [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
 		- [Debug command](https://github.com/XColorful/BattleRoyale/wiki/Debug-command#English)
