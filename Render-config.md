@@ -28,9 +28,14 @@
 ### 方块渲染配置
 
 - itemRenderDistance：物资刷新方块渲染物品的最大距离
+- renderItemBlockIfEmpty：当物资刷新方块为空时是否渲染方块本身
+- entityRenderDistance：实体刷新方块最大渲染距离
+> 计算距离时取玩家脚下位置，而不是摄像机位置
 ```json
 "block": {
-	"itemRenderDistance": 16.0
+	"itemRenderDistance": 16,
+	"renderItemBlockIfEmpty": true,
+	"entityRenderDistance": 16
 }
 ```
 
@@ -126,9 +131,14 @@
 ### Block render config
 
 - itemRenderDistance: The furthest distance at which items within loot block are rendered
+- renderItemBlockIfEmpty: Whether to render loot block itself if it's empty
+- entityRenderDistance: Maximum render distance of entity spawner block
+> When calculating distance, take the player's foot position instead of the camera position
 ```json
 "block": {
-	"itemRenderDistance": 16.0
+	"itemRenderDistance": 16,
+	"renderItemBlockIfEmpty": true,
+	"entityRenderDistance": 16
 }
 ```
 
