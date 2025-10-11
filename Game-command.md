@@ -78,7 +78,7 @@ _/battleroyale game offset [xyz]_
 ### 查看偏移
 _/battleroyale game offset_
 
-- 获取全局偏移精确值
+- 查询全局偏移精确值
 
 ### 区域偏移
 _/battleroyale game offset [xyz]_
@@ -109,6 +109,16 @@ _/battleroyale game spectate_
 - 当游戏进行时，队伍被淘汰时可切换为旁观模式
 - 当没有进行中的游戏时，切换为大逃杀默认游戏模式
 > 可在[游戏配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#游戏配置)中更改观战规则
+
+## 游戏信息
+_/battleroyale game gameId_
+
+### 查看游戏ID
+_/battleroyale game gameId_
+
+**此命令不需要权限等级**
+
+- 查询当前游戏管理器的游戏ID
 
 # English
 _/battleroyale game [load/init/start/stop/lobby/toLobby/offset/selected/spectate] [xyz]_
@@ -190,7 +200,7 @@ _/battleroyale game offset [xyz]_
 ### Check offset
 _/battleroyale game offset_
 
-- Get the exact value of the global offset
+- Query the exact value of the global offset
 
 ### Zone offset
 _/battleroyale game offset [xyz]_
@@ -221,3 +231,13 @@ _/battleroyale game spectate_
 - When game is in progress, switch to spectator mode if game team is eliminated
 - When there's no game in progress, switch to default BattleRoyale gamemode
 > Spectator rules can be changed in the [Game config](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#Game-config)
+
+## Game info
+_/battleroyale game gameId_
+
+### Check game ID
+_/battleroyale game gameId_
+
+**This command doesn't require permission level**
+
+- Query Game Manager's current game ID
