@@ -7,7 +7,7 @@ _/battleroyale loot generate_
 ## 执行刷新
 _/battleroyale loot generate_
 
-- 更新游戏ID并写入[游戏管理器](https://github.com/XColorful/BattleRoyale/wiki/Game-command#游戏管理器)临时数据
+- 更新游戏ID并写入[游戏管理器](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#游戏管理器)临时数据
 - 手动添加当前已加载区块到待处理队列
 - 每tick处理若干个区块刷新（默认为5）
 - 处理过程中开始大逃杀游戏将被打断
@@ -21,7 +21,7 @@ Require permission level 2
 ## Execute loot
 _/battleroyale loot generate_
 
-- Update game ID and write temporary data to [Game Manager](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Game-Manager)
+- Update game ID and write temporary data to [Game Manager](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#Game-Manager)
 - Manually add currently loaded chunks to the queue to be processed
 - Process a number of chunk loot per tick (default is 5)
 - Starting the BattleRoyale game during processing will be interrupted
