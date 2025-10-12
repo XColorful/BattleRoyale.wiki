@@ -241,7 +241,7 @@ Backup loaded display config to _./minecraft/battleroyale/backup/client/display_
 ### All server config
 _/battleroyale backup server [performance/utility]_
 
-Backup loaded server configs to **_./minecraft/battleroyale/backup/server_**
+Backup loaded server configs to _./minecraft/battleroyale/backup/server_
 
 _/battleroyale backup server_
 Process all sub commands
