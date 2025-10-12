@@ -13,7 +13,7 @@ _/battleroyale backup_
 将已加载的配置文件备份至 _./minecraft/battleroyale/backup_ 下
 
 ### 全部物资刷新配置
-_/battleroyale backup loot [loot_spawner/entity_spawner/airdrop/airdrop_special_secret_room]_
+_/battleroyale backup loot [loot_spawner/entity_spawner/airdrop/airdrop_special/secret_room]_
 
 将已加载的配置文件备份至 _./minecraft/battleroyale/backup_
 
@@ -96,7 +96,7 @@ _/battleroyale backup client [render/display]_
 
 **客户端指令不需要权限等级**
 
-将已加载的客户端配置备份至 **_./minecraft/battleroyale/backup/client_** 下
+将已加载的客户端配置备份至 _./minecraft/battleroyale/backup/client_ 下
 
 _/battleroyale backup client_
 处理所有子命令
@@ -223,7 +223,7 @@ _/battleroyale backup client [render/display]_
 
 **Client command doesn't require permission level**
 
-Backup loaded client configs to **_./minecraft/battleroyale/backup/client_**
+Backup loaded client configs to _./minecraft/battleroyale/backup/client_
 
 _/battleroyale backup client_
 Process all sub commands
