@@ -186,6 +186,59 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 }
 ```
 
+#### 背包区
+
+- zoneFuncType："inventory"
+- skipNonEmptySlot：是否跳过非空槽位
+- dropBeforeReplace：如果即将填充的槽位非空，是否先吐出原物品
+- firstSlotIndex：第一个放置的槽位
+- lastSlotIndex：最后一个允许放置的槽位
+> - 快捷键槽（从左往右）：[0, 8]
+> - 物品存放槽（从上往下，从左往右）：[9, 17]，[18, 26]，[27, 35]
+> - 盔甲槽（从靴子到头盔）：[36, 39]
+> - 副手槽：[40, 40]
+- lootEntry：[通用刷新配置](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config)的刷新词条
+- lootSpawnerLootId：物资刷新器[物资刷新配置](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction#物资刷新配置)唯一id，额外刷新物品
+```json
+{
+	"zoneFuncType": "inventory",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"skipNonEmptySlot": false,
+	"dropBeforeReplace": false,
+	"firstSlotIndex": 36,
+	"lastSlotIndex": 39,
+	"lootEntry": {
+		"lootType": "multi",
+		"entries": [
+			{
+				"lootType": "empty",
+				"type": "item"
+			},
+			{
+				"lootType": "empty",
+				"type": "item"
+			},
+			{
+				"lootType": "item",
+				"item": "minecraft:elytra",
+				"count": 1,
+				"nbt": "{Damage:332}"
+			},
+			{
+				"lootType": "item",
+				"item": "minecraft:iron_hemlet",
+				"count": 1,
+				"nbt": ""
+			}
+		]
+	},
+	"lootSpawnerLootId": -1
+}
+```
+
 #### 无功能区
 
 - zoneFuncType："noFunc"
@@ -389,6 +442,59 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 	"subTitle": "{\"text\":\"\"}",,
 	"sendActionBar": true,
 	"actionBar": "{\"color\":\"blue\",\"text\":\"Good luck\"}"
+}
+```
+
+#### Inventory zone
+
+- zoneFuncType: "inventory"
+- skipNonEmptySlot: Whether to skip non-empty slots.
+- dropBeforeReplace: If the slot to be filled is not empty, whether to drop the original item first.
+- firstSlotIndex: The index of the first slot where items can be placed.
+- lastSlotIndex: The index of the last slot where items are allowed to be placed.
+> - Hotbar slots (left to right): [0, 8]
+> - Storage slots (top to bottom, left to right) : [9, 17]，[18, 26]，[27, 35]
+> - Armor slots (boots to helmet) : [36, 39]
+> - Off-hand slot: [40, 40]
+- lootEntry: Loot entry from the [General loot config](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config#English)
+- lootSpawnerLootId: The unique id of the loot spawner [Loot config](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction#Loot)，for additional loot generation
+```json
+{
+	"zoneFuncType": "inventory",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"skipNonEmptySlot": false,
+	"dropBeforeReplace": false,
+	"firstSlotIndex": 36,
+	"lastSlotIndex": 39,
+	"lootEntry": {
+		"lootType": "multi",
+		"entries": [
+			{
+				"lootType": "empty",
+				"type": "item"
+			},
+			{
+				"lootType": "empty",
+				"type": "item"
+			},
+			{
+				"lootType": "item",
+				"item": "minecraft:elytra",
+				"count": 1,
+				"nbt": "{Damage:332}"
+			},
+			{
+				"lootType": "item",
+				"item": "minecraft:iron_hemlet",
+				"count": 1,
+				"nbt": ""
+			}
+		]
+	},
+	"lootSpawnerLootId": -1
 }
 ```
 
