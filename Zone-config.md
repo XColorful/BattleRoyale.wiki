@@ -59,6 +59,8 @@
 
 #### [消息区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#消息区)
 
+#### [背包区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#背包区)
+
 #### [无功能区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#无功能区)
 
 ### 特殊功能词条
@@ -257,6 +259,8 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 #### [Effect zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Effect-zone)
 
 #### [Message zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Message-zone)
+
+#### [Inventory zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Inventory-zone)
 
 #### [No function zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#No-function-zone)
 
