@@ -8,7 +8,6 @@ lootId：
 ## 单个配置
 
 - lootId：刷新配置唯一id
-- default：是否选用该文件
 - name：为该配置命名，可重复
 - color：暂时没有功能
 - entry：刷新词条
@@ -301,15 +300,18 @@ lootId：
 
 - entity：实体ID
 - count：刷新数量，每次刷新位置独立
+- nbt：实体NBT数据
 - range：允许偏离初始刷新点的范围
-
-模组会尝试寻找随机点位4次，往x、z方向随机偏移[-range, range]，当4次尝试均失败时生成在初始刷新点处
+- attempts：寻找随机点位的次数
+> 在0.4.3以前，模组会尝试寻找随机点位4次，往x、z方向随机偏移[-range, range]，当4次尝试均失败时生成在初始刷新点处
 ```json
 {
 	"lootType": "entity",
 	"entity": "minecraft:zombie",
 	"count": 5,
-	"range": 20
+	"nbt": "",
+	"range": 20,
+	"attempts": 4
 }
 ```
 
@@ -325,6 +327,8 @@ lootId：
 
 ### 功能刷新词条（最内层）
 
+该类别刷新词条会立即执行其功能
+
 #### 消息刷新
 
 发送消息至聊天栏
@@ -339,6 +343,26 @@ lootId：
 	"sendPosition": true,
 	"message": "稀有物资刷新！",
 	"messageColor": "#FF0000"
+}
+```
+
+#### 傀儡刷新
+
+立即执行的[实体刷新](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config#实体刷新)，可用于任意方块实体
+> 该刷新词条设计为用在箱子（或任意方块实体）周围刷新实体，使绝大多数原版建筑（不含实体刷新方块）也能刷新实体
+- entity：实体ID
+- count：刷新数量，每次刷新位置独立
+- nbt：实体NBT数据
+- range：允许偏离初始刷新点的范围
+- attempts：寻找随机点位的次数
+```json
+{
+	"lootType": "golem",
+	"entity": "minecraft:copper_golem",
+	"count": 5,
+	"nbt": "",
+	"range": 20,
+	"attempts": 4
 }
 ```
 
@@ -685,15 +709,18 @@ Leave an empty slot in the loot container, and have no actual effect on entity l
 
 - entity: entity ID
 - count: loot count, each loot position is independent
+- nbt: entity NBT data
 - range: the range allowed to deviate from the initial loot point
-
-The mod will try to find a random point 4 times, randomly offset in the x and z directions [-range, range], generated at the initial refresh point when 4 attempts fail.
+- attempts: number of attempts to find a random position
+> Before 0.4.3, the mod would try to find a random position 4 times, with a random offset of [-range, range] in the x and z directions. If all 4 attempts failed, the entity was spawned at the initial loot point.
 ```json
 {
 	"lootType": "entity",
 	"entity": "minecraft:zombie",
 	"count": 5,
-	"range": 20
+	"nbt": "",
+	"range": 20,
+	"attempts": 4
 }
 ```
 
@@ -721,8 +748,28 @@ Sends message to chat
 	"lootType": "message",
 	"onlyGamePlayer": false,
 	"sendPosition": true,
-	"message": "Rare loot generated!"
+	"message": "Rare loot generated!",
 	"messageColor": "#FF0000"
+}
+```
+
+#### Golem loot
+
+An immediately executed [Entity loot](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config#Entity-loot), applicable to any block entity.
+> This loot entry is designed to spawn entities around chests (or any block entity), allowing most vanilla structures (that don't contain entity spawner block) to also spawn entities.
+- entity: entity ID
+- count: loot count, each loot position is independent
+- nbt: entity NBT data
+- range: the range allowed to deviate from the initial loot point
+- attempts: number of attempts to find a random position
+```json
+{
+	"lootType": "golem",
+	"entity": "minecraft:copper_golem",
+	"count": 5,
+	"nbt": "",
+	"range": 20,
+	"attempts": 4
 }
 ```
 
