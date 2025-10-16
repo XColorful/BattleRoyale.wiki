@@ -248,17 +248,16 @@ lootId：
 }
 ```
 
-#### 范围刷新
-暂未实现
+#### 形状刷新
 
 刷新方块在区域范围内/外则刷新
-- dynamic：是否将区域形状推迟到刷新时计算
-- zoneShape：同[区域形状词条](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#区域形状词条)
+- invert：是否反转判定区域
+- shapeEntry：同[区域形状词条](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#区域形状词条)
 ```json
 {
-	"lootType": "range",
-	"dynamic": false,
-	"zoneShape": {    
+	"lootType": "shape",
+	"invert": false,
+	"shapeEntry": {
 		"zoneShapeType": 区域形状类型
 		区域形状属性
 	},
@@ -683,17 +682,16 @@ Generate loot if the block's NBT data matches a given regular expression.
 }
 ```
 
-#### Range loot
-Not implemented yet.
+#### Shape loot
 
 Generate loot if the block is inside/outside a specified area.
-- dynamic: Whether to calculate the zone shape at loot generation time.
-- zoneShape: Same as [Zone shape entry](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#Zone-shape-entry)
+- invert: Whether to reverse the judgment area
+- shapeEntry: Same as [Zone shape entry](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#Zone-shape-entry)
 ```json
 {
-	"lootType": "range",
-	"dynamic": false,
-	"zoneShape": {  
+	"lootType": "shape",
+	"invert": false,
+	"shapeEntry": {
 		"zoneShapeType": ZONE SHAPE TYPE
 		ZONE SHAPE PROPERTY
 	},
