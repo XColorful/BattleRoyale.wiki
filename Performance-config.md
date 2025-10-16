@@ -38,6 +38,7 @@
 
 ### 公共设置
 
+- lootAnyBlockEntity：是否对非容器方块实体也执行物资刷新
 - lootVanillaChest：是否刷新原版箱子
 - removeLootTable：是否移除原版战利品刷新
 - clearPreviousContent：是否在刷新前清空物品
@@ -47,6 +48,7 @@
 > 注册名称由 _命名空间_ 和 _路径_ 组成
 ```json
 "common": {
+	"lootAnyBlockEntity": false,
 	"lootVanillaChest": true,
 	"removeLootTable": false,
 	"clearPreviousContent": true,
@@ -139,6 +141,7 @@
 
 ### General Settings
 
+- lootAnyBlockEntity: Whether to perform loot generation on non-container block entities.
 - lootVanillaChest: Whether to loot vanilla chests.
 - removeLootTable: Whether to remove vanilla loot table.
 - clearPreviousContent: whether to clear items before loot.
@@ -148,6 +151,7 @@
 > A registry name consists of a _namespace_ and a _path_.
 ```json
 "common": {
+	"lootAnyBlockEntity": false,
 	"lootVanillaChest": true,
 	"removeLootTable": false,
 	"clearPreviousContent": true,
