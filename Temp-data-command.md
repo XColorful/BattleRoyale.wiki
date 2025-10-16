@@ -3,7 +3,7 @@ _/battleroyale temp [pubgmc/clear] [boolean]_
 
 需要权限等级2
 
-## 配置类
+## 功能类
 _/battleroyale temp pubgmc [boolean]_
 
 ### 启用PUBGMC兼容
@@ -24,7 +24,7 @@ _/battleroyale temp [pubgmc/clear] [boolean]_
 
 Require permission level 2
 
-## Configuration category
+## Function category
 _/battleroyale temp pubgmc [boolean]_
 
 ### Enable PUBGMC compatibility
