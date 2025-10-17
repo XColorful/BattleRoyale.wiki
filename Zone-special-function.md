@@ -53,12 +53,33 @@
 	"protocol": "cbr:airdrop",
 	"tag": {
 	},
+	"lootId": 0,
 	"nbt": "{}"
 }
 ```
 
 #### 实体刷新区
-暂未实现
+
+- zoneFuncType："entity"
+- lootId：使用的实体刷新配置
+- nbt：为单个实体提供的NBT数据
+> 事件结束后会统一写入GameId并生成实体，提前生成实体需手动获取并写入GameId以避免在刷新物资时被清除
+> - 获取GameId：AirdropEvent.getGameManager().getGameId()
+> - 写入GameId：EntityEvent.getGameManager().getGameIdWriteApi()#addGameId
+```json
+{
+	"zoneFuncType": "entity",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"protocol": "cbr:entity",
+	"tag": {
+	},
+	"lootId": 0,
+	"nbt": "{}"
+}
+```
 
 #### 强制刷新区
 暂未实现
@@ -132,12 +153,33 @@ This zone's function is only for sending CustomZoneEvent, allowing other mod dev
 	"protocol": "cbr:airdrop",
 	"tag": {
 	},
+	"lootId": 0,
 	"nbt": "{}"
 }
 ```
 
 #### Entity loot zone
-Not yet implemented
+
+- zoneFuncType: "entity"
+- lootId: The loot configuration used for entity spawner
+- nbt: NBT data provided for a single entity
+> The GameId will be uniformly written and the entity generated after the event ends. To generate the entity in advance, you need to manually get and write the GameId to avoid it being cleared during loot refresh:
+> - Get the GameId: AirdropEvent.getGameManager().getGameId()
+> - Write the GameId: AirdropEvent.getGameManager().getGameIdWriteApi()#addGameId
+```json
+{
+	"zoneFuncType": "entity",
+	"moveDelay": 0,
+	"moveTime": 20,
+	"tickFrequency": 20,
+	"tickOffset": -1,
+	"protocol": "cbr:entity",
+	"tag": {
+	},
+	"lootId": 0,
+	"nbt": "{}"
+}
+```
 
 #### Forced loot zone
 Not yet implemented
