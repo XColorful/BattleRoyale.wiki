@@ -110,6 +110,7 @@
 > 自己倒地而队友离线则视为队伍被淘汰
 - healAllAtStart：游戏开始时治疗所有玩家
 - friendlyFire：是否开启友伤
+- canHurtNonGamePlayer：未被淘汰的游戏玩家是否能对被非未被淘汰游戏玩家造成伤害
 - downFire：倒地后是否允许造成伤害
 - downDamage：倒地后承受的流血伤害，总数量为允许的倒地次数
 - downDamageFrequency：倒地流血伤害的频率
@@ -123,6 +124,7 @@
 - onlyGamePlayerSpectate：是否仅游戏玩家可以观战
 - spectateAfterTeamEliminated：游戏玩家是否等队伍淘汰才能观战
 - spectatorSeeAllTeams：观战玩家是否可以看见全部队伍
+- allowInterfererDamage：非未被淘汰的游戏玩家是否能对游戏玩家造成伤害
 - teleportInterfererToLobby：是否在游戏玩家与非游戏玩家互相造成伤害后将非游戏玩家传送回大厅
 - forceEliminationTeleportToLobby：是否在游戏玩家被强制淘汰后传送回大厅
 - allowRemainingBot：玩家被淘汰后是否允许人机继续游戏
@@ -152,6 +154,7 @@
 	"removeInvalidTeam": false,
 	"healAllAtStart": true,
 	"friendlyFire": false,
+	"canHurtNonGamePlayer": false,
 	"downFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
@@ -162,6 +165,7 @@
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
 	"spectatorSeeAllTeams": true,
+	"allowInterfererDamage": false,
 	"teleportInterfererToLobby": true,
 	"forceEliminationTeleportToLobby": true,
 	"allowRemainingBot": true,
@@ -288,6 +292,7 @@
 > If a player is downed and their teammate is offline, the team is considered eliminated
 - healAllAtStart: Heals all players at the start of the game
 - friendlyFire: Whether to enable friendly damage
+- canHurtNonGamePlayer: Whether non-eliminated game players can deal damage to non-eliminated non-game players (interferers)
 - downFire: Whether to enable downed game player damage
 - downDamage: The amount of bleeding damage incurred after being knocked down. The total amount of damage is equal to the allowed number of knockdowns
 - downDamageFrequency: The frequency of bleeding damage
@@ -301,6 +306,7 @@
 - onlyGamePlayerSpectate: Whether only game player can spectate the game
 - spectateAfterTeamEliminated: Whether game players can only spectate the game after team is eliminated
 - spectatorSeeAllTeams: Whether spectator can see all game teams
+- allowInterfererDamage: Whether non-eliminated non-game players (interferers) can deal damage to non-eliminated game players
 - teleportInterfererToLobby: Whether to teleport the non-game player back to the lobby after dealing damage with a game player
 - forceEliminationTeleportToLobby: Whether to teleport game player back to the lobby after force elimination
 - allowRemainingBot: Whether to allow bots to continue playing after their human teammates have been eliminated
@@ -330,6 +336,7 @@
 	"removeInvalidTeam": false,
 	"healAllAtStart": true,
 	"friendlyFire": false,
+	"canHurtNonGamePlayer": false,
 	"downFire": false,
 	"downDamage": [0.3333, 0.4444, 0.6667, 1.3333, 2, 4, 8, 16, 32],
 	"downDamageFrequency": 20,
@@ -340,6 +347,7 @@
 	"onlyGamePlayerSpectate": false,
 	"spectateAfterTeamEliminated": true,
 	"spectatorSeeAllTeams": true,
+	"allowInterfererDamage": false,
 	"teleportInterfererToLobby": true,
 	"forceEliminationTeleportToLobby": true,
 	"allowRemainingBot": true,
@@ -352,5 +360,4 @@
 	"messageCleanFreq": 140,
 	"messageExpireTime": 100,
 	"messageSyncFrequency": 100
-}
 ```
