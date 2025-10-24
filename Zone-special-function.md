@@ -18,19 +18,16 @@
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"protocol": "cbr:0.3.8",
-	"tag": {
+	"jsonTag": {
 		"description": "Create event for other mod to subscribe",
-		"boolTrue": "1b",
-		"boolFalse": "0b",
-		"float": "0.333f",
-		"double": "0.8888888d",
-		"long": "4294967294L",
-		"int": "666666",
-		"short": "25565s",
-		"randomUUID": "a76d9652-a38a-42bf-a7df-0b307fdeb0ec",
-		"tagInTag": {
-			"additional data": "some structured data"
-		}
+		"boolTrue": true,
+		"boolFalse": false,
+		"float": 0.333,
+		"double": 0.88888888,
+		"long": 4294967294,
+		"int": 666666,
+		"short": 25565,
+		"randomUUID": "c46a3681-5057-4173-acb5-7156b12e7b00"
 	}
 }
 ```
@@ -51,7 +48,7 @@
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"protocol": "cbr:airdrop",
-	"tag": {
+	"jsonTag": {
 	},
 	"lootId": 0,
 	"nbt": "{}"
@@ -63,7 +60,7 @@
 - zoneFuncType："entity"
 - lootId：使用的实体刷新配置
 - nbt：为单个实体提供的NBT数据
-> 事件结束后会统一写入GameId并生成实体，提前生成实体需手动获取并写入GameId以避免在刷新物资时被清除
+> 事件结束后会统一写入GameId并生成实体，提前生z成实体需手动获取并写入GameId以避免在刷新物资时被清除
 > - 获取GameId：AirdropEvent.getGameManager().getGameId()
 > - 写入GameId：EntityEvent.getGameManager().getGameIdWriteApi()#addGameId
 ```json
@@ -74,7 +71,7 @@
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"protocol": "cbr:entity",
-	"tag": {
+	"jsonTag": {
 	},
 	"lootId": 0,
 	"nbt": "{}"
@@ -118,19 +115,16 @@ This zone's function is only for sending CustomZoneEvent, allowing other mod dev
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"protocol": "cbr:0.3.8",
-	"tag": {
+	"jsonTag": {
 		"description": "Create event for other mod to subscribe",
-		"boolTrue": "1b",
-		"boolFalse": "0b",
-		"float": "0.333f",
-		"double": "0.8888888d",
-		"long": "4294967294L",
-		"int": "666666",
-		"short": "25565s",
-		"randomUUID": "a76d9652-a38a-42bf-a7df-0b307fdeb0ec",
-		"tagInTag": {
-			"additional data": "some structured data"
-		}
+		"boolTrue": true,
+		"boolFalse": false,
+		"float": 0.333,
+		"double": 0.88888888,
+		"long": 4294967294,
+		"int": 666666,
+		"short": 25565,
+		"randomUUID": "c46a3681-5057-4173-acb5-7156b12e7b00"
 	}
 }
 ```
@@ -151,7 +145,7 @@ This zone's function is only for sending CustomZoneEvent, allowing other mod dev
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"protocol": "cbr:airdrop",
-	"tag": {
+	"jsonTag": {
 	},
 	"lootId": 0,
 	"nbt": "{}"
@@ -174,7 +168,7 @@ This zone's function is only for sending CustomZoneEvent, allowing other mod dev
 	"tickFrequency": 20,
 	"tickOffset": -1,
 	"protocol": "cbr:entity",
-	"tag": {
+	"jsonTag": {
 	},
 	"lootId": 0,
 	"nbt": "{}"
