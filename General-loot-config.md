@@ -250,9 +250,11 @@ lootId：
 
 #### 形状刷新
 
-刷新方块在区域范围内/外则刷新
+刷新方块在区域范围内则刷新
 - invert：是否反转判定区域
 - shapeEntry：同[区域形状词条](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#区域形状词条)
+> - 使用游戏管理器的维度，区域进度为 _当前游戏时长_ / _最大游戏时长_，若无法创建区域则判定为在区域外
+> - 若不在大逃杀游戏中，则选取全体游戏玩家，反之选取未被淘汰的游戏玩家
 ```json
 {
 	"lootType": "shape",
@@ -375,20 +377,20 @@ lootId：
 {
 	"lootType": "event",
 	"protocol": "cbr:0.4.3",
-	"tag": {
-		"boolFalse": "0b",
-		"boolTrue": "1b",
+	"jsonTag": {
 		"description": "Create event for other mod to subscribe",
-		"double": "0.88888888d",
-		"float": "0.333f",
+		"boolTrue": true,
+		"boolFalse": false,
+		"float": 0.333,
+		"double": 0.88888888,
+		"long": 4294967294,
 		"int": 666666,
-		"long": "4294967294L",
-		"randomUUID": "88b0293b-b9e1-442e-b30f-57fc4ab02c65",
-		"short": "25565s",
-			"tagInTag": {
-				"additional data": "some structured data"
-			}
+		"short": 25565,
+		"randomUUID": "399f2f82-ea9a-46d4-8737-41d5fb405559",
+		"tagInTag": {
+			"additional data": "some structured data"
 		}
+	}
 }
 ```
 
@@ -808,20 +810,20 @@ Immediately send CustomGenerateEvent, for other mod developers to listen for the
 {
 	"lootType": "event",
 	"protocol": "cbr:0.4.3",
-	"tag": {
-		"boolFalse": "0b",
-		"boolTrue": "1b",
+	"jsonTag": {
 		"description": "Create event for other mod to subscribe",
-		"double": "0.88888888d",
-		"float": "0.333f",
+		"boolTrue": true,
+		"boolFalse": false,
+		"float": 0.333,
+		"double": 0.88888888,
+		"long": 4294967294,
 		"int": 666666,
-		"long": "4294967294L",
-		"randomUUID": "88b0293b-b9e1-442e-b30f-57fc4ab02c65",
-		"short": "25565s",
-			"tagInTag": {
-				"additional data": "some structured data"
-			}
+		"short": 25565,
+		"randomUUID": "399f2f82-ea9a-46d4-8737-41d5fb405559",
+		"tagInTag": {
+			"additional data": "some structured data"
 		}
+	}
 }
 ```
 
