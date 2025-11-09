@@ -6,7 +6,7 @@
 - zoneFuncType："safe"
 - damage：单次造成的区域伤害量
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "safe",
 	"damage": 1.0,
 	"moveDelay": 600,
@@ -22,7 +22,7 @@
 - zoneFuncType："unsafe"
 - damage：单次造成的区域伤害量
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "unsafe",
 	"damage": 1.0,
 	"moveDelay": 600,
@@ -39,7 +39,7 @@
 - trackPlayer：烟花生成是否持续追踪玩家，设置为false则在玩家触发烟花区域的位置继续生成
 - outside：若设置为true，则将对区域内的玩家生成烟花
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "firework",
 	"moveDelay": 600,
 	"moveTime": 1200,
@@ -60,7 +60,7 @@
 大厅无敌效果优先于无敌区
 - zoneFuncType："muteki"
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "muteki",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -75,7 +75,7 @@
 等价于[能量指令](https://github.com/XColorful/BattleRoyale/wiki/Boost-command)
 - zoneFuncType："boost"
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "boost",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -95,7 +95,7 @@
 - cooldown：通道冷却
 > 第一个粒子生成失败将导致后续粒子不生成，即使可能是缺失配置文件导致的
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "particle",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -134,7 +134,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - duration：效果持续时长
 - level：效果等级
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "effect",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -168,7 +168,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - sendActionBar：是否发送状态条
 - actionBar：状态条Json字符串
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "message",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -200,7 +200,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - lootEntry：[通用刷新配置](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config)的刷新词条
 - lootSpawnerLootId：物资刷新器[物资刷新配置](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction#物资刷新配置)唯一id，额外刷新物品
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "inventory",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -243,7 +243,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 
 - zoneFuncType："noFunc"
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "noFunc",
 	"moveDelay": 0,
 	"moveTime": 0
@@ -265,7 +265,7 @@ Periodic zone damage outside the shape range, default is once per second
 - zoneFuncType："safe"
 - damage: the amount of zone damage caused in a single time
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "safe",
 	"damage": 1.0,
 	"moveDelay": 600,
@@ -281,7 +281,7 @@ The only difference from the safe zone is the periodic zone damage within the sh
 - zoneFuncType："unsafe"
 - damage: the amount of zone damage caused in a single time
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "unsafe",
 	"damage": 1.0,
 	"moveDelay": 600,
@@ -298,7 +298,7 @@ Equivalent to [firework command](https://github.com/XColorful/BattleRoyale/wiki/
 - trackPlayer: Whether the fireworks will continue to track the player. If set to false, the fireworks will continue to be generated at the location where the player triggers the fireworks zone
 - outside: If set to true, fireworks will be generated for players in the zone
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "firework",
 	"moveDelay": 600,
 	"moveTime": 1200,
@@ -319,7 +319,7 @@ Equivalent to [Muteki time](https://github.com/XColorful/BattleRoyale/wiki/Mutek
 The lobby muteki effect takes precedence over the muteki zone
 - zoneFuncType: "muteki"
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "muteki",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -334,7 +334,7 @@ The lobby muteki effect takes precedence over the muteki zone
 Equivalent to [Boost effect](https://github.com/XColorful/BattleRoyale/wiki/Boost-command#English)
 - zoneFuncType: "boost"
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "boost",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -354,7 +354,7 @@ Equivalent to [Particle command](https://github.com/XColorful/BattleRoyale/wiki/
 - cooldown: The cooldown duration for the _channel_
 > If the first particle fails to generate, subsequent particles will not be generated, even if the failure is due to a missing configuration file
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "particle",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -393,7 +393,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - duration: the duration of the effect
 - level: the level of the effect
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "effect",
 	"moveDelay": 200,
 	"moveTime": 400,
@@ -427,7 +427,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - sendActionBar: Whether to send the action bar
 - actionBar: action bar Json string
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "message",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -459,7 +459,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 - lootEntry: Loot entry from the [General loot config](https://github.com/XColorful/BattleRoyale/wiki/General-loot-config#English)
 - lootSpawnerLootId: The unique id of the loot spawner [Loot config](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction#Loot)，for additional loot generation
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "inventory",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -502,7 +502,7 @@ EffectManager.get().addParticle(serverLevel, gamePlayer.getPlayerUUID(), channel
 
 - zoneFuncType: "noFunc"
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "noFunc",
 	"moveDelay": 0,
 	"moveTime": 0
