@@ -11,7 +11,7 @@
 - zoneFuncType："event"
 > 默认情况下，CustomZoneEvent.getTag()和CustomZoneEvent.getNbt()均返回tag
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "event",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -41,7 +41,7 @@
 > - 获取GameId：AirdropEvent.getGameManager().getGameId()
 > - 写入GameId：AirdropEvent.getGameManager().getGameIdWriteApi()#addGameId
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "airdrop",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -64,7 +64,7 @@
 > - 获取GameId：AirdropEvent.getGameManager().getGameId()
 > - 写入GameId：EntityEvent.getGameManager().getGameIdWriteApi()#addGameId
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "entity",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -108,7 +108,7 @@ This zone's function is only for sending CustomZoneEvent, allowing other mod dev
 - zoneFuncType: "event"
 > By default, both CustomZoneEvent.getTag() and CustomZoneEvent.getNbt() return tag
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "event",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -138,7 +138,7 @@ This zone's function is only for sending CustomZoneEvent, allowing other mod dev
 > - Get the GameId: AirdropEvent.getGameManager().getGameId()
 > - Write the GameId: AirdropEvent.getGameManager().getGameIdWriteApi()#addGameId
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "airdrop",
 	"moveDelay": 0,
 	"moveTime": 20,
@@ -161,7 +161,7 @@ This zone's function is only for sending CustomZoneEvent, allowing other mod dev
 > - Get the GameId: AirdropEvent.getGameManager().getGameId()
 > - Write the GameId: AirdropEvent.getGameManager().getGameIdWriteApi()#addGameId
 ```json
-{
+"zoneFunc": {
 	"zoneFuncType": "entity",
 	"moveDelay": 0,
 	"moveTime": 20,
