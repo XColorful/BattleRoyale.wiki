@@ -12,6 +12,7 @@
 - zoneTime：区域持续时间
 - zoneFunc：区域功能词条
 - zoneShape：区域形状词条
+- zoneSpecial：区域特殊词条
 > preZoneDelayId生效规则：
 > 所有区域按id从小到大排序依次执行叠加，查找到zondId存在则叠加并更新自身延迟
 > 例如区域0延迟90秒，区域1延迟60秒，区域1叠加区域0后变为150秒，此时区域2若叠加区域1则可获得150秒延迟
@@ -30,6 +31,10 @@
 	"zoneShape": {
 		"zoneShapeType": 区域形状类型
 		区域形状属性
+	},
+	"zoneSpecial": {
+		"zoneSpecialType": 区域特殊类型
+		区域特殊属性
 	}
 }
 ```
@@ -42,6 +47,15 @@
 - moveTime：区域移动时长，0表示立即移动至结束位置
 - tickFrequency：区域功能触发频率
 - tickOffset：区域功能触发延迟，设置为-1则随机取[0, tickFrequency)
+```json
+"zoneFunc": {
+	"zoneFuncType": 区域功能类型
+	"moveDelay": 0,
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1
+}
+```
 
 #### [安全区](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#安全区)
 
@@ -89,7 +103,7 @@
 - rotation：在水平平面旋转区域
 - allowBadShape：是否允许负维度，因形状而异
 ```json
-{
+"zoneShape": {
 	"zoneShapeType": 形状类型
 	"start": {
 		"center": {
@@ -199,6 +213,20 @@
 
 #### [椭球](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#椭球)
 
+## 区域特殊词条
+
+```json
+"zoneSpecial": {
+	"zoneSpecialType": 区域特殊类型
+	区域特殊属性
+}
+```
+
+### 特殊客户端功能
+
+#### [附加渲染](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-client#附加渲染)
+
+
 # English
 
 At the start of the game, the zone configs are sorted in the order of "zoneDelay first, then zoneId"
@@ -213,6 +241,7 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 - zoneTime: zone duration
 - zoneFunc: zone function entry
 - zoneShape: zone shape entry
+- zoneSpecial: zone special entry
 > preZoneDelayId effective rules:
 > All zones are sorted from small to large by id and superimposed in sequence. If zondId exists, it is superimposed and its own delay is updated.
 > For example, zone 0 has a delay of 90 seconds, zone 1 has a delay of 60 seconds, and zone 1 becomes 150 seconds by adding zone 0. At this time, if zone 2 add zone 1, it can get a 150-second delay
@@ -231,6 +260,10 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 	"zoneShape": {
 		"zoneShapeType": ZONE SHAPE TYPE
 		ZONE SHAPE PROPERTY
+	},
+	"zoneSpecial": {
+		"zoneSpecialType": ZONE SPECIAL TYPE
+		ZONE SPECIAL PROPERTY
 	}
 }
 ```
@@ -243,6 +276,15 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 - moveTime: duration of area movement, 0 means immediate movement to the end position
 - tickFrequency: zone function trigger frequency
 - tickOffset: zone function trigger delay, set to -1 to randomly select [0, tickFrequency)
+```json
+"zoneFunc": {
+	"zoneFuncType": ZONE FUNCTION TYPE
+	"moveDelay": 0,
+	"moveTime": 1200,
+	"tickFrequency": 20,
+	"tickOffset": -1
+}
+```
 
 #### [Safe zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Safe-zone)
 
@@ -290,7 +332,7 @@ At the start of the game, the zone configs are sorted in the order of "zoneDelay
 - rotation: rotate zone in horizontal plane
 - allowBadShape: whether allow negative dimension, varies according to the shape
 ```json
-{
+"zoneShape": {
 	"zoneShapeType": ZONE SHAPE TYPE
 	"start": {
 		"center": {
@@ -397,3 +439,16 @@ The value is _true_ or _false_, default it false
 #### [Cuboid](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#Cuboid)
 
 #### [Ellipsoid](https://github.com/XColorful/BattleRoyale/wiki/Zone-3D-shape#Ellipsoid)
+
+## Zone special entry
+
+```json
+"zoneSpecial": {
+	"zoneSpecialType": ZONE SPECIAL TYPE
+	ZONE SPECIAL PROPERTY
+}
+```
+
+### Special client function
+
+#### [Additiona render](https://github.com/XColorful/BattleRoyale/wiki/Zone-special-client#Additional-render)
