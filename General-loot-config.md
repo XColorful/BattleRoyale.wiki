@@ -371,7 +371,7 @@ lootId：
 
 立即发送CustomGenerateEvent，供其他模组开发者监听事件
 - protocol：自定义协议名称，建议优先通过该字符串筛选要处理的事件
-- tag：自定义数据
+- jsonTag：自定义数据
 > UUID类型请**不要**使用 CompoundTag#putUUID()。应使用 **CompoundTag#putString(key, UUID#toString())** 写入，并用 **UUID.fromString(CompoundTag#getString(key))** 读取。
 ```json
 {
@@ -804,7 +804,7 @@ An immediately executed [Entity loot](https://github.com/XColorful/BattleRoyale/
 
 Immediately send CustomGenerateEvent, for other mod developers to listen for them.
 - protocol: A custom protocol name. It's recommended to use this string to filter events to be processed.
-- tag: Custom data
+- jsonTag: Custom data
 > For UUID types, **do not** use CompoundTag#putUUID(). Instead, use **CompoundTag#putString(key, UUID#toString())** to write and **UUID.fromString(CompoundTag#getString(key))** to read.
 ```json
 {
