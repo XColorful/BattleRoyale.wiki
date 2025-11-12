@@ -50,7 +50,7 @@ public class SpecialRenderHandler implements ICustomEventHandler {
 	// 对于只处理1个事件类型，直接使用if即可；对于处理超过1个事件类型，请使用switch case
 	if (customEventType == CustomEventType.SPECIAL_ZONE_RENDER_EVENT) {
 		SpecialZoneRenderEvent renderEvent = (SpecialZoneRenderEvent) event; // 只需判断事件类型枚举，无需类型检查
-		// 自定义事件通常带有额外信息，建议先检查是否指向该事件处理器
+		// 部分带可扩展功能的自定义事件带有额外信息，应先检查是否指向该事件处理器
 		SpecialRenderProtocol renderProtocol = SpecialRenderProtocol.getConfigFromProtocol(renderEvent.getProtocol(), renderEvent.getJsonTag());
 		if (renderProtocol == null) return;
 		
@@ -115,7 +115,7 @@ public class SpecialRenderHandler implements ICustomEventHandler {
 	// Use 'if' for handling only 1 event type; use 'switch case' for handling more than 1 event type
 	if (customEventType == CustomEventType.SPECIAL_ZONE_RENDER_EVENT) {
 		SpecialZoneRenderEvent renderEvent = (SpecialZoneRenderEvent) event; // Only check the event type enum, no need for type checking
-		// Custom events usually carry additional information; it's recommended to first check if it targets this handler
+		// Some custom events with extensible functionality come with additional information; you should first check if it targets this handler
 		SpecialRenderProtocol renderProtocol = SpecialRenderProtocol.getConfigFromProtocol(renderEvent.getProtocol(), renderEvent.getJsonTag());
 		if (renderProtocol == null) return;
 		
