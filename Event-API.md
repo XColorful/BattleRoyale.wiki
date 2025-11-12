@@ -2,8 +2,8 @@
 
 事件机制简述：
 - 编写一些**事件处理函数**，将他们集中添加至注册处
-- 玩家登录时发送（玩家登录）**事件**；玩家被击杀时发送（玩家死亡）**事件**；……
-- 发送事件即从注册处**按特定顺序**逐个执行事件处理函数
+- 玩家登录时派发（玩家登录）**事件**；玩家被击杀时派发（玩家死亡）**事件**；……
+- 派发事件即从注册处**按优先级顺序**逐个执行事件处理函数
 
 ### 事件类型
 
@@ -85,7 +85,7 @@ customEventRegister.register(handler, customEventType, priority, receiveCanceled
 A brief description of the event mechanism:
 - Write **event handler functions** and register them collectively to the registry.
 - An **event** is dispatched (e.g., Player Logged In) when a player logs in; an **event** is dispatched (e.g., Player Death) when a player is killed; etc.
-- Dispatching an event means executing the event handler functions **in a specific order** from the registry one by one.
+- Dispatching an event means executing the event handler functions **in priority order** from the registry one by one.
 
 ### Event types
 
@@ -97,7 +97,7 @@ public enum CustomEventType {
 	// Custom event types
 }
 ```
-- Event types with `"Finish"` in their name cannot be canceled.
+- Event types with `"Finish"` in their name are non-cancellable.
 
 #### Mod event type
 ```java
