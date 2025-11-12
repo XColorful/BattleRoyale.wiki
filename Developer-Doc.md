@@ -3,7 +3,7 @@
 ## 模组机制
 
 - [自定义大逃杀API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API)
-- [大逃杀游戏框架](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-Game-Framework)
+- [游戏框架](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework)
 - [模组配置框架](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework)
 
 ## 添加扩展功能
@@ -26,7 +26,7 @@
 ## Mod mechanism
 
 - [Custom BattleRoyale API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API#English)
-- [BattleRoyale Game Framework](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-Game-Framework#English)
+- [Game Framework](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English)
 - [Mod Config Framework](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework#English)
 
 ## Add extension feature
