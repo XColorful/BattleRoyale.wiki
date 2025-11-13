@@ -58,9 +58,13 @@ public interface IGameSubManager {
 
 ## 游戏管理器
 
-> _外部只需要获取全局静态API`IGameManager`即可，`IGameManager`具体类再往下层层委派功能，而未将`IGameManager`拆分成不同类实现且未添加权限检查_
+- 外部只需要获取全局静态API`IGameManager`即可，`IGameManager`具体类再往下层层委派功能，而未将`IGameManager`拆分成不同类实现且未添加权限检查
+- 外部调用视为拥有所有权限（即使只调用普通接口），不应调用的接口已经添加了`@Internal`或`@Deprecated`并说明
+> _`IGameManager`继承的各接口只是对`游戏管理器`本身应有功能分类而进行拆分，如游戏管理的配置读写，游戏事件处理（本身就是`IGameManager`的职责），及其特殊状态的设置……_
 > 
-> _外部调用视为拥有所有权限（即使只调用普通接口），不希望外部调用的接口已经添加了`@Internal`或`@Deprecated`_
+> _本模组各`游戏子管理器`的默认实现类会在代码较多时使用protected抽离函数体到同包下代理的“门面模式”，使得各`游戏子管理器`对应的接口都像`IGameManager`提供了**1个**该职责下通用且功能全面的API_
+> 
+> _`IGameManager`这个“部门”开放共享，访客只需要知道`IGameManager`而不需要知道其内部资源如何分层管理就能直接获取，让访客任意使用其功能并**自行调试**_
 ```java
 package xiao.battleroyale.api.game;
 
@@ -702,9 +706,13 @@ Player Count Check: If the Team Manager fails `isReady` after the Main Manager e
 
 ## Game Manager
 
-> _Externally, only the static API `IGameManager` needs to be accessed. The concrete `IGameManager` class then delegates functionality layer by layer, without splitting `IGameManager` into different classes or adding permission checks._
+- Externally, only the static API `IGameManager` needs to be accessed. The concrete `IGameManager` class then delegates functionality layer by layer, without splitting `IGameManager` into different classes or adding permission checks._
+- External calls are treated as having full permissions (even when only calling ordinary interfaces). Interfaces that should not be called externally have been annotated with `@Internal` or `@Deprecated`._
+> _The interfaces inherited by `IGameManager` are simply functionalities categorized and broken down by the `Game Manager` itself, such as game management configuration reading and writing, game event handling (which is inherently the responsibility of `IGameManager`), and the setting of special states, etc._
 > 
-> _External calls are treated as having full permissions (even when only calling ordinary interfaces). Interfaces that should not be called externally have been annotated with `@Internal` or `@Deprecated`._
+> _The default implementation classes of each `Game Sub-Manager` in this mod will use the `protected` keyword and extract function bodies to a proxy within the same package—a "facade pattern"—when the code is extensive. This ensures that each `Game Sub-Manager`'s corresponding interface provides a single, comprehensive API for its specific responsibility, just like `IGameManager`._
+> 
+> _The `IGameManager` "department" is open and shared. Visitors only need to know `IGameManager`, without needing to know how its internal resources are hierarchically managed, to directly access it, allow visitors to freely use its functions, and **debug on their own**._
 ```java
 package xiao.battleroyale.api.game;
 
