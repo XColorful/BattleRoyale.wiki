@@ -229,7 +229,7 @@ public interface IGameruleManager extends IGameSubManager {
 #### 游戏大厅管理器启动流程
 
 - initGameConfig：读取配置，使[传送至大厅](https://github.com/XColorful/BattleRoyale/wiki/Game-command#传送至大厅)生效
-- initGame：根据配置决定是否将玩家传送至大厅，`游戏管理器`应在之前调度`队伍管理器`以保证获取到刚创建的游戏玩家
+- initGame：根据配置决定是否将玩家传送至大厅，模组默认的`游戏进程管理器`已经提前调度`队伍管理器`以保证获取到刚创建的游戏玩家
 ```java
 package xiao.battleroyale.api.game.lobby;
 
@@ -872,7 +872,7 @@ public interface IGameruleManager extends IGameSubManager {
 #### Game Lobby Manager Startup Flow
 
 - initGameConfig: Reads configuration to enable [Teleport to lobby](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Teleport-to-lobby).
-- initGame: Decides whether to teleport players to the lobby based on configuration. The `Game Manager` should dispatch the `Team Manager` beforehand to ensure the newly created game players are available.
+- initGame: Decides whether to teleport players to the lobby based on configuration. The mod's default `Game Process Manager` has pre-scheduled the `Team Manager` to ensure that newly created players are acquired.
 ```java
 package xiao.battleroyale.api.game.lobby;
 
