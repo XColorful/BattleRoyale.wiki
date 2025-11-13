@@ -1,33 +1,23 @@
 # 自定义大逃杀wiki
 
-## 游戏类型
+## 开发者工具
 
-[游戏类型说明](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction)
+- [开发者文档](https://github.com/XColorful/BattleRoyale/wiki/Developer-Doc)
 
-### 竞技模式
+### 模组机制
 
-- [大逃杀](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#大逃杀)
-- [区域争夺](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#区域争夺)
-- [空间压缩](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#空间压缩)
-- [团战](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#团战)
+- [自定义大逃杀API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API)
+- [游戏框架](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework)
+- [模组配置框架](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework)
 
-### 非对称竞技
+### 添加扩展功能
 
-- [猎人游戏](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode#猎人游戏)
+- [创建自定义事件处理器](https://github.com/XColorful/BattleRoyale/wiki/Create-CustomEvent-Handler)
+- [替换游戏子管理器](https://github.com/XColorful/BattleRoyale/wiki/Replace-GameSubManager)
 
-### PVE模式
+### 开发者指令
 
-- [存活至上](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#存活至上)
-- [持续抵抗](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#持续抵抗)
-
-### 休闲模式
-
-- [冲刺](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#冲刺)
-- [追与逃](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#追与逃)
-
-### 游戏补充配置
-
-- [特殊功能圈](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#特殊功能圈)
+- [调试指令](https://github.com/XColorful/BattleRoyale/wiki/Debug-command)
 
 ## 配置文件
 
@@ -89,6 +79,35 @@
 - [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command)
 - [PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 
+## 游戏类型
+
+[游戏类型说明](https://github.com/XColorful/BattleRoyale/wiki/Game-type-introduction)
+
+### 竞技模式
+
+- [大逃杀](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#大逃杀)
+- [区域争夺](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#区域争夺)
+- [空间压缩](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#空间压缩)
+- [团战](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#团战)
+
+### 非对称竞技
+
+- [猎人游戏](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode#猎人游戏)
+
+### PVE模式
+
+- [存活至上](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#存活至上)
+- [持续抵抗](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#持续抵抗)
+
+### 休闲模式
+
+- [冲刺](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#冲刺)
+- [追与逃](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#追与逃)
+
+### 游戏补充配置
+
+- [特殊功能圈](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#特殊功能圈)
+
 ## 关于模组
 
 ### 模组物品
@@ -99,53 +118,26 @@
 - [备份数据](https://github.com/XColorful/BattleRoyale/wiki/Backup-data)
 - [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
 
-## 开发者工具
-
-- [开发者文档](https://github.com/XColorful/BattleRoyale/wiki/Developer-Doc)
-
-### 模组机制
-
-- [自定义大逃杀API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API)
-- [游戏框架](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework)
-- [模组配置框架](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework)
-
-### 添加扩展功能
-
-- [创建自定义事件处理器](https://github.com/XColorful/BattleRoyale/wiki/Create-CustomEvent-Handler)
-- [替换游戏子管理器](https://github.com/XColorful/BattleRoyale/wiki/Replace-GameSubManager)
-
-### 开发者指令
-
-- [调试指令](https://github.com/XColorful/BattleRoyale/wiki/Debug-command)
-
 # English
 
-## Game type
+## Developer tools
 
-### Competitive mode
+- [Developer Doc](https://github.com/XColorful/BattleRoyale/wiki/Developer-Doc#English)
 
-- [Battle Royale](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Battle-Royale)
-- [Territorial Conquest](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Territorial-Conquest)
-- [Area Compression](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Area-Compression)
-- [Team Battle](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Team-Battle)
+### Mod mechanism
 
-### Asymmetric mode
+- [Custom BattleRoyale API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API#English)
+- [Game Framework](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English)
+- [Mod Config Framework](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework#English)
 
-- [The Hunt](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode#The-Hunt)
+### Add extension feature
 
-### PVE mode
+- [Create CustomEvent Handler](https://github.com/XColorful/BattleRoyale/wiki/Create-CustomEvent-Handler#English)
+- [Replace GameSubManager](https://github.com/XColorful/BattleRoyale/wiki/Replace-GameSubManager#English)
 
-- [Survival Focus](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#Survival-Focus)
-- [Endless Resistance](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#Endless-Resistance)
+### Developer command
 
-### Casual mode
-
-- [Dash](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#Dash)
-- [Chase & Escape](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#Chase--Escape)
-
-### Game config add-on
-
-- [Special Functional Zones](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#Special-Functional-Zones)
+- [Debug command](https://github.com/XColorful/BattleRoyale/wiki/Debug-command#English)
 
 ## Configuration
 
@@ -207,6 +199,33 @@
 - [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#English)
 - [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
 
+## Game type
+
+### Competitive mode
+
+- [Battle Royale](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Battle-Royale)
+- [Territorial Conquest](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Territorial-Conquest)
+- [Area Compression](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Area-Compression)
+- [Team Battle](https://github.com/XColorful/BattleRoyale/wiki/Competitive-mode#Team-Battle)
+
+### Asymmetric mode
+
+- [The Hunt](https://github.com/XColorful/BattleRoyale/wiki/Asymmetric-mode#The-Hunt)
+
+### PVE mode
+
+- [Survival Focus](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#Survival-Focus)
+- [Endless Resistance](https://github.com/XColorful/BattleRoyale/wiki/PVE-mode#Endless-Resistance)
+
+### Casual mode
+
+- [Dash](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#Dash)
+- [Chase & Escape](https://github.com/XColorful/BattleRoyale/wiki/Casual-mode#Chase--Escape)
+
+### Game config add-on
+
+- [Special Functional Zones](https://github.com/XColorful/BattleRoyale/wiki/Game-config-add-on#Special-Functional-Zones)
+
 ## About
 
 ### Mod item
@@ -216,22 +235,3 @@
 - [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
 - [Backup data](https://github.com/XColorful/BattleRoyale/wiki/Backup-data#English)
 - [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
-
-## Developer tools
-
-- [Developer Doc](https://github.com/XColorful/BattleRoyale/wiki/Developer-Doc#English)
-
-### Mod mechanism
-
-- [Custom BattleRoyale API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API#English)
-- [Game Framework](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English)
-- [Mod Config Framework](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework#English)
-
-### Add extension feature
-
-- [Create CustomEvent Handler](https://github.com/XColorful/BattleRoyale/wiki/Create-CustomEvent-Handler#English)
-- [Replace GameSubManager](https://github.com/XColorful/BattleRoyale/wiki/Replace-GameSubManager#English)
-
-### Developer command
-
-- [Debug command](https://github.com/XColorful/BattleRoyale/wiki/Debug-command#English)
