@@ -58,6 +58,9 @@ public interface IGameSubManager {
 
 ## 游戏管理器
 
+> _外部只需要获取全局静态API`IGameManager`即可，`IGameManager`具体类再往下层层委派功能，而未将`IGameManager`拆分成不同类实现且未添加权限检查_
+> 
+> _外部调用视为拥有所有权限（即使只调用普通接口），不希望外部调用的接口已经添加了`@Internal`或`@Deprecated`_
 ```java
 package xiao.battleroyale.api.game;
 
@@ -699,8 +702,9 @@ Player Count Check: If the Team Manager fails `isReady` after the Main Manager e
 
 ## Game Manager
 
-Java
-
+> _Externally, only the static API `IGameManager` needs to be accessed. The concrete `IGameManager` class then delegates functionality layer by layer, without splitting `IGameManager` into different classes or adding permission checks._
+> 
+> _External calls are treated as having full permissions (even when only calling ordinary interfaces). Interfaces that should not be called externally have been annotated with `@Internal` or `@Deprecated`._
 ```java
 package xiao.battleroyale.api.game;
 
