@@ -2,6 +2,7 @@
 
 ## 模组机制
 
+> 只展示体现接口职责的主要函数，省略相同功能的部分重载
 - [自定义大逃杀API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API)
 - [游戏框架](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework)
 - [模组配置框架](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework)
@@ -25,6 +26,7 @@
 
 ## Mod mechanism
 
+> Only the main functions that embody the interface's responsibilities are shown; overloaded functions with similar functionalities are omitted.
 - [Custom BattleRoyale API](https://github.com/XColorful/BattleRoyale/wiki/CBR-API#English)
 - [Game Framework](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English)
 - [Mod Config Framework](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework#English)
