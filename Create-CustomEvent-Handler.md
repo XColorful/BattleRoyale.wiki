@@ -35,7 +35,18 @@ public class CustomEventHandler {
 	}
 }
 ```
+在 _xiao.battleroyale.api.event_ 下寻找`CustomEventType`对应的`ICustomEvent`具体事件类，如 _SpecialZoneRenderEvent_：
+```java
+package xiao.battleroyale.api.event.client.render;
+
+public class SpecialZoneRenderEvent extends AbstractSpecialRenderEvent {
+	@Override public CustomEventType getEventType() {
+		return CustomEventType.SPECIAL_ZONE_RENDER_EVENT;
+	}
+}
+```
 实现自定义事件处理器：
+> - 本模组的自定义事件机制已经保证`ICustomEvent`的具体事件类型与`CustomEventType`对应，`handleEvent`的`CustomEventType`已经是从`ICustomEvent`提取的
 ```java
 package xiao.battleroyale.event.custom.client;
   
@@ -100,7 +111,18 @@ public class CustomEventHandler {
 	}
 }
 ```
+Find the specific event class `ICustomEvent` corresponding to `CustomEventType` under _xiao.battleroyale.api.event_, such as _SpecialZoneRenderEvent_:
+```java
+package xiao.battleroyale.api.event.client.render;
+
+public class SpecialZoneRenderEvent extends AbstractSpecialRenderEvent {
+	@Override public CustomEventType getEventType() {
+		return CustomEventType.SPECIAL_ZONE_RENDER_EVENT;
+	}
+}
+```
 Custom event handler implementation:
+> - The custom event mechanism in this mod ensures that the specific event type of `ICustomEvent` corresponds to `CustomEventType`, and the `CustomEventType` of `handleEvent` is extracted from `ICustomEvent`.
 ```java
 package xiao.battleroyale.event.custom.client;
   
