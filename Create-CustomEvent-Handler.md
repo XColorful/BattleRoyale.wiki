@@ -40,9 +40,17 @@ public class CustomEventHandler {
 package xiao.battleroyale.api.event.client.render;
 
 public class SpecialZoneRenderEvent extends AbstractSpecialRenderEvent {
+	// 对应事件类型
 	@Override public CustomEventType getEventType() {
 		return CustomEventType.SPECIAL_ZONE_RENDER_EVENT;
 	}
+	// 其余方法为事件提供的上下文
+	public IRenderLevelStageEvent getRenderEvent() {}
+	public Matrix4f getBaseModelView() {}
+	public Vec3 getCameraPos() {}
+	public float getPartialTick() {}
+	public IClientSimpleZoneRenderer getClientZoneRenderer() {}
+	public ClientSingleZoneData getZoneData() {}
 }
 ```
 实现自定义事件处理器：
@@ -116,9 +124,17 @@ Find the specific event class `ICustomEvent` corresponding to `CustomEventType` 
 package xiao.battleroyale.api.event.client.render;
 
 public class SpecialZoneRenderEvent extends AbstractSpecialRenderEvent {
+	// Corresponding event type
 	@Override public CustomEventType getEventType() {
 		return CustomEventType.SPECIAL_ZONE_RENDER_EVENT;
 	}
+	// The other methods provide context for the event.
+	public IRenderLevelStageEvent getRenderEvent() {}
+	public Matrix4f getBaseModelView() {}
+	public Vec3 getCameraPos() {}
+	public float getPartialTick() {}
+	public IClientSimpleZoneRenderer getClientZoneRenderer() {}
+	public ClientSingleZoneData getZoneData() {}
 }
 ```
 Custom event handler implementation:
