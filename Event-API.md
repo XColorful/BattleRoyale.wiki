@@ -8,6 +8,8 @@
 ### 事件类型
 
 #### 自定义事件类型
+
+> 本模组创建的自定义事件
 ```java
 package xiao.battleroyale.api.event;  
   
@@ -16,8 +18,18 @@ public enum CustomEventType {
 }
 ```
 > - 名称带 `"Finish"` 的事件类型不可取消
+```java
+package xiao.battleroyale.api.event;
+
+public interface ICustomEvent extends IEvent {
+	CustomEventType getEventType();
+}
+```
+> - 通过查看`ICustomEvent`具体事件类的`getEventType`判断是否对应该事件
 
 #### 模组事件类型
+
+> Forge/NeoForge提供的事件
 ```java
 package xiao.battleroyale.api.event;
 
@@ -35,6 +47,7 @@ public enum EventType {
 ### 事件属性
 
 #### 事件优先级
+
 ```java
 package xiao.battleroyale.api.event;  
   
@@ -49,6 +62,7 @@ public enum EventPriority {
 > - 自定义事件优先级与模组事件一致
 
 #### 接收被取消的事件
+
 ```java
 boolean receiveCanceled;
 ```
@@ -60,6 +74,7 @@ boolean receiveCanceled;
 > - 建议保留注册的事件处理器的实例，以取消注册
 
 #### 注册自定义事件处理器
+
 ```java
 ICustomEventRegister customEventRegister = xiao.battleroyale.BattleRoyale.getEventRegister(); // 自定义事件注册API
 ICustomEventHandler handler; // 自定义事件处理器
@@ -71,6 +86,7 @@ customEventRegister.register(handler, customEventType, priority, receiveCanceled
 > - `BattleRoyale.getEventRegister()`自模组加载时即可用
 
  #### 注册模组事件处理器
+ 
  ```java
  EventRegister eventRegister = xiao.battleroyale.event.EventRegister.get(); // 模组事件注册API
  EventHandler handler; // 模组事件处理器
@@ -90,6 +106,8 @@ A brief description of the event mechanism:
 ### Event types
 
 #### Custom event type
+
+> Custom events created in this mod.
 ```java
 package xiao.battleroyale.api.event;  
   
@@ -98,8 +116,18 @@ public enum CustomEventType {
 }
 ```
 - Event types with `"Finish"` in their name are non-cancellable.
+```java
+package xiao.battleroyale.api.event;
+
+public interface ICustomEvent extends IEvent {
+	CustomEventType getEventType();
+}
+```
+> - Determine if it corresponds to the event by checking the `getEventType` of the specific event class of `ICustomEvent`.
 
 #### Mod event type
+
+> Events provided by Forge/NeoForge.
 ```java
 package xiao.battleroyale.api.event;
 
@@ -117,6 +145,7 @@ public enum EventType {
 ### Event property
 
 #### Event priority
+
 ```java
 package xiao.battleroyale.api.event;  
   
@@ -131,6 +160,7 @@ public enum EventPriority {
 > - Custom event priorities are consistent with mod events.
 
 #### Receive canceled event
+
 ```java
 boolean receiveCanceled;
 ```
@@ -142,6 +172,7 @@ boolean receiveCanceled;
 > - It is recommended to retain the instance of the registered event handler for unregistration purposes.
 
 #### Register custom event handler
+
 ```java
 ICustomEventRegister customEventRegister = xiao.battleroyale.BattleRoyale.getEventRegister(); // Custom event registration API
 ICustomEventHandler handler; // Custom event handler
@@ -153,6 +184,7 @@ customEventRegister.register(handler, customEventType, priority, receiveCanceled
 > - `BattleRoyale.getEventRegister()` is available from the moment the mod is loaded.
 
 #### Register mod event handler
+
  ```java
  EventRegister eventRegister = xiao.battleroyale.event.EventRegister.get(); // Mod event registration API
  EventHandler handler; // Mod event handler
