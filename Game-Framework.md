@@ -740,7 +740,7 @@ public interface IGameMainManager extends IGameSubManager, IGameFunc, IGameInfoG
 }
 ```
 
-#### Game Main Manager Functions
+#### Game Main Manager Function
 
 - spectateGame: Handled by the `Game Process Manager`. Returns whether the player can spectate the game and places the player into spectator mode.
 - finishGame: Distinct from `stopGame`. Only the `Game Process Manager` is allowed to call this method, which immediately ends the game and settles the victor(s) if conditions are met.
@@ -827,7 +827,7 @@ public interface IGameConfigSetter {
 }
 ```
 
-### Set Game Manager Properties
+### Set Game Manager Property
 
 - The Game Step is used to **skip** `game time`, particularly for **quickly testing zone configurations**, and should **not** be used to speed up the game.
 - The Game Manager caches a `Global Offset`, allowing the `Zone Manager` and `Spawn Manager` to easily switch maps and adjust spawn locations.
@@ -867,9 +867,9 @@ public interface IGameEventReceiver {
 - initGame: Applies some game rules.
 - startGame: Applies the remaining game rules, such as setting player game modes.
 
-### Game Rule Properties
+### Game Rule Property
 
-#### Default Game Rules
+#### Default Game Rule
 
 > Can be ignored if replacing the `Gamerule Manager` and not requiring a uniform game mode for all players.
 ```java
@@ -892,7 +892,7 @@ public interface IGameLobbyManager extends IGameSubManager, IGameLobbyReadApi, I
 }
 ```
 
-#### Lobby Functions
+#### Lobby Function
 
 - healPlayer: Restores the game player's state.
 - teleportToLobby: Teleports back to the lobby.
@@ -1024,7 +1024,7 @@ public interface IGameEventHandler {
 }
 ```
 
-#### Sending Game Messages
+#### Sending Game Message
 
 - sendWinnerResult: Sends the victory settlement information in the chat.
 - notifyWinner: Sends a message to the winning players.
@@ -1184,7 +1184,7 @@ public interface IGameTeamReadApi {
 
 ### Team Management
 
-#### Team Command Functions
+#### Team Command Function
 
 - joinTeam: Joins a team.
 - joinTeamSpecific: Joins a specific team. 
@@ -1210,7 +1210,7 @@ public interface ITeamExternal {
 }
 ```
 
-#### Vanilla Team Functions
+#### Vanilla Team Function
 
 (Optional) Builds Minecraft vanilla teams according to the `Game Teams`, but changes to vanilla teams should **not** affect game teams.
 ```java
