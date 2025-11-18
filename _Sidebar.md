@@ -48,6 +48,8 @@
 		- [大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats)
 		- [备份数据](https://github.com/XColorful/BattleRoyale/wiki/Backup-data)
 		- [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
+	- 模组开发教程
+		- [跨版本模组开发](https://github.com/XColorful/BattleRoyale/wiki/Cross-version-mod-development)
 
 - [Home](https://github.com/XColorful/BattleRoyale/wiki#English)
 	- [Developer Doc](https://github.com/XColorful/BattleRoyale/wiki/Developer-Doc#English)
@@ -99,3 +101,5 @@
 		- [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
 		- [Backup data](https://github.com/XColorful/BattleRoyale/wiki/Backup-data#English)
 		- [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
+	- Mod development tutorial
+		- [Cross-version mod development](https://github.com/XColorful/BattleRoyale/wiki/Cross-version-mod-development#English)
