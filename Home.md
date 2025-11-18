@@ -118,6 +118,10 @@
 - [备份数据](https://github.com/XColorful/BattleRoyale/wiki/Backup-data)
 - [临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)
 
+## 模组开发教程
+
+- [跨版本模组开发](https://github.com/XColorful/BattleRoyale/wiki/Cross-version-mod-development)
+
 # English
 
 ## Developer tools
@@ -235,3 +239,7 @@
 - [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English)
 - [Backup data](https://github.com/XColorful/BattleRoyale/wiki/Backup-data#English)
 - [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English)
+
+## Mod development tutorial
+
+- [Cross-version mod development](https://github.com/XColorful/BattleRoyale/wiki/Cross-version-mod-development#English)
