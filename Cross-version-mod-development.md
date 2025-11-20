@@ -2,6 +2,8 @@
 
 > **本模组及文档（Github Wiki）即可作为教程的实例示范**
 
+不想看介绍？立即开始[部署环境](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment)😄
+
 ## 教程说明
 
 这个教程旨在**简化模组开发入门**时不必要了解的内容，并让你写的模组能够**更好地移植**并**支持多版本/多平台**，而不是一个详细且完整的 _Minecraft_ 模组开发文档大全。
@@ -66,18 +68,18 @@ Forge/NeoForge提供的MDK、现有的模组开发教程大多都局限于**特�
 
 作为我的第一个独立模组，从当前视角看早期架构确实很糟糕，但正是这些实践积累的经验，让我能够更有效地解决后续多版本移植的需求与现有设计局限之间的矛盾。
 
-### 学习阶段
+### ⭐学习阶段 (1️⃣/2)
 
 > 对于有经验的开发者，可以跳过已了解的部分
 
 |流程|操作概览|说明|
 |:--|:--|:--|
-|部署环境|下载Java、Minecraft启动器、Forge、IntellijIDEA|对新手入门不必深入了解，专注于开发实践即可|
-|确定开发方向|确定模组开发内容（打算做新方块/物品/机制/其他？），编写模组文档，配置Gradle|避免盲目地开发，站在前人的肩膀上以简化起步流程|
-|完成最小可用模组|完成模组入口|第一个可运行版本，即使没有实质功能，却已经成功一半|
-|完成一个功能|创建一个方块/指令/物品/新机制|及时检验成果，并以此激励自己深入学习|
-|完成更多功能|完整剩余计划要完成的内容，涉及更多领域|丰富经验，提高开发熟练度|
-|整体架构分析|根据前几步积累的开发经验，形成一个整体系统认识|正式进入开发流程|
+|[部署环境](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment)|下载Java、Minecraft启动器、Forge、IntellijIDEA|对新手入门不必深入了解，专注于开发实践即可|
+|[确定开发方向](https://github.com/XColorful/BattleRoyale/wiki/Determine-Direction)|确定模组开发内容（打算做新方块/物品/机制/其他？），编写模组文档，配置Gradle|避免盲目地开发，站在前人的肩膀上以简化起步流程|
+|[完成最小可用模组](https://github.com/XColorful/BattleRoyale/wiki/Minimum-Viable-Mod)|完成模组入口|第一个可运行版本，即使没有实质功能，却已经成功一半|
+|[完成一个功能](https://github.com/XColorful/BattleRoyale/wiki/Complete-a-Function)|创建一个方块/指令/物品/新机制|及时检验成果，并以此激励自己深入学习|
+|[完成更多功能](https://github.com/XColorful/BattleRoyale/wiki/Complete-More-Functions)|完整剩余计划要完成的内容，涉及更多领域|丰富经验，提高开发熟练度|
+|[整体架构分析](https://github.com/XColorful/BattleRoyale/wiki/Overall-Architecture-Analysis)|根据前几步积累的开发经验，形成一个整体系统认识|正式进入开发流程|
 
 ### 两种学习路线
 
@@ -113,7 +115,7 @@ Forge/NeoForge提供的MDK、现有的模组开发教程大多都局限于**特�
 - 本模组的扩展模组[自定义大逃杀扩展](https://github.com/XColorful/CBR-addon)，则充分利用了本模组已建立的`平台抽象层`并不需要再建立
 > 不推荐将本模组作为你模组的前置模组（否则跟API模组无异/创造了新的耦合），如有必要请以[GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html)协议复制`平台抽象层`相关代码
 
-### 开发流程
+### ⭐开发流程 (2️⃣/2)
 
 ||操作概览|说明|
 |:--|:--|:--|
@@ -122,11 +124,15 @@ Forge/NeoForge提供的MDK、现有的模组开发教程大多都局限于**特�
 |更新内容|确定需求⇋ **编写文档** ⇋代码实现⇋检验成果→完成更新|创造新内容，创新本质|
 |重构优化|确定重构目标⇋确定重构范围⇋可行性分析⇋设计文档⇋重构代码⇋ **测试运行** →完成重构|可用于更方便地添加新功能/移植/优化性能/消除“屎山”/将新的架构思维进行实践检验|
 
-## [写在最后](https://github.com/XColorful/BattleRoyale/wiki/Write-at-the-End)
+让我们开始[部署环境](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment)吧😄
+
+当你完成了第一个模组，不妨看看[写在最后](https://github.com/XColorful/BattleRoyale/wiki/Write-at-the-End)
 
 # English
 
 > **This Mod and its Documentation (GitHub Wiki) Serve as the Practical Instance for this Tutorial.**
+
+Don't want to read the introduction? Start [Deploy Environment](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment#English) now!😄
 
 ## Tutorial Overview
 
@@ -185,7 +191,7 @@ Accumulate experience by completing small parts of the mod first, finish the fir
 
 |Stage|Description|Epistemological Significance|
 |---|---|---|
-|Start-up Stage(_0.0.1_ - _0.0.4_)|[First PR](https://www.google.com/search?q=https://github.com/XColorful/BattleRoyale/pull/1) completed [Loot Generation Mechanism](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English), then implemented prototypes for [Config Reading](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English), [Commands](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English), and [Team Management](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English), creating a functionally crude but usable Alpha version.|Gaining preliminary perceptual knowledge.|
+|Start-up Stage(_0.0.1_ - _0.0.4_)|[First PR](https://github.com/XColorful/BattleRoyale/pull/1) completed [Loot Generation Mechanism](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English), then implemented prototypes for [Config Reading](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English), [Commands](https://github.com/XColorful/BattleRoyale/wiki/Game-command#English), and [Team Management](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English), creating a functionally crude but usable Alpha version.|Gaining preliminary perceptual knowledge.|
 |Perfecting Stage(_0.1.0_ - _0.1.5_)|Based on early experience, gradually fleshed out game mechanics, such as client rendering, [Firework zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Firework-zone), [Effect zone](https://github.com/XColorful/BattleRoyale/wiki/Zone-simple-function#Effect-zone), etc.|Deepening understanding through practice.|
 |Optimization Stage(_0.2.0_ - _0.3.9_)|Fixed bugs, added more zone functions, optimized loot generation mechanisms, refactored [Config Management](https://github.com/XColorful/BattleRoyale/wiki/Mod-Config-Framework#English), refactored [Game Framework](https://github.com/XColorful/BattleRoyale/wiki/Game-Framework#English), etc.|Forming rational knowledge of architectural design.|
 |Cross-Platform Stage(_0.4.0_ - Latest)|After accumulating rich experience, systematically introduced the `Platform Abstraction Layer` to support multiple versions of Forge/NeoForge.|Guiding PAL practice with new knowledge.|
@@ -194,18 +200,18 @@ Accumulate experience by completing small parts of the mod first, finish the fir
 
 As my first independent mod, the early architecture looks terrible from the current perspective, but it was exactly the experience accumulated from these practices that allowed me to effectively solve the subsequent contradictions between multi-version porting requirements and existing design limitations.
 
-### Learning Stages
+### ⭐Learning Stages (1️⃣/2)
 
 > Experienced developers can skip parts they already understand.
 
 |Process|Operation Overview|Explanation|
 |:--|:--|:--|
-|Deploy Environment|Download Java, Minecraft Launcher, Forge, IntelliJ IDEA.|Beginners don't need deep understanding; focus on development practice.|
-|Determine Direction|Decide on mod content (New blocks/items/mechanics?), write mod documentation, configure Gradle.|Avoid blind development; stand on the shoulders of giants to simplify the start-up process.|
-|Minimum Viable Mod|Complete the mod entry point.|The first runnable version; even without substantial functions, it's half the success.|
-|Complete a Function|Create a block/command/item/new mechanism.|Verify results in time and use this to motivate deeper learning.|
-|Complete More Functions|Finish the remaining planned content, involving more fields.|Enrich experience and improve proficiency.|
-|Overall Architecture Analysis|Form a systematic understanding based on experience accumulated in previous steps.|Officially enter the development flow.|
+|[Deploy Environment](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment#English)|Download Java, Minecraft Launcher, Forge, IntelliJ IDEA.|Beginners don't need deep understanding; focus on development practice.|
+|[Determine Direction](https://github.com/XColorful/BattleRoyale/wiki/Determine-Direction#English)|Decide on mod content (New blocks/items/mechanics?), write mod documentation, configure Gradle.|Avoid blind development; stand on the shoulders of giants to simplify the start-up process.|
+|[Minimum Viable Mod](https://github.com/XColorful/BattleRoyale/wiki/Minimum-Viable-Mod#English)|Complete the mod entry point.|The first runnable version; even without substantial functions, it's half the success.|
+|[Complete a Function](https://github.com/XColorful/BattleRoyale/wiki/Complete-a-Function#English)|Create a block/command/item/new mechanism.|Verify results in time and use this to motivate deeper learning.|
+|[Complete More Functions](https://github.com/XColorful/BattleRoyale/wiki/Complete-More-Functions#English)|Finish the remaining planned content, involving more fields.|Enrich experience and improve proficiency.|
+|[Overall Architecture Analysis](https://github.com/XColorful/BattleRoyale/wiki/Overall-Architecture-Analysis#English)|Form a systematic understanding based on experience accumulated in previous steps.|Officially enter the development flow.|
 
 ### Two Learning Paths
 
@@ -241,7 +247,7 @@ This mod can serve as a `PAL` instance, but it has not established `platform-ind
 - The extension mod of this mod, [Custom BattleRoyale Addon](https://github.com/XColorful/CBR-addon), fully utilizes the `PAL` established by this mod and does not need to rebuild it.
 > Note: It is **not recommended** to use this mod as a dependency (pre-requisite) for your mod (otherwise it is no different from an API mod/creates new coupling). If necessary, please copy the relevant `Platform Abstraction Layer` code under the [GPLv3](https://www.gnu.org/licenses/gpl-3.0.en.html) license.
 
-### Development Flow
+### ⭐Development Flow (2️⃣/2)
 
 ||Operation Overview|Explanation|
 |---|---|---|
@@ -250,4 +256,6 @@ This mod can serve as a `PAL` instance, but it has not established `platform-ind
 |Update Content|Determine Requirements ⇋ **Write Documentation** ⇋ Implement Code ⇋ Verify Results → Complete|Create new content; the essence of innovation.|
 |Refactor & Optimize|Set Target ⇋ Define Scope ⇋ Feasibility Analysis ⇋ Design Docs ⇋ Refactor Code ⇋ **Test Run** → Complete|Used for easier addition of new features/porting/performance optimization/removing "spaghetti code"/verifying new architectural thinking in practice.|
 
-## [Write at the End](https://github.com/XColorful/BattleRoyale/wiki/Write-at-the-End#English)
+Let's start [Deploy Environment](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment#English)😄
+
+Once you've completed your first mod, you might want to take a look at [Write at the End](https://github.com/XColorful/BattleRoyale/wiki/Write-at-the-End#English).
