@@ -46,7 +46,7 @@
 
 |情况|怎么做|原因|
 |:--|:--|:--|
-|1. **我不知道什么是模组 / 整合包**（不用担心，暂时不需了解）|选择1.20.1|1.20.1不仅是一个**热门版本**，本模组（核心版本一致）及发展过程可作为教程的实例参考|
+|1. **我不知道什么是模组 / 整合包**（不用担心，暂时不需了解）|选择**1.20.1**✅|1.20.1不仅是一个**热门版本**，本模组（核心版本一致）及发展过程可作为教程的实例参考|
 |2. 我目前没有想联动的模组，但是最好能有多点好玩的模组|尝试搜索**热门版本**（如1.20.1、1.21.1、1.12.2等）并寻找模组/**整合包**，转到第3种或第4种情况|**热门版本**往往有大量模组并建立起生态，模组开发者多会支持该版本|
 |3. 我特别想跟某个模组/整合包一起玩|寻找该模组/整合包所支持的版本，若有**热门版本**则优先选择该版本|在版本相同的基础上，热门版本（生态）将来可能有其他模组加入你的游戏|
 |4. 我觉得哪个版本无所谓 / 我想在 _Minecraft_ 原版风格的基础上写模组|直接选择**最新版本**，或搜索Vanilla+整合包支持哪些版本（通常也都支持最新版本）|不妨向新事物看齐，将来若有重大更新吸引你时，移植模组也方便|
@@ -201,7 +201,7 @@ Match your situation to the suggestions below:
 
 |Situation|What to do|Reason|
 |:--|:--|:--|
-|1. **I don't know what mods / modpacks are** (Don't worry, no need to understand yet)|Select 1.20.1|1.20.1 is a **popular version**, and this mod (core version alignment) and its development process can serve as a tutorial instance.|
+|1. **I don't know what mods / modpacks are** (Don't worry, no need to understand yet)|Select **1.20.1**✅|1.20.1 is a **popular version**, and this mod (core version alignment) and its development process can serve as a tutorial instance.|
 |2. I don't plan to link with any specific mods, but I want to have more fun mods.|Try searching for **popular versions** (like 1.20.1, 1.21.1, 1.12.2, etc.) and look for mods/**modpacks**. Go to situation 3 or 4.|**Popular versions** often have a large number of mods and an established ecosystem, which most mod developers support.|
 |3. I really want to play with a specific mod/modpack.|Find the version supported by that mod/modpack. If a **popular version** is supported, prioritize it.|Based on version compatibility, a popular version (ecosystem) may allow other mods to join your game in the future.|
 |4. I don't care which version / I want to write a mod based on the vanilla _Minecraft_ style.|Directly choose the **latest version**, or search for which versions Vanilla+ modpacks support (usually the latest version).|It is worthwhile to look towards new developments; porting your mod will be easier if a major future update attracts you.|
