@@ -46,7 +46,7 @@ Forge/NeoForge提供的MDK、现有的模组开发教程大多都局限于**特�
 - `forge-compat`：建立的`平台无关接口`的Forge实现，在Forge环境下编写
 - `neoforge-compat`：建立的`平台无关接口`的NeoForge实现，在NeoForge环境下编写
 
-与Forge/NeoForge MDK不同的是，本模组除了在项目根目录有一个 _build.gradle_，还有 _./core/build.gradle_，_./forge-compat/build.gradle_，_./neoforge/build.gradle_
+与Forge/NeoForge MDK不同的是，本模组除了在项目根目录有一个 _build.gradle_，还有 _./core/build.gradle_，_./forge-compat/build.gradle_，_./neoforge-compat/build.gradle_
 > - 这是标准的Gradle多项目，但实际上我也不知道gradle的用法，只需要参考别的开源模组/求助AI即可
 > - 在已有**1个可用示范**（如本模组Github仓库）后，开发新模组时只需要**照搬前一个项目**里的这些文件并**修改相应参数**，而不需要**记住**或者**学会**
 
@@ -177,7 +177,7 @@ The mod code is divided into three parts: `core`, `forge-compat`, and `neoforge-
 - `forge-compat`: The Forge implementation of the established `platform-independent interfaces`, coded for the Forge environment.
 - `neoforge-compat`: The NeoForge implementation of the established `platform-independent interfaces`, coded for the NeoForge environment.
 
-Unlike the Forge/NeoForge MDKs, this mod has a _build.gradle_ in the project root, as well as _./core/build.gradle_, _./forge-compat/build.gradle_, and _./neoforge/build.gradle_:
+Unlike the Forge/NeoForge MDKs, this mod has a _build.gradle_ in the project root, as well as _./core/build.gradle_, _./forge-compat/build.gradle_, and _./neoforge-compat/build.gradle_:
 > - This is a standard Gradle multi-project setup. You don't need to know the full usage of Gradle; simply reference other open-source mods/ask AI.
 > - After having **one working example** (like this mod's GitHub repository), developing a new mod only requires **copying these files** from the previous project and **modifying the corresponding parameters**, without needing to **memorize** or **learn** the full system.
 
