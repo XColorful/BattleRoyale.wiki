@@ -2,7 +2,7 @@
 
 |流程|操作概览|说明|
 |:--|:--|:--|
-|👉 [**部署环境**](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment)|下载Java、Minecraft启动器、Forge、IntellijIDEA|对新手入门不必深入了解，专注于开发实践即可|
+|👉 [**部署环境**](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment)|**下载Java、Minecraft启动器、Forge、IntellijIDEA**|**对新手入门不必深入了解，专注于开发实践即可**|
 |[确定开发方向](https://github.com/XColorful/BattleRoyale/wiki/Determine-Direction)|确定模组开发内容（打算做新方块/物品/机制/其他？），编写模组文档，配置Gradle|避免盲目地开发，站在前人的肩膀上以简化起步流程|
 |[完成最小可用模组](https://github.com/XColorful/BattleRoyale/wiki/Minimum-Viable-Mod)|完成模组入口|第一个可运行版本，即使没有实质功能，却已经成功一半|
 |[完成一个功能](https://github.com/XColorful/BattleRoyale/wiki/Complete-a-Function)|创建一个方块/指令/物品/新机制|及时检验成果，并以此激励自己深入学习|
@@ -157,7 +157,7 @@ loader_version_range=[1,)
 
 |Process|Operation Overview|Explanation|
 |:--|:--|:--|
-|👉 [**Deploy Environment**](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment#English)|Download Java, Minecraft Launcher, Forge, IntelliJ IDEA.|Beginners don't need deep understanding; focus on development practice.|
+|👉 [**Deploy Environment**](https://github.com/XColorful/BattleRoyale/wiki/Deploy-Environment#English)|**Download Java, Minecraft Launcher, Forge, IntelliJ IDEA.**|**Beginners don't need deep understanding; focus on development practice.**|
 |[Determine Direction](https://github.com/XColorful/BattleRoyale/wiki/Determine-Direction#English)|Decide on mod content (New blocks/items/mechanics?), write mod documentation, configure Gradle.|Avoid blind development; stand on the shoulders of giants to simplify the start-up process.|
 |[Minimum Viable Mod](https://github.com/XColorful/BattleRoyale/wiki/Minimum-Viable-Mod#English)|Complete the mod entry point.|The first runnable version; even without substantial functions, it's half the success.|
 |[Complete a Function](https://github.com/XColorful/BattleRoyale/wiki/Complete-a-Function#English)|Create a block/command/item/new mechanism.|Verify results in time and use this to motivate deeper learning.|
