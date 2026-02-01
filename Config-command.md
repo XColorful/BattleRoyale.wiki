@@ -11,6 +11,7 @@ _/battleroyale config [loot/game/effect/client/server] [subType] switch [fileNam
 更改使用的配置文件
 - 不带 _fileName_ 则按文件名顺序切换至下一个
 - 带 _fileName_ 则直接跳转到指定位置
+- 更改配置文件后自动应用第一个配置
 
 ### 物资刷新配置
 _/battleroyale config loot [loot_spawner/entity_spawner/airdrop/airdrop_special/secret_room] switch [fileName]_
@@ -45,9 +46,10 @@ _/battleroyale config client [render/display] switch [fileName]_
 - 显示配置文件：_/battleroyale config client display switch [fileName]_
 
 ### 服务端配置
-_/battleroyale config server [performance/utility] switch [fileName]_
+_/battleroyale config server [performance/profile/utility] switch [fileName]_
 
 - 性能配置文件：_/battleroyale config server performance switch [fileName]_
+- 预设配置文件：_/battleroyale config server profile switch [fileName]_
 - 实用配置文件：_/battleroyale config server utility switch [fileName]_
 
 ## 切换大逃杀选中配置
@@ -92,6 +94,7 @@ _/battleroyale config [loot/game/effect/client/server] [subType] switch [fileNam
 Change the config file used
 - Without _fileName_, switch to the next one in the order of file names
 - With _fileName_, jump directly to the specified location
+- Automatically apply the first config after changing the config file
 
 ### Loot config
 _/battleroyale config loot [loot_spawner/entity_spawner/airdrop/airdrop_special/secret_room] switch [fileName]_
@@ -126,9 +129,10 @@ _/battleroyale config client [render/display] switch [fileName]_
 - Display config file: _/battleroyale config client display switch [fileName]_
 
 ### Server config
-_/battleroyale config server [performance/utility] switch [fileName]_
+_/battleroyale config server [performance/profile/utility] switch [fileName]_
 
 - Performance config file: _/battleroyale config server performance switch [fileName]_
+- Profile config file: _/battleroyale config server profile switch [fileName]_
 - Utility config file: _/battleroyale config server utility switch [fileName]_
 
 ## Switch BattleRoyale selected config
