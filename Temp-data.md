@@ -1,135 +1,111 @@
 [English](#English)
 
 # 临时数据
-_/battleroyale temp [pubgmc/initStackZoneConfig/gameStep/clear] [boolean]_
 
-需要权限等级2
+临时数据位于 _./minecraft/battleroyale/temp_ 下的所有json文件
+
+- 模组的临时数据独立于Minecraft的存档数据，全存档统一
+- 所有临时数据均可以删除，通常不需要手动修改
 
 ## 功能类
-_/battleroyale temp pubgmc [boolean]_
 
-### 启用PUBGMC兼容
-_/battleroyale temp pubgmc [boolean]_
+### 注册项
+_./minecraft/battleroyale/temp/registry.json_
 
-使[PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)生效
+- pubgmcCommand：是否启用[PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
+```json
+{
+	"pubgmcCommand": true
+}
+```
 
-### 启用区域配置叠加
-_/battleroyale temp initStackZoneConfig [boolean]_
+## 配置类
 
-使[读取配置](https://github.com/XColorful/BattleRoyale/wiki/Game-command#读取配置)不清除已加载的[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)，若区域ID相同则使用新读取的进行覆盖
-- 该设置不会保存至临时数据，关闭游戏后仍需要手动启用
-- 大逃杀游戏结束时仍然会进行清理，该功能设计为仅用于临时测试配置
-> 该功能等价于将新读取的配置添加至原配置文件（按顺序读取时会覆盖已有同id配置）
+### 预计算
+_./minecraft/battleroyale/temp/preCalculate.json_
 
-### 设置大逃杀游戏步长
-_/battleroyale temp gameStep [inverval]_
+- spawnManager：预计算[双圆心网格分布传送](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#双圆心网格分布传送)结果
+> - 预计算[_CircleGridStartN_, _CircleGridEndN_]范围的输入N
+> - 预计算 _CircleGridNList_ 的所有N
+> - 计算[1, 100]的时间开销小于1 tick，计算[1, 1000]的时间开销小于3 ticks
+> - showDebugResult为true时会在debug.log里显示所有预计算点位
+```json
+{
+	"spawnManager": {
+		"CircleGridStartN": 1,
+		"CircleGridEndN": 51,
+		"CircleGridNList": [100, 101, 1000, 1001],
+		"showDebugResult": false,
+	}
+}
+```
 
-使大逃杀游戏时长每游戏刻增加 _inverval_
-- 该设置不会保存至临时数据，关闭游戏后仍需要手动启用
-> 该功能设计为快速预览区域配置是否符合预期，而不会处理步长范围内的每游戏时刻对应的大逃杀游戏tick
+## 读取类
+该列别的临时数据相当于写入Minecraft存档数据并读取，但本模组并没有这么做，因此有了读取类临时数据，通常不需要手动修改
 
-### 启用TaCZ子弹处理器
-_/battleroyale temp tacz bullerHandler [boolean]_
+### 游戏管理器
+_./minecraft/battleroyale/temp/gameManager.json_
 
-机制与 _PUBG_ 类似，仅对[永恒枪械工坊：零（TaCZ）](https://github.com/MCModderAnchor/TACZ)子弹生效：
-- _Minecraft_ 20生命值对应100%耐久度
-
-最终伤害计算：
-$$\text{最终伤害} = \text{基础伤害} \times (1 - \text{减伤比例})$$
-
-盔甲耐久损耗计算：
-$$\text{耐久损耗} = \left( \frac{\text{吸收伤害} \times 5.0}{\text{耐久度比例}} \right) \times \text{物品最大耐久度}$$
-> 参数说明：
-> - $\text{吸收伤害}$：被盔甲吸收的原始伤害（含爆头倍率）
-> - $5.0$：生命值转换系数（$100 \div 20$）
-> - $\text{耐久度比例}$：下表中的“耐久度比例”参数
-> - $\text{物品最大耐久度}$：该物品在 _Minecraft_ 中的最大耐久值
-
-盔甲数值对应表：
-
-|级别|对应 _Minecraft_ 物品|减伤比例|耐久度比例|特性|
-|---|---|---|---|---|
-|三级头|下届合金头盔|55%|230%|损坏后消失|
-|三级甲|钻石胸甲|55%|250%|损坏后转化为碎甲|
-|二级头|铁头盔|40%|150%|损坏后消失|
-|二级甲|铁胸甲|40%|220%|损坏后转化为碎甲|
-|一级头|皮革头盔|30%|80%|损坏后消失|
-|一级甲|皮革胸甲|30%|200%|损坏后转化为碎甲|
-|碎甲|锁链胸甲|20%|∞|无法被子弹破坏|
-
-## 清理数据
-_/battleroyale temp clear_
-
-需要权限等级3
-
-### 删除所有临时数据
-_/battleroyale temp clear_
-
-删除所有[临时数据](https://github.com/XColorful/BattleRoyale/wiki/Temp-data)文件
+- globalOffset：大逃杀游戏使用的[区域偏移](https://github.com/XColorful/BattleRoyale/wiki/Game-command#区域偏移)
+- lastGameId：游戏管理器使用的游戏ID，物资刷新生成的物品及实体会附带该游戏ID
+```json
+{
+	"globalOffset": "0.500000,0.000000,-8191.500000",
+	"lastGameId": "7f2311a8-a277-4ab5-a59e-0341302375da"
+}
+```
 
 # English
-_/battleroyale temp [pubgmc/clear] [boolean]_
 
-Require permission level 2
+Temporary data directory located in all json files under _./minecraft/battleroyale/temp_
+
+- The mods' temporary data is separate from Minecraft's save data, all saves are unified
+- All temporary data is deletable and usually doesn't require manual editing
 
 ## Function category
-_/battleroyale temp pubgmc [boolean]_
 
-### Enable PUBGMC compatibility
-_/battleroyale temp pubgmc [boolean]_
+### Registry Entry
+_./minecraft/battleroyale/temp/registry.json_
 
-To put [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English) into effect
+- pubgmcCommand: Enables/disables [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
+```json
+{
+	"pubgmcCommand": true
+}
+```
 
-### Enable zone configuration stacking
-_/battleroyale temp initStackZoneConfig [boolean]_
+## Configuration category
 
-Enables [Read configuration](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Read-configuration) to not clear the loaded [Zone config](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English). If the zone ID is the same, the newly loaded one will be overwritten.
-- This setting is not saved to temporary data and must be manually enabled after closing the game.
-- Cleanup will still occur after the BattleRoyale game ends. This feature is intended for temporary testing purposes only.
-> This function is equivalent to appending the newly loaded configuration to the original configuration (reading sequentially will overwrite existing configurations with the same ID).
+### Pre-Calculation
+_./minecraft/battleroyale/temp/preCalculate.json_
 
-### Set the BattleRoyale game step
-_/battleroyale temp gameStep [inverval]_
+- spawnManager: Configures the pre-calculation of the [Double center grid distribution teleport](https://github.com/XColorful/BattleRoyale/wiki/Spawn-config#Double-center-grid-distribution-teleport) points.
+> - Calculates the input N grid points within the range [_CircleGridStartN_, _CircleGridEndN_]
+> - Pre-calculates all N values in _CircleGridNList_
+> - Calculation time cost for [1, 100] is less than 1 tick, and for [1, 1000] is less than 3 ticks
+> - If _showDebugResult_ is true, all pre-calculated points will be displayed in debug.log
+```json
+{
+	"spawnManager": {
+		"CircleGridStartN": 1,
+		"CircleGridEndN": 51,
+		"CircleGridNList": [100, 101, 1000, 1001],
+		"showDebugResult": false,
+	}
+}
+```
 
-Increases the BattleRoyale game time by _inverval_ per game tick.
-- This setting is not saved to temporary data and must be manually enabled after closing the game.
-> This feature is designed to quickly preview whether the zone configuration is as expected, and does not process the BattleRoyale game ticks corresponding to each game time within the step range.
+## Read-Only data
+This category's temporary data is similar to writing to and reading from Minecraft's save data, but this mod doesn't do that.  Therefore, this read-only data usually doesn't need manual modification.
 
-### Enable TaCZ bullet handler
-_/battleroyale temp tacz bullerHandler [boolean]_
+### Game Manager
+_./minecraft/battleroyale/temp/gameManager.json_
 
-The mechanism is similar to _PUBG_, only effective for [TaCZ](https://github.com/MCModderAnchor/TACZ) bullets:
-- 20 HP in _Minecraft_ corresponds to 100% durability
-
-Final damage calculation:
-$$\text{Final damage} = \text{Base damage} \times (1 - \text{Reduction rate})$$
-
-Armor durability loss calculation:
-$$\text{Durability loss} = \left( \frac{\text{Absorbed damage} \times 5.0}{\text{Durability ratio}} \right) \times \text{Item max durability}$$
-> Parameter Description:
-> - $\text{Absorbed damage}$: Original damage absorbed by armor (including headshot multiplier)
-> - $5.0$: HP conversion coefficient ($100 \div 20$)
-> - $\text{Durability ratio}$: The "Durability Ratio" parameter in the table below
-> - $\text{Item max durability}$: The maximum durability of the item in _Minecraft_
-
-Armor values table:
-
-|Level|Corresponds to _Minecraft_ item|Reduction rate|Durability ratio|Features|
-|---|---|---|---|---|
-|Level 3 Helmet|Netherite Helmet|55%|230%|Disappears after damage|
-|Level 3 Vest|Diamond Chestplate|55%|250%|Converts to Broken Armor|
-|Level 2 Helmet|Iron Helmet|40%|150%|Disappears after damage|
-|Level 2 Vest|Iron Chestplate|40%|220%|Converts to Broken Armor|
-|Level 1 Helmet|Leather Helmet|30%|80%|Disappears after damage|
-|Level 1 Vest|Leather Chestplate|30%|200%|Converts to Broken Armor|
-|Broken Armor|Chainmail Chestplate|20%|∞|Cannot be destroyed by bullet|
-
-## Clear data
-_/battleroyale temp clear_
-
-Requires permission level 3
-
-### Delete all temporary data
-_/battleroyale temp clear_
-
-Delete all [Temporary data](https://github.com/XColorful/BattleRoyale/wiki/Temp-data#English) files
+- globalOffset: The [Zone offset](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Zone-offset) used by the BattleRoyale game.
+- lastGameId: The game ID used by the Game Manager. Items and entities generated by loot generation will carry this game ID.
+```json
+{
+	"globalOffset": "0.500000,0.000000,-8191.500000",
+	"lastGameId": "7f2311a8-a277-4ab5-a59e-0341302375da"
+}
+```
