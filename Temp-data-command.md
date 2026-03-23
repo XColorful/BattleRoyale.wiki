@@ -6,7 +6,32 @@ _/battleroyale temp [pubgmc/initStackZoneConfig/gameStep/clear] [boolean]_
 需要权限等级2
 
 ## 功能类
-_/battleroyale temp pubgmc [boolean]_
+_/battleroyale temp [...]_
+
+### 启用实体选择器
+_/battleroyale temp entitySelector [boolean]_
+
+是否允许在游戏启动时注册实体选择器
+
+#### 启用实体选择器类型
+_/battleroyale temp entitySelector [type] [boolean]_
+
+启用指定实体选择器类型：
+
+|type|说明|选择器|
+|---|---|---|
+|_selector.gameplayers_|全部游戏玩家|_@gameplayers_|
+|_selector.nongameplayers.player_|全部非游戏玩家（玩家）|_@nongameplayers.player_|
+|_selector.gameplayers.player_|全部游戏玩家（玩家）|_@gameplayers.player_|
+|_selector.gameplayers.bot_|全部游戏玩家（人机）|_@gameplayers.bot_|
+|_selector.gameplayers.downed_|全部倒地游戏玩家|_@gameplayers.downed_|
+|_selector.standinggameplayers_|全部未被淘汰的游戏玩家|_@standinggameplayers_|
+|_selector.nonstandinggameplayers.player_|全部非未被淘汰的游戏玩家（玩家）|_@nonstandinggameplayers.player_|
+|_selector.standinggameplayers.player_|全部未被淘汰的游戏玩家（玩家）|_@standinggameplayers.player_|
+|_selector.standinggameplayers.bot_|全部未被淘汰的游戏玩家（人机）|_@standinggameplayers.bot_|
+|_selector.eliminatedgameplayers_|全部被淘汰的游戏玩家|_@eliminatedgameplayers_|
+|_selector.eliminatedgameplayers.player_|全部被淘汰的游戏玩家（玩家）|_@eliminatedgameplayers.player_|
+|_selector.eliminatedgameplayers.bot_|全部被淘汰的游戏玩家（人机）|_@eliminatedgameplayers.bot_|
 
 ### 启用PUBGMC兼容
 _/battleroyale temp pubgmc [boolean]_
@@ -31,31 +56,7 @@ _/battleroyale temp gameStep [inverval]_
 ### 启用TaCZ子弹处理器
 _/battleroyale temp tacz bullerHandler [boolean]_
 
-机制与 _PUBG_ 类似，仅对[永恒枪械工坊：零（TaCZ）](https://github.com/MCModderAnchor/TACZ)子弹生效：
-- _Minecraft_ 20生命值对应100%耐久度
-
-最终伤害计算：
-$$\text{最终伤害} = \text{基础伤害} \times (1 - \text{减伤比例})$$
-
-盔甲耐久损耗计算：
-$$\text{耐久损耗} = \left( \frac{\text{吸收伤害} \times 5.0}{\text{耐久度比例}} \right) \times \text{物品最大耐久度}$$
-> 参数说明：
-> - $\text{吸收伤害}$：被盔甲吸收的原始伤害（含爆头倍率）
-> - $5.0$：生命值转换系数（$100 \div 20$）
-> - $\text{耐久度比例}$：下表中的“耐久度比例”参数
-> - $\text{物品最大耐久度}$：该物品在 _Minecraft_ 中的最大耐久值
-
-盔甲数值对应表：
-
-|级别|对应 _Minecraft_ 物品|减伤比例|耐久度比例|特性|
-|---|---|---|---|---|
-|三级头|下届合金头盔|55%|230%|损坏后消失|
-|三级甲|钻石胸甲|55%|250%|损坏后转化为碎甲|
-|二级头|铁头盔|40%|150%|损坏后消失|
-|二级甲|铁胸甲|40%|220%|损坏后转化为碎甲|
-|一级头|皮革头盔|30%|80%|损坏后消失|
-|一级甲|皮革胸甲|30%|200%|损坏后转化为碎甲|
-|碎甲|锁链胸甲|20%|∞|无法被子弹破坏|
+> 该功能已于 0.5.1 移至[TaCZ护甲缩放](https://github.com/XColorful/TaCZ-Armor-Scaling)
 
 ## 清理数据
 _/battleroyale temp clear_
@@ -73,7 +74,32 @@ _/battleroyale temp [pubgmc/clear] [boolean]_
 Require permission level 2
 
 ## Function category
-_/battleroyale temp pubgmc [boolean]_
+_/battleroyale temp [...]_
+
+### Enable entity selector
+_/battleroyale temp entitySelector [boolean]_
+
+Determines whether to register entity selectors during game startup
+
+#### Enable entity selector type
+_/battleroyale temp entitySelector [type] [boolean]_
+
+Enables the specified entity selector type:
+
+|type|Description|Selector|
+|---|---|---|
+|_selector.gameplayers_|All game players|_@gameplayers_|
+|_selector.nongameplayers.player_|All non-game players (Player)|_@nongameplayers.player_|
+|_selector.gameplayers.player_|All game players (Player)|_@gameplayers.player_|
+|_selector.gameplayers.bot_|All game players (Bot)|_@gameplayers.bot_|
+|_selector.gameplayers.downed_|All downed game players|_@gameplayers.downed_|
+|_selector.standinggameplayers_|All standing game players|_@standinggameplayers_|
+|_selector.nonstandinggameplayers.player_|All non-standing game players (Player)|_@nonstandinggameplayers.player_|
+|_selector.standinggameplayers.player_|All standing game players (Player)|_@standinggameplayers.player_|
+|_selector.standinggameplayers.bot_|All standing game players (Bot)|_@standinggameplayers.bot_|
+|_selector.eliminatedgameplayers_|All eliminated game players|_@eliminatedgameplayers_|
+|_selector.eliminatedgameplayers.player_|All eliminated game players (Player)|_@eliminatedgameplayers.player_|
+|_selector.eliminatedgameplayers.bot_|All eliminated game players (Bot)|_@eliminatedgameplayers.bot_|
 
 ### Enable PUBGMC compatibility
 _/battleroyale temp pubgmc [boolean]_
@@ -98,31 +124,7 @@ Increases the BattleRoyale game time by _inverval_ per game tick.
 ### Enable TaCZ bullet handler
 _/battleroyale temp tacz bullerHandler [boolean]_
 
-The mechanism is similar to _PUBG_, only effective for [TaCZ](https://github.com/MCModderAnchor/TACZ) bullets:
-- 20 HP in _Minecraft_ corresponds to 100% durability
-
-Final damage calculation:
-$$\text{Final damage} = \text{Base damage} \times (1 - \text{Reduction rate})$$
-
-Armor durability loss calculation:
-$$\text{Durability loss} = \left( \frac{\text{Absorbed damage} \times 5.0}{\text{Durability ratio}} \right) \times \text{Item max durability}$$
-> Parameter Description:
-> - $\text{Absorbed damage}$: Original damage absorbed by armor (including headshot multiplier)
-> - $5.0$: HP conversion coefficient ($100 \div 20$)
-> - $\text{Durability ratio}$: The "Durability Ratio" parameter in the table below
-> - $\text{Item max durability}$: The maximum durability of the item in _Minecraft_
-
-Armor values table:
-
-|Level|Corresponds to _Minecraft_ item|Reduction rate|Durability ratio|Features|
-|---|---|---|---|---|
-|Level 3 Helmet|Netherite Helmet|55%|230%|Disappears after damage|
-|Level 3 Vest|Diamond Chestplate|55%|250%|Converts to Broken Armor|
-|Level 2 Helmet|Iron Helmet|40%|150%|Disappears after damage|
-|Level 2 Vest|Iron Chestplate|40%|220%|Converts to Broken Armor|
-|Level 1 Helmet|Leather Helmet|30%|80%|Disappears after damage|
-|Level 1 Vest|Leather Chestplate|30%|200%|Converts to Broken Armor|
-|Broken Armor|Chainmail Chestplate|20%|∞|Cannot be destroyed by bullet|
+> This feature was moved to [TaCZ Armor Scaling](https://github.com/XColorful/TaCZ-Armor-Scaling) in version 0.5.1
 
 ## Clear data
 _/battleroyale temp clear_
