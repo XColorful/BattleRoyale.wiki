@@ -12,9 +12,24 @@
 ### 注册项
 _./minecraft/battleroyale/temp/registry.json_
 
+- entitySelector：是否[启用实体选择器](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#启用实体选择器)
+- selector.\*：是否[启用实体选择器类型](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#启用实体选择器类型)
 - pubgmcCommand：是否启用[PUBGMC兼容](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility)
 ```json
 {
+	"entitySelector": true,
+	"selector.gameplayers": true,
+	"selector.nongameplayers.player": true,
+	"selector.gameplayers.player": true,
+	"selector.gameplayers.bot": true,
+	"selector.gameplayers.downed": true,
+	"selector.standinggameplayers": true,
+	"selector.nonstandinggameplayers.player": true,
+	"selector.standinggameplayers.player": true,
+	"selector.standinggameplayers.bot": true,
+	"selector.eliminatedgameplayers": true,
+	"selector.eliminatedgameplayers.player": true,
+	"selector.eliminatedgameplayers.bot": true,
 	"pubgmcCommand": true
 }
 ```
@@ -22,7 +37,7 @@ _./minecraft/battleroyale/temp/registry.json_
 ### 机制项
 _./minecraft/battleroyale/temp/feature.json_
 
-- taczBulletHandler：是否启用[TaCZ子弹处理器](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#TaCZ子弹处理器)
+> 该功能已于 0.5.1 移至[TaCZ护甲缩放](https://github.com/XColorful/TaCZ-Armor-Scaling)
 ```json
 {
 	"taczBulletHandler": true
@@ -77,9 +92,24 @@ Temporary data directory located in all json files under _./minecraft/battleroya
 ### Registry entry
 _./minecraft/battleroyale/temp/registry.json_
 
+- entitySelector: whether to [Enable entity selector](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#Enable-entity-selector)
+- selector.\*: whether to [Enable entity selector type](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#Enable-entity-selector-type)
 - pubgmcCommand: Enables/disables [PUBGMC compatibility](https://github.com/XColorful/BattleRoyale/wiki/PUBGMC-compatibility#English)
 ```json
 {
+	"entitySelector": true,
+	"selector.gameplayers": true,
+	"selector.nongameplayers.player": true,
+	"selector.gameplayers.player": true,
+	"selector.gameplayers.bot": true,
+	"selector.gameplayers.downed": true,
+	"selector.standinggameplayers": true,
+	"selector.nonstandinggameplayers.player": true,
+	"selector.standinggameplayers.player": true,
+	"selector.standinggameplayers.bot": true,
+	"selector.eliminatedgameplayers": true,
+	"selector.eliminatedgameplayers.player": true,
+	"selector.eliminatedgameplayers.bot": true,
 	"pubgmcCommand": true
 }
 ```
@@ -87,7 +117,7 @@ _./minecraft/battleroyale/temp/registry.json_
 ### Feature entry
 _./minecraft/battleroyale/temp/feature.json_
 
-- taczBulletHandler: Enables/disables [TaCZ bullet handler](https://github.com/XColorful/BattleRoyale/wiki/Temp-data-command#TaCZ-bullet-handler)
+> This feature was moved to [TaCZ Armor Scaling](https://github.com/XColorful/TaCZ-Armor-Scaling) in version 0.5.1
 ```json
 {
 	"taczBulletHandler": true
